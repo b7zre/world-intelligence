@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:14:15.701533+00:00",
+  "generated_at": "2026-12-04T07:10:24.180820+00:00",
   "model": "gemini-3.5-flash-lite",
   "basis": "News titles and RSS summaries only; not full-article verification",
   "analyses": [
@@ -10,118 +10,118 @@
       "source": "外為どっとコム",
       "date": "2026-12-01",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zb0xkWDh6LVIzQVpNTnJiLWFzRVdLN1RpQ0F0WkFaRm1RTXcxa2RaaGhSSzBVMU5GVUZyVkpjZnNGbXdxbkM3Yi10bWdjdUNMZzY3SzFDSklfaUxuWkJic1hhNA?oc=5",
-      "overview": "豪ドル円の動向について、105円割れの可能性が意識されており、豪州経済の減速兆し、RBAの利上げ終了観測、豪GDPやAI関連株の動向が注目されている。",
-      "background": "一般論として豪州経済は資源価格や中国経済の動向、主要中央銀行の金融政策に影響されやすい。確認済み情報としては、RBAの利上げ終了観測や豪GDP、AI関連株の動向が材料視されている点。",
-      "japan_impact": "豪ドル円相場の変動を通じて、日本の為替市場や投資家心理に影響を与える可能性がある。",
+      "overview": "豪州経済に減速の兆しがみられ、RBAの利上げ終了観測や豪GDP、AI関連株の動向が注目される中、豪ドル円が105円割れとなるかどうかが議論されている。",
+      "background": "一般論として、海外経済の動向や中銀の金融政策見通しは為替相場に影響を与える。今回の確認済み情報としては、2026年12月1日時点で外為どっとコムが豪州経済の減速やRBA利上げ終了観測、GDP、AI関連株に注目していることのみ。",
+      "japan_impact": "豪ドル円の動向やクロス円相場を通じて、日本国内の投資家や為替市場参加者の関心事項となっているが、見出し・概要だけでは日本経済への具体的な実体経済の影響は確認できない。",
       "scenarios": {
-        "optimistic": "豪経済やAI関連株の堅調さにより、豪ドルが持ち直し105円台を維持・回復するシナリオ。",
-        "base": "RBAの利上げ終了観測と景気減速懸念が意識され、105円をめぐる攻防が続くシナリオ。",
-        "pessimistic": "豪州経済の減速が鮮明になり、RBAのさらなる政策変更観測等から105円を割り込んで下落するシナリオ。"
+        "optimistic": "豪州経済が堅調さを維持し、豪ドル円が105円を維持して底堅く推移するシナリオ。",
+        "base": "豪州経済の減速懸念とRBAの利上げ終了観測を受け、豪ドル円が105円を挟んだ神経質な展開となるシナリオ。",
+        "pessimistic": "景気減速やAI関連株の動向次第で豪ドル円が105円を割り込み、下値模索の展開となるシナリオ。"
       },
       "watch_points": [
-        "豪州のGDP発表内容",
-        "RBAの金融政策方針（利上げ終了観測の行方）",
-        "AI関連株の動向"
+        "豪州のGDP統計の結果",
+        "RBAの政策金利見通し",
+        "AI関連株の市場動向"
       ],
       "importance": 3,
-      "uncertainty": "105円割れの現実味や具体的な経済指標の数値は、見出し・概要だけでは確認できない。",
-      "evidence_limits": "入力情報には見出しと概要の短文のみが含まれており、具体的な統計数値やRBAの公式声明は含まれていない。"
+      "uncertainty": "見出し・概要からは具体的なGDPの数値やRBAの公式発表を確認できず、詳細な経済指標の裏付けが不足している。",
+      "evidence_limits": "入力された見出しと概要の短文情報以外に一次資料や詳細データがない。"
     },
     {
       "id": "2",
-      "title": "植田日銀総裁でやや円高 CPI年度末3％超えの可能性も",
-      "summary": "植田日銀総裁でやや円高 CPI年度末3％超えの可能性も みんかぶ FX/為替",
-      "source": "みんかぶ FX/為替",
-      "date": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JbXZ4TFR4VklFY1U1bjhFSlFxN1RlaTB6dE1LQkd3Uk5YSldwaDBlYjBjaVRxcl9EeEFvQ2t6bHpvZ1Z6UzUybQ?oc=5",
-      "overview": "植田日銀総裁に関連してやや円高方向へ動いており、CPI（消費者物価指数）が年度末に3％を超える可能性が指摘されている。",
-      "background": "一般論として日銀の金融政策スタンスやインフレ動向は為替相場に強い影響を与える。確認済み情報としては、植田日銀総裁の言動等に伴うやや円高の推移と、CPI年度末3%超えの可能性が挙げられている点。",
-      "japan_impact": "国内の物価高騰懸念や円高による輸出入企業への影響、今後の日銀の政策決定への関心が高まる。",
+      "title": "インド中銀、2会合連続で利上げ 強まるインフレ圧力",
+      "summary": "インド中銀、2会合連続で利上げ 強まるインフレ圧力 日本経済新聞",
+      "source": "日本経済新聞",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xRW55UnFBSnVFbWoxeE90QWw1TFRtUU0waS0yRm9vQk5GRkdybjlCcjZVNUFjU3RUT3BZZW1YeDhpWnlYMEJ6U0kxUGExMXlpOXFvTHVYdEV4ZUxBb0JjUXZQT0xwUkNLX3hISg?oc=5",
+      "overview": "インド中銀がインフレ圧力の強まりを背景に、2会合連続で利上げを実施した。",
+      "background": "一般論として、インフレ抑制は中央銀行の主要な目的であり、物価高に対しては利上げで対応するのが定石である。今回の確認済み情報としては、日本経済新聞の報道でインド中銀が2会合連続で利上げを行ったこと、その背景にインフレ圧力の強まりがあること。",
+      "japan_impact": "インドに進出する日本企業への資金調達コストや、新興国経済および金融市場全体への影響が考えられるが、見出し・概要だけでは日本への直接的影響の詳細は確認できない。",
       "scenarios": {
-        "optimistic": "インフレ率が予想通り安定し、日銀が急激な政策変更を回避することで為替と物価が落ち着きを取り戻すシナリオ。",
-        "base": "CPIの動向と日銀の政策スタンスを巡り、やや円高基調や物価上昇への警戒が継続するシナリオ。",
-        "pessimistic": "CPIが3%を超えてインフレ圧力が一段と高まり、日銀の追加利上げ観測などから市場に波乱が生じるシナリオ。"
+        "optimistic": "利上げによりインフレ圧力が速やかに鎮静化し、インド経済が安定した成長を続けるシナリオ。",
+        "base": "インフレ抑制のため追加的な金融引き締めが意識され、景気の動向を見極める展開が続くシナリオ。",
+        "pessimistic": "度重なる利上げが景気の急減速を招き、インド市場全体の不確実性が高まるシナリオ。"
       },
       "watch_points": [
-        "消費者物価指数（CPI）の推移",
-        "植田日銀総裁をはじめとする日銀の発言・政策スタンス",
-        "為替市場の円高圧力の強まり"
+        "インドのインフレ率の推移",
+        "インド中銀の次回の金融政策会合",
+        "新興国市場の金利・通貨動向"
       ],
       "importance": 4,
-      "uncertainty": "CPIが3%を超える具体的な根拠や植田総裁の発言の詳細な文脈は見出し・概要だけでは確認できない。",
-      "evidence_limits": "詳細な経済指標の予測数値や日銀総裁の発言録は入力されていない。"
+      "uncertainty": "利上げ幅や今後の政策金利の到達水準については、見出し・概要だけでは確認できない。",
+      "evidence_limits": "日本経済新聞の見出し・概要の短い記述に限定されている。"
     },
     {
       "id": "3",
-      "title": "インフレとAIブームの綱引き、FRB内部の対立が激化",
-      "summary": "インフレとAIブームの綱引き、FRB内部の対立が激化 Moomoo",
-      "source": "Moomoo",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORzBrZVEyWjRtN01iSDlYMXp4a2stRFVzU1dMMEpwdFJDanA4UDk4RnZpcDE2RktpVHFXRzhWMUN5U0pOT1ppdXdSbkZaNDJtcGtveV9vWWFuMjgxWnpTMk5LZFBvdmJPekRlU2FoRjhYQlotcTZJQnlsa1lzUGg3U2tMQ0ZxVXJqTjBsaG9yNkNHRFE5b3cwekdIaUx3U1pPWUN5U3dB?oc=5",
-      "overview": "インフレとAIブームの綱引きを背景に、FRB内部での対立が激化していると報じられている。",
-      "background": "一般論として米国の金融政策を決定するFRB内では、景気・インフレ情勢に応じてハト派とタカ派の意見対立が生じやすい。確認済み情報としては、インフレとAIブームの要素が絡みFRB内部で対立が激化している点。",
-      "japan_impact": "米国の金融政策の先行き不透明感が増すことで、日本の金融市場や為替（ドル円など）にも波及効果が及ぶ。",
+      "title": "米11月非農業部門雇用統計が今夜発表、ウォール街のベテランが警告：伸びが予想を大きく上回れば、FRBは来週0.5%利上げの可能性",
+      "summary": "米11月非農業部門雇用統計が今夜発表、ウォール街のベテランが警告：伸びが予想を大きく上回れば、FRBは来週0.5%利上げの可能性 BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hczY0REw3SWFFYUZLR0hjZlVDLVUxZXdaX1FxLXpxVlJkaXhVVGJvV3hjUzdrVi00dldjXzBfcGFFdnFjTGlrcWdkazlRSmxjSm9sV2tNSEw5alpUNmtXR0NFUGk1TkNzZnluVGlnZDJoV21H?oc=5",
+      "overview": "米11月非農業部門雇用統計の発表を控え、雇用の伸びが予想を大きく上回った場合、来週のFOMCでFRBが0.5%の大幅利上げを行う可能性がウォール街のベテランから警告されている。",
+      "background": "一般論として、米国の雇用情勢が強すぎるとインフレ再燃懸念からFRBの利上げ継続・加速観測が高まる。今回の確認済み情報としては、2026年12月4日夜に米11月非農業部門雇用統計が発表予定であり、予想を超える伸びとなった場合にFRBの0.5%利上げの可能性があると報じられていること。",
+      "japan_impact": "米国の金利見通しの変化や利上げ観測の高まりは、日米金利差を通じてドル円相場や日本の株式市場に大きな波及効果を持つ。",
       "scenarios": {
-        "optimistic": "FRB内の議論が冷静な政策調整に着地し、インフレ抑制と経済成長のバランスが取れるシナリオ。",
-        "base": "インフレとAI関連の経済効果を巡る意見の対立が続き、米金融政策の方向性に対する市場の様子見姿勢が強まるシナリオ。",
-        "pessimistic": "FRB内の対立激化によって市場の先行き不透明感が嫌気され、株価の不安定化やドル相場の乱高下を招くシナリオ。"
+        "optimistic": "雇用統計が市場予想通りの着地となり、FRBの政策軌道に変更が生じず市場が安定するシナリオ。",
+        "base": "雇用の堅調さが意識されつつも、来週のFRBの判断を見極めるため神経質な値動きが続くシナリオ。",
+        "pessimistic": "雇用統計が予想を大幅に上回って強さを示し、FRBの0.5%利上げ観測が急浮上して株式市場や債券市場が大きく動揺するシナリオ。"
       },
       "watch_points": [
-        "FRB高官の発言内容と投票メンバーの動向",
-        "米国インフレ指標の推移",
-        "AIブームが実体経済・金融市場に与える影響"
+        "米11月非農業部門雇用統計の実際の数値",
+        "市場の利上げ確率の織り込み状況",
+        "FRB当局者の発言や来週の政策決定"
       ],
-      "importance": 4,
-      "uncertainty": "FRB内部の誰がどのように対立しているか、具体的な議論の詳細は見出し・概要だけでは確認できない。",
-      "evidence_limits": "FRB内部の対立に関する具体的な人物名や会議の記録などは入力情報に含まれていない。"
+      "importance": 5,
+      "uncertainty": "雇用統計の実際の数値やFRBの実際の判断は発表前のため不明。",
+      "evidence_limits": "発表前の警告を伝えたニュースの見出し・概要のみに基づく。"
     },
     {
       "id": "4",
-      "title": "ロシアは部分的な停戦を提案し、ウクライナはNATOと安全保障について協議した。",
-      "summary": "ロシアは部分的な停戦を提案し、ウクライナはNATOと安全保障について協議した。 Vietnam.vn",
-      "source": "Vietnam.vn",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXZSLVVFcFNPSnJMZE1naFJXX2VJRWZ6TExWODFQRW9qLVZweURDMG93ai0wWlppYTZHazZBeXZXcVhmRHpJTVJ4eE1wYXZXUm5zWlEwWXVkcVRucktKekY3SkpwU0FhR0NuWXhxR25oblMtT19GNWhIMzNCY3FHbTZwN2k3QlF3dzN4Tm9SYXpBcWpkZHFTRjh3?oc=5",
-      "overview": "ロシアが部分的な停戦を提案し、ウクライナがNATOと安全保障について協議した。",
-      "background": "一般論としてウクライナを巡る紛争では、ロシア側の停戦提案やウクライナとNATOの連携・安全保障協議が外交・軍事の焦点となる。確認済み情報としては、ロシアの部分的停戦提案とウクライナ・NATO間の協議が行われた点。",
-      "japan_impact": "地政学リスクの変動を通じて、国際的なエネルギー・穀物価格やサプライチェーン、安全保障環境に影響を与える。",
+      "title": "米雇用統計、FRBの2027年金利見通しを左右へ－予想下振れなら国債相場上昇も",
+      "summary": "米雇用統計、FRBの2027年金利見通しを左右へ－予想下振れなら国債相場上昇も TBS NEWS DIG",
+      "source": "TBS NEWS DIG",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lcE03U2p1d1VPR2txQjNwdlMzUVlhXzE2WjQxSDhMeFNHWG1wYjU4bXBiaGdHa2FGeFM1bjFaSERSNW1XaG1zR1lrU1JFSWhVWlZyUWR5ZGxPMDBJYWJlR1IwNGs5SFVyLWpUMFRmOG1zSjZy?oc=5",
+      "overview": "米雇用統計が発表され、2027年のFRBの金利見通しを左右する要因となり、予想を下振れた場合には国債相場の上昇（金利低下）要因になると報じられている。",
+      "background": "一般論として、米国の経済指標の結果は金融政策の方向性を左右し債券価格に直結する。今回の確認済み情報としては、米雇用統計がFRBの2027年金利見通しに影響を与えること、予想下振れ時には国債相場が上昇する可能性があること。",
+      "japan_impact": "米国の長期金利の変動を通じて、日本の債券市場や為替相場（ドル円）に影響を及ぼす可能性がある。",
       "scenarios": {
-        "optimistic": "部分的な停戦提案を端緒として和平交渉への道筋が拓かれ、地政学リスクが大きく低下するシナリオ。",
-        "base": "ロシアの提案とウクライナ・NATOの協議が並行するものの、双方の溝が埋まらず紛争状態が継続するシナリオ。",
-        "pessimistic": "停戦提案が形骸化し、逆に軍事衝突が激化あるいは長期化の度合いを強めるシナリオ。"
+        "optimistic": "雇用統計が市場の想定の範囲内となり、金利・国債市場ともに秩序ある動きとなるシナリオ。",
+        "base": "指標の結果を受けて2027年の金利見通しが修正され、国債相場がそれに従って上下するシナリオ。",
+        "pessimistic": "雇用統計が大きく下振れ、急激な景気減速懸念や過度な利下げ期待から市場が混乱するシナリオ。"
       },
       "watch_points": [
-        "ロシアによる部分停戦提案の具体的内容と履行状況",
-        "ウクライナとNATO間の安全保障協議の進展",
-        "国際社会（欧米など）の反応"
+        "米雇用統計の下振れ・上振れの度合い",
+        "米国の国債利回りの動き",
+        "2027年の金利先物市場の動向"
       ],
-      "importance": 5,
-      "uncertainty": "停戦の具体的な条件やNATO協議の合意内容は見出し・概要だけでは確認できない。",
-      "evidence_limits": "提示された情報には提案や協議の事実のみが記されており、詳細な条約案や合意文書はない。"
+      "importance": 4,
+      "uncertainty": "具体的な統計数値や市場の最終的な反応は見出し・概要だけでは確認できない。",
+      "evidence_limits": "TBS NEWS DIGの見出し・概要の範囲内。"
     },
     {
       "id": "5",
-      "title": "リンギット、1ドル＝4.1320に下落 FRB決定と米雇用統計を前に様子見",
-      "summary": "リンギット、1ドル＝4.1320に下落 FRB決定と米雇用統計を前に様子見 BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qa0x3ajFsQm5IMWk0UFNjM1NKNnI5LS1PS0F1NWo1ZlNjS1A4Z3JrYkVMZm9wNWxOemxxYTV1b0dDeTkxN0NsOTllbFFISFpIZERuM2xkcHhMYk9EZE1QWkFVN0JZRDI3djFBQnZjamFvNUl1?oc=5",
-      "overview": "マレーシア・リンギットが1ドル＝4.1320に下落し、FRBの政策決定と米雇用統計の発表を前に市場が様子見姿勢をとっている。",
-      "background": "一般論として新興国通貨は米国の金融政策や雇用統計などの重要経済指標、米ドルの動向に大きく左右される。確認済み情報としては、リンギットが1ドル＝4.1320に下落し、FRB決定と米雇用統計を前に様子見ムードとなっている点。",
-      "japan_impact": "アジア新興国通貨安や米指標前の様子見ムードは、アジア市場全般の投資家マインドや為替市場の動向に間接的な影響を与える。",
+      "title": "【ドル円見通し】170円突破か反転か？日銀の追加利上げとAIバブル崩壊リスク、日米経済の行方を徹底討論 2026年12月3日",
+      "summary": "【ドル円見通し】170円突破か反転か？日銀の追加利上げとAIバブル崩壊リスク、日米経済の行方を徹底討論 2026年12月3日 外為どっとコム",
+      "source": "外為どっとコム",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52MlE3ajdlSW0yVnJGV1E0YnpkZTRudURhdmhFOXZyQ0JScnJLbXhmZVdSTUNaSkUzLW96ZTlybVBzdWJRM2Q2TTVEbzRkOGhCb0FFdTlYUWhEcUYtZ095SExGSQ?oc=5",
+      "overview": "ドル円の先行きに関して、170円突破か反転かという議論がなされており、日銀の追加利上げやAIバブル崩壊リスク、日米経済の行方が徹底討論されている。",
+      "background": "一般論として、日銀の金融政策変更の可能性や米国の株式市場のバブル懸念は、為替のトレンド転換点となり得る。今回の確認済み情報としては、2026年12月3日時点で外為どっとコムがドル円の170円突破や反転の可能性、日銀の追加利上げ、AIバブル崩壊リスクをテーマに議論していること。",
+      "japan_impact": "ドル円相場の変動は、日本の輸入物価や企業の業績、国内の金融政策に直接的な影響を与える。",
       "scenarios": {
-        "optimistic": "米雇用統計やFRB決定が市場予想の範囲内に収まり、リンギットを含む新興国通貨が落ち着きを取り戻すシナリオ。",
-        "base": "重要指標の発表を控え、積極的な売買が手控えられて小動きまたは様子見のレンジ相場が続くシナリオ。",
-        "pessimistic": "米国の政策や雇用統計の結果を受けてドル高が一段と進み、リンギットの下落圧力がさらに強まるシナリオ。"
+        "optimistic": "日米の経済が良好でドル円が堅調を維持、あるいは秩序ある推移を見せるシナリオ。",
+        "base": "日銀の追加利上げ観測と日米の経済指標の綱引きにより、ドル円が方向感を模索するシナリオ。",
+        "pessimistic": "AIバブル崩壊リスクや予期せぬ市場ショックにより、ドル円が急激な反転下落を演じるシナリオ。"
       },
       "watch_points": [
-        "FRBの政策決定内容",
-        "米国の雇用統計の結果",
-        "マレーシア・リンギットを含むアジア通貨の対ドルでの値動き"
+        "日銀の追加利上げに関する観測・決定",
+        "AI関連市場・米国株式の動向",
+        "ドル円のテクニカルな節目（170円近辺等）の攻防"
       ],
-      "importance": 3,
-      "uncertainty": "リンギットの直近の下落幅や過去からのトレンドは見出し・概要だけでは確認できない。",
-      "evidence_limits": "入力された情報は為替レートの数値と「FRB決定と米雇用統計を前に様子見」という文面のみである。"
+      "importance": 4,
+      "uncertainty": "討論の内容や具体的な根拠データ、為替の正確な水準は見出し・概要だけでは確認できない。",
+      "evidence_limits": "外為どっとコムの特集見出し・概要の短文情報のみ。"
     }
   ]
 }
