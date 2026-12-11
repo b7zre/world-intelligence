@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:48:34.038404+00:00",
+  "generated_at": "2026-12-11T03:35:53.448632+00:00",
   "model": "gemini-3.5-flash-lite",
   "basis": "News titles and RSS summaries only; not full-article verification",
   "analyses": [
@@ -10,118 +10,118 @@
       "source": "Yahoo!ニュース",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wQUJzS1RMbmFsUHAwbzF0WHE1eWY1RjY3MVgyN28ybFBpMDFBbjBDNmUwd3U1Sy1VNlRZTmlJR3JFZ3FnWVNTczFMMVZqc2pxVjJhNHRzblA0OFpseWE0RzZOQThDX0c1MHZ5YXVKSTA1anUtYWJCeVVEZW5LbVE?oc=5",
-      "overview": "米国経済におけるFRBの0.50%利上げへの耐性、1月の利上げ一巡シナリオ、160円台のドル円の行方、およびAI相場の失速やインフレ再燃の可能性について報じられている。",
-      "background": "一般論として、金利上昇やインフレ動向、AI関連の市場評価は株価や為替に大きな影響を与える。今回の確認済み情報としては、上記の見出しと概要に記載されたテーマが挙げられるが、具体的な統計やFRBの決定事項はこの情報だけでは確認できない。",
-      "japan_impact": "米国の利上げ動向や160円台のドル円の行方は、日本の輸入物価や為替相場を通じて経済に影響を与える可能性がある。",
+      "overview": "米国のインフレ再燃やAI相場の失速を背景に、FRBの0.50%利上げの可能性や、利上げ一巡のシナリオ、160円台のドル円相場の行方が議論されている。",
+      "background": "一般論として米国の金融政策はドル円相場や世界経済に多大な影響を与える。今回の確認済み情報としては、FRBの利上げ動向、AI相場、160円台のドル円相場が注目されている点のみ。",
+      "japan_impact": "ドル円が160円台で推移する可能性や米国の金融政策の動向が、日本の輸入物価や為替市場に影響を与える。",
       "scenarios": {
-        "optimistic": "FRBの利上げが一巡し、インフレが落ち着くことで、米国経済のソフトランディングと円安・ドル高の適度な修正が実現するシナリオ。",
-        "base": "インフレ再燃や追加利上げの観測がくすぶり、ドル円の高止まりや米国株の調整局面が継続するシナリオ。",
-        "pessimistic": "大幅な利上げやAI相場の失速が米国経済に深刻な打撃を与え、世界的な金融市場の混乱や急激な為替変動を引き起こすシナリオ。"
+        "optimistic": "FRBの利上げが1月に一巡し、米国のインフレが鎮静化することで、過度な円安・ドル高が修正される。",
+        "base": "米国の金融引き締め長期化観測と利上げを巡る思惑が交錯し、160円台を中心とした神経質な為替推移が続く。",
+        "pessimistic": "予想を超える米国のインフレ再燃によりFRBが追加の大幅利上げを余儀なくされ、ドル高・円安がさらに進行する。"
       },
       "watch_points": [
-        "FRBの利上げ方針や金融政策の決定",
-        "米国のインフレ指標および雇用統計の動向",
-        "ドル円相場（160円台の推移）の動き"
+        "米国のインフレ指標（CPI等）の動向",
+        "FRBの利上げ方針に関する公式発表",
+        "ドル円相場の160円台における推移"
       ],
       "importance": 4,
-      "uncertainty": "記事の概要のみであり、実際の経済指標の数値やFRBの具体的な政策決定は確認できない。",
-      "evidence_limits": "入力された見出しと概要のテキストのみに依存しており、本文の詳細なデータや背景事実は含まれていない。"
+      "uncertainty": "具体的なFRBの政策決定や為替介入の有無などは見出し・概要からは確認できない。",
+      "evidence_limits": "入力情報はタイトルと短い要約のみであり、具体的な数値データや政策文書の裏付けはない。"
     },
     {
       "id": "2",
-      "title": "日銀が見据える「インフレのノルム」",
-      "summary": "日銀が見据える「インフレのノルム」 日本経済新聞",
-      "source": "日本経済新聞",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTGhjQ0UwY0FsN1hjZXhJbUdfQUM2RGJnZWVaRmFNV1lkMWt1MTBHTDJQczAzcVJ2MGM1eTJoYjR6TElOaENtWTZlS3Y2aFJXSTlOenIzZWxsR0Fjbk0zUDFCdVRxZmtyTW1PaQ?oc=5",
-      "overview": "日銀が見据える「インフレのノルム（規範・常識）」について日本経済新聞が報じている。",
-      "background": "一般論として、中央銀行がインフレのノルムを重視するのは、賃金と物価の好循環が定着しているかを見極めるためである。今回の確認済み情報としては、日銀がインフレのノルムに注目しているという点のみである。",
-      "japan_impact": "日銀の金融政策決定や今後の利上げ観測、国内の賃金・物価動向に影響を与える可能性がある。",
+      "title": "【ヤフコメで話題】「米国の金融政策と物価高の連鎖」「利上げ・円安が日本の物価高に波及」 - 世界経済の動揺と生活への影響",
+      "summary": "【ヤフコメで話題】「米国の金融政策と物価高の連鎖」「利上げ・円安が日本の物価高に波及」 - 世界経済の動揺と生活への影響 Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNZWlHb1pFWjBRcUNvcEpzeVlaQTlNdVdfUm4tQWVpVnVERGVhSDNjaEprUDZJMGJiZkFuSWxwZkJhNWZDUHByR3ZCelZpdkN0VkpDOHVRZ2JPaG05S3F5NXhxYkQ5d0pZUGJ0YzhYRnFDTi0zVmFkeHVSWm54TFE?oc=5",
+      "overview": "米国の金融政策と物価高の連鎖、および利上げ・円安が日本の物価高に波及する問題がネット上で話題となっている。",
+      "background": "一般論として、米国の利上げに伴うドル高円安は輸入コストの上昇を通じて日本の物価高を加速させる要因となる。",
+      "japan_impact": "輸入物価の上昇を通じて国内の生活コストや消費者物価に直接的な負担がかかる。",
       "scenarios": {
-        "optimistic": "インフレのノルムが定着し、健全な経済成長と賃金上昇を伴う正常化プロセスが円滑に進むシナリオ。",
-        "base": "物価動向を見極めつつ、日銀が慎重な姿勢を維持し、市場との対話を続けるシナリオ。",
-        "pessimistic": "インフレのノルムの浸透が期待外れに終わり、政策運営が難航して市場の不確実性が高まるシナリオ。"
+        "optimistic": "米国経済の安定と円安圧力の緩和により、日本国内の物価高騰が一服する。",
+        "base": "米国の物価高と金融政策の影響が継続し、日本国内でも高止まりした物価への懸念が続く。",
+        "pessimistic": "米国でのインフレと利上げが激化し、急速な円安を通じて日本の生活物価が一層圧迫される。"
       },
       "watch_points": [
-        "日銀の金融政策に関する公式見解",
-        "国内の物価および賃金の動向",
-        "市場における日銀の利上げ観測の織り込み具合"
+        "米国の物価・金融政策の日本への波及状況",
+        "国内の消費者物価指数の推移",
+        "世論や生活者意識の変化"
       ],
-      "importance": 4,
-      "uncertainty": "見出しと短い概要のみであり、日銀が具体的にどのようなインフレのノルムを想定し、どう政策に反映させるかは確認できない。",
-      "evidence_limits": "入力情報の文字数が極めて少なく、詳細な背景や文脈が欠けている。"
+      "importance": 3,
+      "uncertainty": "ヤフコメでの議論という性質上、具体的な経済統計や政府の対策などの詳細な事実は確認できない。",
+      "evidence_limits": "SNSやコメント欄での話題に基づく概要であり、具体的な経済統計データは含まれていない。"
     },
     {
       "id": "3",
-      "title": "NZ中銀は政策金利見通し、インフレ見通し引き上げ",
-      "summary": "NZ中銀は政策金利見通し、インフレ見通し引き上げ みんかぶ FX/為替",
-      "source": "みんかぶ FX/為替",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zTVp1NDRkRTFhZDVVTjF2MW44d085b2FvOGZKc0lfMTRtckFldUR3dmRHdTQwclVxRDczY0lYSVlHRW9QWF9EZA?oc=5",
-      "overview": "ニュージーランド（NZ）中銀が政策金利見通しおよびインフレ見通しを引き上げたことが報じられている。",
-      "background": "一般論として、中銀による金利見通しやインフレ見通しの引き上げは、インフレ圧力の持続や追加引き締めへの警戒感を示す。今回の確認済み情報としては、NZ中銀がこれらの見通しを引き上げたという事実のみである。",
-      "japan_impact": "オセアニア通貨の動向を通じて、日本の為替市場や投資家心理に限定的な影響を与える可能性がある。",
+      "title": "【若田部昌澄×河野龍太郎】名目GDP15.2％増でも実質はたったの「2.7％増」、高市積極財政で成長力は高まるか？前日銀副総裁とエコノミストが徹底討論！【日本経済対談・前編】",
+      "summary": "【若田部昌澄×河野龍太郎】名目GDP15.2％増でも実質はたったの「2.7％増」、高市積極財政で成長力は高まるか？前日銀副総裁とエコノミストが徹底討論！【日本経済対談・前編】 ダイヤモンド・オンライン",
+      "source": "ダイヤモンド・オンライン",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWlBDSkVqTlFVUmdZSzV4UXBjUXdpdjJoYjdQZkVOT01jb2h4Tk83V0F1TjVOUU50SzZXOTQtYUdvQlVrUUNZR01HU3Y?oc=5",
+      "overview": "前日銀副座長とエコノミストによる対談で、名目GDPと実質GDPの乖離や高市積極財政による成長力への影響が議論されている。",
+      "background": "一般論として、名目成長率と実質成長率の差はインフレ率やデフレからの脱却状況を反映する。今回の確認済み情報としては、名目GDP15.2％増に対し実質2.7％増という数字と高市積極財政についての対談が行われたこと。",
+      "japan_impact": "日本の財政政策や経済成長戦略、GDPの統計データを巡る評価が国内の経済議論に影響を与える。",
       "scenarios": {
-        "optimistic": "インフレが抑制され、利上げ見通しの引き上げが適切に経済を安定させるシナリオ。",
-        "base": "高金利環境がしばらく維持され、NZドルの値動きや経済成長に影響を与えるシナリオ。",
-        "pessimistic": "過度なインフレと追加引き締めが景気を冷え込ませ、金融市場に波乱を呼ぶシナリオ。"
+        "optimistic": "積極財政や経済対策が成長力を押し上げ、実質的な経済成長につながる道筋が評価される。",
+        "base": "名目値と実質値の乖離や財政規律を巡る議論が続き、景気刺激策の効果を見極める局面が続く。",
+        "pessimistic": "物価高に実質成長が追いつかず、財政悪化の懸念だけが強まる。"
       },
       "watch_points": [
-        "NZ中銀の実際の政策金利の決定",
-        "NZ国内のインフレ指標の推移",
-        "NZドルを含む為替市場の反応"
+        "GDP統計の改定や詳細な内訳",
+        "政府・与党の財政出動に関する方針",
+        "エコノミスト間の景気評価"
       ],
       "importance": 3,
-      "uncertainty": "見出しと概要以外の詳細な数値や背景理由は確認できない。",
-      "evidence_limits": "入力情報が短文のニュース概要のみに限定されている。"
+      "uncertainty": "対談の具体的な論旨や合意点は見出しと概要からは詳細に確認できない。",
+      "evidence_limits": "対談のタイトルの言及のみで、発言の詳細や文脈は不明である。"
     },
     {
       "id": "4",
-      "title": "【株価はFRBの\"ハト派転換\"次第】エコノミスト末廣徹／政治不安と利上げが招く調整局面／米雇用統計が示す“停滞感”／米金利5%は「買い」の水準か／日銀 利上げ“伝達”の思惑【The Priority】",
-      "summary": "【株価はFRBの\"ハト派転換\"次第】エコノミスト末廣徹／政治不安と利上げが招く調整局面／米雇用統計が示す“停滞感”／米金利5%は「買い」の水準か／日銀 利上げ“伝達”の思惑【The Priority】 TBS NEWS DIG",
-      "source": "TBS NEWS DIG",
-      "date": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16cFRMRWxSSFczNTFBX0dWd3psYUVfV3VrV0xpR3lBNzVqMm84YWIwSjBWclV3alpUM3BJamZGRlpvTDFCNkVPQWJJM1NGWlROeDE0b01PY1lnX1lzak1NX1lkZWVQelR0d1c2Nm1hVXQyMVU2?oc=5",
-      "overview": "エコノミストの末廣徹氏の見解として、株価はFRBのハト派転換次第であること、政治不安と利上げによる調整局面、米雇用統計の停滞感、米金利5%の水準、および日銀の利上げ伝達の思惑が取り上げられている。",
-      "background": "一般論として、米国の金融政策の方向性や雇用統計、政治リスクは世界的な株式市場や金利に強い影響を与える。今回の確認済み情報としては、提示されたトピックに関する専門家の議論が行われている点である。",
-      "japan_impact": "米国の金利や株価の動向、および日銀の政策思惑を通じて、日本の株式市場や為替相場に直接的な影響を与える。",
+      "title": "現実味帯びる米連続利上げ CPIが後押し",
+      "summary": "現実味帯びる米連続利上げ CPIが後押し 日本経済新聞",
+      "source": "日本経済新聞",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zT014YUN3TGNsOFFnWjY0dnlZU1hXRW03NjlKTVpyczd5UUtuR21Zcm1lMjAwVVVJNkdHY056blZhaGRZdktySW9xZWdsem9Ublo5cmFVTWJ0QVhjMTBsdm1RZlhub2J3TWFZcg?oc=5",
+      "overview": "消費者物価指数（CPI）の結果を後押しとして、米国における連続利上げの現実味が増していると報じられている。",
+      "background": "一般論として、CPIの上昇は中央銀行にインフレ抑制のための利上げを促す。今回の確認済み情報としては、CPIを根拠に米国の連続利上げの現実味が増している点。",
+      "japan_impact": "米国の連続利上げ観測が強まることで、日米金利差を意識した円売り・ドル買い圧力が意識されやすくなる。",
       "scenarios": {
-        "optimistic": "FRBがハト派に転換し、米金利低下と株価の持ち直し、日銀の政策伝達が市場に安心感を与えるシナリオ。",
-        "base": "米国の停滞感や政治不安、金利の動向を巡り、市場が神経質な値動きを続けるシナリオ。",
-        "pessimistic": "FRBのハト派転換が遅れ、高金利長期化や政治不安が重なって日米の市場で大幅な調整や混乱が生じるシナリオ。"
+        "optimistic": "CPIの伸びが市場予想を下回り、連続利上げ観測が後退して金融市場が落ち着きを取り戻す。",
+        "base": "予想通りのCPI上昇を受け、FRBが段階的な利上げを継続し、市場もそれを織り込んでいく。",
+        "pessimistic": "予想を上回るCPIにより連続利上げが確実視され、世界的な金融市場の動揺や急激な為替変動を引き起こす。"
       },
       "watch_points": [
-        "FRBの政策スタンス（ハト派転換の有無）",
-        "米国の雇用統計や金利水準（5%前後の推移）",
-        "日銀の政策に関する発言や思惑"
+        "米国の消費者物価指数（CPI）の具体的数値",
+        "FRB高官の発言内容",
+        "債券市場における金利の動き"
       ],
-      "importance": 5,
-      "uncertainty": "専門家の具体的な発言内容の全貌や、今後の市場の実際の反応は、この概要だけでは確認できない。",
-      "evidence_limits": "番組や記事のタイトルと概要の列挙であり、詳細な発言の背景データや統計値はない。"
+      "importance": 4,
+      "uncertainty": "どの月のCPIを指しているのか、具体的な数値は見出し・概要からは確認できない。",
+      "evidence_limits": "日経新聞の見出しと短い概要のみで、統計の具体的な数値や背景データがない。"
     },
     {
       "id": "5",
-      "title": "来週のドル円相場はどうなる？12/7週のイベント予定「12月FOMC・米CPIでFRBの追加利上げ観測は強まるか？」 2026年12月6日",
-      "summary": "来週のドル円相場はどうなる？12/7週のイベント予定「12月FOMC・米CPIでFRBの追加利上げ観測は強まるか？」 2026年12月6日 外為どっとコム",
-      "source": "外為どっとコム",
-      "date": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzWjB2OV92bGh3YnVQdGlnZ0RxT2NSVW1YNV9ZWHk4cmlTcUp4UFRYcGtJcXpBY3ZYUDlpZmZidk4zZnBVaTBiUF84UkpaYVRNQmZQOF9LWGFTSkMycXdqcTZLUQ?oc=5",
-      "overview": "12/7週のイベント予定として、12月FOMCや米CPIを控え、FRBの追加利上げ観測が強まるかがドル円相場の焦点として報じられている。",
-      "background": "一般論として、米国のFOMCや消費者物価指数（CPI）の発表前は、市場参加者が結果を警戒して為替や株価が変動しやすくなる。今回の確認済み情報としては、注目イベントのスケジュールと利上げ観測の有無が焦点である点である。",
-      "japan_impact": "米CPIやFOMCの結果次第でドル円相場が大きく変動し、日本の輸入企業や金融市場に影響を及ぼす。",
+      "title": "日銀が1.5％に利上げへ インフレ抑制 3カ月に1回ペース（毎日新聞）",
+      "summary": "日銀が1.5％に利上げへ インフレ抑制 3カ月に1回ペース（毎日新聞） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UemV3RHQ1eFgtZW5zRXY0Y0hvcTNrRnE3QTQzTF8xNXloaWZobTVBM1M2ZGhnQlYxUUZCNmJwWGQ4Mk9fUlVoYWM5dVBaS2Z5ZHVkZHVwdGpsX28zLUtlWjhYamFxcGFkYTgwWEExRU1PN1hadC1Zb2FvMDd0Uk0?oc=5",
+      "overview": "インフレ抑制のため、日銀が1.5％への利上げを視野に入れ、3か月に1回ペースでの実施を検討していると報じられている。",
+      "background": "一般論として、中央銀行がインフレ抑制のために利上げを行う場合、段階的な利下げペースや金利水準の目標が設定される。今回の確認済み情報としては、日銀が1.5％への利上げと3か月に1回ペースが言及されている点。",
+      "japan_impact": "日本の金利上昇を通じて、住宅ローン金利や企業の資金調達コスト、国内の消費・投資行動に直接的な影響を与える。",
       "scenarios": {
-        "optimistic": "米CPIが予想を下回り、追加利上げ観測が後退して、ドル円相場が落ち着きを取り戻すシナリオ。",
-        "base": "イベント通過まで市場の様子見ムードと小幅な値動きが続き、結果に応じて一時的な乱高下が見られるシナリオ。",
-        "pessimistic": "米CPIが上振れし、FRBの追加利上げ観測が急激に強まることで、ドル円のさらなる急変動や市場の動揺を招くシナリオ。"
+        "optimistic": "適切なペースでの利上げにより物価と景気が安定し、日本経済の正常化が進む。",
+        "base": "インフレ抑制のため日銀が慎重に利上げを模索し、市場との対話を続けながら段階的な金利引き上げが行われる。",
+        "pessimistic": "想定を超えるペースの利上げが景気の冷え込みを招き、企業業績や個人消費に悪影響を与える。"
       },
       "watch_points": [
-        "12月FOMCの結果および声明",
-        "米国の消費者物価指数（CPI）の発表値",
-        "発表直後のドル円相場の反応"
+        "日銀の金融政策決定会合の公表文および総裁会見",
+        "国内の物価・賃金動向",
+        "市場金利および長期金利の推移"
       ],
       "importance": 5,
-      "uncertainty": "実際の経済指標の数値やFOMCの結果は、未来の予定であるためこの情報だけでは確認できない。",
-      "evidence_limits": "イベントの予定と注目点を伝える概要のみであり、結果データは含まれていない。"
+      "uncertainty": "この方針が正式決定されたものか、将来の予測や観測に基づくものかは見出し・概要だけでは確認できない。",
+      "evidence_limits": "毎日新聞の報道に基づく見出しと概要のみであり、日銀の正式な政策文書や決定会合の詳細は含まれていない。"
     }
   ]
 }
