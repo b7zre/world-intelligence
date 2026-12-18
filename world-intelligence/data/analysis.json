@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:30:36.877524+00:00",
+  "generated_at": "2026-12-18T01:31:33.823127+00:00",
   "model": "gemini-3.5-flash-lite",
   "basis": "News titles and RSS summaries only; not full-article verification",
   "analyses": [
@@ -10,118 +10,118 @@
       "source": "外為どっとコム",
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XUTF3VmpldjRVRGh0S05NVWM2d2lLVDE4c0l6Vjg4WG5nYXpSb2lfWjNKdHRzY1RiYWpZT0ZrRnJfU3FmOVowTVo1YXhBcG9ObklyVUFtdW9iNVl4R3hnWjREVQ?oc=5",
-      "overview": "豪ドル円は104円台の維持が焦点となっており、米国株の軟調が重しとなる中、豪雇用統計や日銀会合への注目が集まっている。",
-      "background": "一般論として、豪ドルは資源国通貨およびリスク性資産として米国株や世界経済の動向の影響を受けやすい。今回の確認済み情報では、米国株の軟調さが豪ドル円の上値を押さえる要因として指摘されている。",
-      "japan_impact": "日銀会合への注目が言及されており、今後の日本の金融政策変更が円相場や豪ドル円のクロス円取引に影響を与える可能性がある。",
+      "overview": "豪ドル円は104円台の維持が焦点となっており、米国株の軟調さが重しになる中、豪雇用統計と日銀会合が注目されている。",
+      "background": "一般的に豪ドルは資源国通貨として米国株や中国経済の動向、雇用情勢の影響を受けやすい。今回は米国の株価動向と今後の日銀・豪州のイベントが材料視されている。",
+      "japan_impact": "日銀会合への注目度が指摘されており、日本の金融政策の方向性が円相場や豪ドル円のクロス円取引に影響を与える可能性がある。",
       "scenarios": {
-        "optimistic": "米国株の持ち直しや豪雇用統計の堅調さを背景に、豪ドル円が104円台を維持・回復する。",
-        "base": "米国株の軟調継続や日銀会合への警戒感から、104円台を巡る方向感の乏しい値動きが続く。",
-        "pessimistic": "米国株のさらなる下落や豪経済の減速懸念が強まり、豪ドル円が104円台を割り込んで下落する。"
+        "optimistic": "米国株が持ち直し、豪雇用統計が市場予想を上回れば、豪ドル円は104円台を維持・上昇するシナリオ。",
+        "base": "米国株の軟調さが重しとなり、日銀会合や豪雇用統計の結果を前に104円台を挟んだ一進一退の推移となるシナリオ。",
+        "pessimistic": "米国株の下げが加速し、雇用統計や日銀会合の結果がネガティブに作用した場合、104円台を割り込んで下落するシナリオ。"
       },
       "watch_points": [
         "豪雇用統計の結果",
-        "日銀会合の動向と政策判断",
-        "米国株の価格推移"
+        "日銀会合の動向",
+        "米国株の価格動向"
       ],
       "importance": 3,
-      "uncertainty": "日銀会合の具体的な決定内容や豪雇用統計の数値は概要からは確認できない。",
-      "evidence_limits": "入力された見出しと概要のみに基づいており、実際の統計数値や会合の詳細は不明。"
+      "uncertainty": "具体的な雇用統計の数値や日銀会合の決定内容は、見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報からは日時と一般的な材料（米国株の軟調、豪雇用統計、日銀会合、104円台の維持）以外の詳細な経済指標の数値や政策決定内容は確認できない。"
     },
     {
       "id": "2",
-      "title": "米連邦準備制度理事会（FRB）副議長ボウマン氏：インフレ上振れリスクは依然残存、追加利上げ前に情勢を注視する必要",
-      "summary": "米連邦準備制度理事会（FRB）副議長ボウマン氏：インフレ上振れリスクは依然残存、追加利上げ前に情勢を注視する必要 BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02UUJ2ckNJSXFOVXF2SWplMmlFX21ELTdmV2hfcC1IMmJycUJzMHRQMHhaLVpfR3JZbDhqSGlqb1lvQVI1YVZXd0ZvcUhjZEN2ZlpHOUxhcFhCU1JCNWR4M3NmMG5vNklJQXA1NW9mWWFJR1RQ?oc=5",
-      "overview": "FRBのボウマン副議長が、インフレ上振れリスクが依然残存しているため、追加利上げ前に情勢を注視する必要があると述べた。",
-      "background": "一般論として、FRBの高官発言は米国の金融政策の方向性を占う手がかりとなる。今回の確認済み情報では、インフレ上振れリスクの存在と慎重姿勢が示されている。",
-      "japan_impact": "米国の金利動向や金融政策の方向性は、日米金利差を通じてドル円相場や日本市場全体に波及する。",
+      "title": "今日のFX予想： ドル円反落 日銀利上げ・植田総裁会見に注目 2026/12/18",
+      "summary": "今日のFX予想： ドル円反落 日銀利上げ・植田総裁会見に注目 2026/12/18 外為どっとコム",
+      "source": "外為どっとコム",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tVFNPMnZNdGdwOTdCZVkxV2pDbzlodWg0b3JzV3JSSk11R2hsZ21KS0R0dzNyOW9WbXk5ay1BY0RpdzB2RjZmaHFSb3dEQVJ5ZGFGQWRKWFpXVFVUYVhocTNzOA?oc=5",
+      "overview": "ドル円が反落する中、日銀の利上げや植田総裁の会合・会見に市場の注目が集まっている。",
+      "background": "一般的にドル円相場は日米の金利差や金融政策の方向性、日銀総裁の発言内容に強く左右される。",
+      "japan_impact": "日銀の利上げ観測や植田総裁の発言は、国内の金利環境や為替市場を通じて日本経済全体に直接的な影響を与える。",
       "scenarios": {
-        "optimistic": "インフレの鎮静化が確認され、FRBが追加利上げを見送り、市場の不確実性が低下する。",
-        "base": "インフレ上振れリスクを警戒しつつ、FRBが情勢の様子見を継続する。",
-        "pessimistic": "インフレ指標が再び悪化し、FRBが追加利上げへ舵を切ることで金融市場に動揺が走る。"
+        "optimistic": "日銀会合で追加利上げ等が市場にポジティブに消化され、ドル円の反落圧力が緩和するシナリオ。",
+        "base": "日銀の決定や植田総裁会見のトーンを見極めようと、ドル円が方向感を模索する展開が続くシナリオ。",
+        "pessimistic": "日銀の政策決定や総裁会見が市場の予想と異なり、急激な円高・ドル安や市場の混乱を招くシナリオ。"
       },
       "watch_points": [
-        "今後の米インフレ関連経済指標",
-        "FRB高官の発言内容",
-        "追加利上げに関する市場の織り込み状況"
+        "日銀の利上げに関する決定内容",
+        "植田総裁の会見での発言",
+        "ドル円の反落トレンドの継続性"
       ],
       "importance": 4,
-      "uncertainty": "どのようなデータや期間を基準にインフレリスクを評価しているかの詳細データは見出し・概要だけでは確認できない。",
-      "evidence_limits": "ボウマン副議長のコメントの抜粋のみで、文脈や具体的な経済指標の数値は不足している。"
+      "uncertainty": "会合の具体的な決定事項や総裁会見の詳細は見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報からは日銀利上げや植田総裁会見に注目が集まっている点、ドル円が反落しているという事実以外は確認できない。"
     },
     {
       "id": "3",
-      "title": "【AI相場の失速か、インフレ再燃か】米国経済、FRBの「0.50％利上げ」に耐えられるか？ 1月に利上げ一巡となるシナリオと160円台ドル円の行方（THE GOLD ONLINE（ゴールドオンライン））",
-      "summary": "【AI相場の失速か、インフレ再燃か】米国経済、FRBの「0.50％利上げ」に耐えられるか？ 1月に利上げ一巡となるシナリオと160円台ドル円の行方（THE GOLD ONLINE（ゴールドオンライン）） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wQUJzS1RMbmFsUHAwbzF0WHE1eWY1RjY3MVgyN28ybFBpMDFBbjBDNmUwd3U1Sy1VNlRZTmlJR3JFZ3FnWVNTczFMMVZqc2pxVjJhNHRzblA0OFpseWE0RzZOQThDX0c1MHZ5YXVKSTA1anUtYWJCeVVEZW5LbVE?oc=5",
-      "overview": "米国経済におけるAI相場の失速やインフレ再燃のリスク、FRBの利上げの行方、および160円台のドル円の動向が議論されている。",
-      "background": "一般論として、米国の金利水準と株式市場（特にAIなどのハイテク株）の動向は、グローバルな資金フローや為替市場に大きな影響を与える。今回の確認済み情報では、0.50%利上げへの耐性や1月での利上げ一巡シナリオが挙げられている。",
-      "japan_impact": "ドル円が160円台の推移となっている場合、日本の輸入物価や為替介入への警戒感を通じて国内経済に直接的な影響を与える。",
+      "title": "ECB、0.25%利上げ決定 中東発インフレで2会合ぶり",
+      "summary": "ECB、0.25%利上げ決定 中東発インフレで2会合ぶり 日本経済新聞",
+      "source": "日本経済新聞",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NMmlyWGxmR05tNmZwZTFiMEtqd1RiUUpNanBrSVNfV0tqTHEyMENJanB2OEcyX3dCa2pDeEsyN2tyRk0wNEFGX1lQTkxYQmtLOWpVRXNQbTNVcnAtclNKaFRsUTFLTEYtdXFIYg?oc=5",
+      "overview": "欧州中央銀行（ECB）は、中東発のインフレを受けて2会合ぶりとなる0.25%の利上げを決定した。",
+      "background": "地政学リスク（中東情勢など）によるサプライチェーンの混乱やエネルギー価格の上昇は、世界的な輸入インフレ圧力を高める要因となる。",
+      "japan_impact": "欧州の利上げ継続は、世界的な金融引き締め環境の継続やユーロ相場を介して日本の輸入物価や為替に間接的な影響を与える。",
       "scenarios": {
-        "optimistic": "インフレが落ち着き1月に利上げが一巡、AI相場も再浮上してドル円が安定する。",
-        "base": "高金利とインフレ再燃リスクへの警戒が続き、米国経済や為替が不安定な推移を見せる。",
-        "pessimistic": "FRBの利上げが米国経済やAI相場を直撃し、景気後退や急激な市場変動を引き起こす。"
+        "optimistic": "中東発のインフレ圧力が一過性に留まり、ECBの追加利上げ観測が後退して市場が安定するシナリオ。",
+        "base": "高インフレに対応してECBが引き締め姿勢を維持し、欧州経済の減速懸念と金利高が並存するシナリオ。",
+        "pessimistic": "中東情勢の悪化に伴うインフレがさらに深刻化し、ECBが予想を超える追加利上げや景気抑制策を余儀なくされるシナリオ。"
       },
       "watch_points": [
-        "FRBの利上げ方針と実際の決定",
-        "AI関連株を中心とした米国株の動向",
-        "ドル円相場の160円台における推移"
+        "中東情勢の動向とインフレへの波及",
+        "ECBの今後の金融政策スタンス",
+        "欧州経済指標の推移"
       ],
       "importance": 4,
-      "uncertainty": "160円台のドル円や0.50%利上げの背景にある具体的な前提条件は見出し・概要だけでは確認できない。",
-      "evidence_limits": "外部メディアの特集記事のタイトルに基づく言及であり、記事全体の詳細な論拠やデータは含まれていない。"
+      "uncertainty": "中東のどの事象がどうインフレに結びついたかの詳細や、今後の具体的スケジュールは見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報は「ECB、0.25%利上げ決定 中東発インフレで2会合ぶり」という点のみ。"
     },
     {
       "id": "4",
-      "title": "豪ドル円見通し｜105円割れはあるか？豪州経済に減速の兆し、RBA利上げ終了観測と豪GDP・AI関連株の動向に注目 2026年12月1日",
-      "summary": "豪ドル円見通し｜105円割れはあるか？豪州経済に減速の兆し、RBA利上げ終了観測と豪GDP・AI関連株の動向に注目 2026年12月1日 外為どっとコム",
-      "source": "外為どっとコム",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zb0xkWDh6LVIzQVpNTnJiLWFzRVdLN1RpQ0F0WkFaRm1RTXcxa2RaaGhSSzBVMU5GVUZyVkpjZnNGbXdxbkM3Yi10bWdjdUNMZzY3SzFDSklfaUxuWkJic1hhNA?oc=5",
-      "overview": "豪州経済に減速の兆しが見られる中、RBAの利上げ終了観測や豪GDP、AI関連株の動向を背景に、豪ドル円が105円を割るかどうかが注目されている。",
-      "background": "一般論として、豪州は中国経済や世界的な資源需要、ハイテク産業の動向に左右されやすい。今回の確認済み情報では、豪州経済の減速兆候とRBAの利上げ終了観測が挙げられている。",
-      "japan_impact": "クロス円の代表例である豪ドル円の変動は、日本の個人投資家のFX取引や豪州関連の投資動向に影響を与える。",
+      "title": "フィリピン中銀、5.75%に利上げ 根強いインフレに対応",
+      "summary": "フィリピン中銀、5.75%に利上げ 根強いインフレに対応 日本経済新聞",
+      "source": "日本経済新聞",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKaERkdUZrOUNOWEJzVFVPZ3NDYlprNWRMODZmLU11cGZ1WUk0cHFIRENXZzVEdkFBczBpaUR5cElFOUhkUWU3RWdqYTgxX3N4X09wMmNLSkdhWDRkTEpGMEQ3aFhjSjcwQmtONA?oc=5",
+      "overview": "フィリピン中銀は、根強いインフレに対応するため政策金利を5.75%に引き上げた。",
+      "background": "新興国においては、米国の金融政策動向や国内の物価高騰に対応するため、各国中央銀行が利上げを実施するケースが見られる。",
+      "japan_impact": "日本とフィリピン間の貿易や投資、現地に進出する日系企業へのコスト面・資金調達面で間接的な影響が生じる可能性がある。",
       "scenarios": {
-        "optimistic": "豪GDPやAI関連株が持ち直し、豪ドル円が105円台を維持・回復する。",
-        "base": "豪州の景気減速観測とRBAの利上げ終了観測が意識され、上値の重い展開が続く。",
-        "pessimistic": "景気減速が鮮明になり、豪ドル円が105円を大きく割り込んで下落する。"
+        "optimistic": "利上げによりフィリピン国内のインフレが早期に鎮静化し、経済成長と物価のバランスが回復するシナリオ。",
+        "base": "根強いインフレに対応して高金利環境が維持され、景気の減速とインフレ抑制の綱引きが続くシナリオ。",
+        "pessimistic": "度重なる利上げにもかかわらずインフレが収まらず、景気悪化と通貨・金融市場の不安定化が同時進行するシナリオ。"
       },
       "watch_points": [
-        "豪州のGDPなど主要経済指標",
-        "RBA（豪準備銀行）の金融政策スタンス",
-        "AI関連株を含むグローバル株式市場の動向"
+        "フィリピンの物価上昇率（インフレ率）の推移",
+        "フィリピン中銀の追加引き締め余地",
+        "現地経済への影響"
       ],
       "importance": 3,
-      "uncertainty": "GDPの具体的な成長率やRBAの次回会合のスケジュールは見出し・概要だけでは確認できない。",
-      "evidence_limits": "過去（2026年12月1日）の記事見出しに基づくため、その後の状況変化は確認できない。"
+      "uncertainty": "前回の金利からの引き上げ幅や具体的な経済指標の数値は見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報はフィリピン中銀が5.75%に利上げしたこと、その理由が根強いインフレ対応であるという点のみ。"
     },
     {
       "id": "5",
-      "title": "下落続く原油価格、期待インフレ率の低下促す",
-      "summary": "下落続く原油価格、期待インフレ率の低下促す 日本経済新聞",
-      "source": "日本経済新聞",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WUkVpemE2ZnVUOGxjOGJGRmszR2g1NnN3eDVuTm9qY1cwdkRjR2tudEdhY3F3Mjh4bEo1RXg0NzBubGxFMEdKVDlXS1Q5QWRaWDNqX3E3dWd5LV9UZlFTd3JJbERreEU1VkhkQw?oc=5",
-      "overview": "原油価格の下落が継続しており、それが期待インフレ率の低下を促している。",
-      "background": "一般論として、原油価格の変動はエネルギーコストを通じて全体の物価上昇率（インフレ率）や期待インフレ率に直接的な影響を与える。今回の確認済み情報では、原油の下落が期待インフレ率の低下要因となっていることが示されている。",
-      "japan_impact": "エネルギー価格の下落は、日本の輸入コスト負担を軽減させ、国内のインフレ圧力やエネルギー関連の価格高騰を和らげる効果がある。",
+      "title": "高インフレなお最大の焦点、米利上げの程度を左右＝シカゴ連銀総裁",
+      "summary": "高インフレなお最大の焦点、米利上げの程度を左右＝シカゴ連銀総裁 Reuters",
+      "source": "Reuters",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcUtVbHFta3A4TnpGaWxOSUtSV1pEN3p2UmhaTnhWcmhieERMdDMtTkN0V0dFbUpzR0VrMkxRd05KT29RVWoycU56ODNKa2lMNkNVSi1rSm40alAzWFFnZ2lJcnJCNTdjempMMW90VTYyRjhKNEdtcG5jM25nZWZZbzNUT0Z1dEJ1c2szWXQ0VmcwU2NReFVKVEltbw?oc=5",
+      "overview": "シカゴ連銀総裁は、高インフレが依然として最大の焦点であり、米国の利上げの程度を左右すると述べた。",
+      "background": "米国では物価の動向が連邦準備制度理事会（FRB）の金融政策（利上げの有無や程度）を決定する最重要の判断材料となっている。",
+      "japan_impact": "米国の利上げ方針や金利の方向性は、日米金利差を通じて円安・ドル高や日本の金融市場・輸出入に大きな影響を与える。",
       "scenarios": {
-        "optimistic": "原油安が定着してインフレ圧力が急速に後退し、各国中央銀行が金融緩和へ動きやすくなる。",
-        "base": "原油価格の下落が一服し、期待インフレ率も緩やかな推移に落ち着く。",
-        "pessimistic": "原油安が需要不足（世界的な景気後退）の表れとして解釈され、株式市場全体の急落につながる。"
+        "optimistic": "米国のインフレ率が低下傾向を示し、シカゴ連銀総裁を含むFRB高官が利上げ停止や緩和への道筋を意識しやすくなるシナリオ。",
+        "base": "高インフレの警戒感が続き、米国の利上げの程度や高金利の長期化を巡って金融市場が神経質な値動きを続けるシナリオ。",
+        "pessimistic": "インフレの再加速や高止まりを受け、FRBが想定以上の追加利上げや高金利維持を余儀なくされ、世界的な株安やドル高を誘発するシナリオ。"
       },
       "watch_points": [
-        "原油価格の継続的な値動き",
-        "主要国の期待インフレ率の推移",
-        "エネルギー供給や地政学リスクの変化"
+        "米国のインフレ指標の発表内容",
+        "FRB高官（シカゴ連銀総裁など）の発言",
+        "米国の利上げに関する政策スタンスの変化"
       ],
       "importance": 4,
-      "uncertainty": "原油価格下落の具体的な背景（産油国の動向や需要減など）は見出し・概要だけでは確認できない。",
-      "evidence_limits": "日本経済新聞の短い見出しと概要のみであり、価格の下落幅や期間に関する詳細な統計はない。"
+      "uncertainty": "シカゴ連銀総裁の具体的な氏名や、想定されている利上げの具体的な水準・時期は見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報はシカゴ連銀総裁が「高インフレなお最大の焦点、米利上げの程度を左右する」と述べたという点のみ。"
     }
   ]
 }
