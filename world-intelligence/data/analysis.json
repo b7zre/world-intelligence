@@ -1,127 +1,126 @@
 {
-  "generated_at": "2026-12-25T02:38:21.626657+00:00",
+  "generated_at": "2026-12-26T02:23:39.479501+00:00",
   "model": "gemini-3.5-flash-lite",
   "basis": "News titles and RSS summaries only; not full-article verification",
   "analyses": [
     {
       "id": "1",
-      "title": "米物価指標が固めた円の先安観 インフレ退治、遠いFRBの背中",
-      "summary": "米物価指標が固めた円の先安観 インフレ退治、遠いFRBの背中 日本経済新聞",
-      "source": "日本経済新聞",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzbEt0Mkhyd3NjNDU4R21CU2E3WDd0eGxwN3FMQ0VYMkMzVFdCclRaMV9RbjUxSkVWSzNreWNWWjFCVGRUTTVGMEtJckJMazE2OUNBb0JKcklZTjZmMDh2QnhIY0FMS3lleEVCdw?oc=5",
-      "overview": "米物価指標の結果を受け、円の先安観が強まり、FRBによるインフレ退治の難しさが意識されている。",
-      "background": "一般論として、米国のインフレ高止まりは米金利を高水準に維持させ、日米金利差から円安要因となる。今回の確認済み情報では、具体的な米物価指標の数値やFRBの政策決定は概要からは確認できない。",
-      "japan_impact": "円安が進行しやすい地合いとなり、輸入コスト上昇などを通じた日本経済への影響が懸念される。",
+      "title": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI -",
+      "summary": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI - みんかぶ FX/為替",
+      "source": "みんかぶ FX/為替",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lOUZBSzlRTXpZTklPRFdKN0d3RVRKY2M1ZlQ2OVlhWU5KU3hZUjVZUE1oZXE0TGVVdTE5NUlIYmVjbVdlV3NyWA?oc=5",
+      "overview": "今後2週間の予定として、米新議会発足、米雇用統計、FOMC議事録、日銀主な意見、豪CPIの公表が予定されている。",
+      "background": "一般論として、年末年始から1月前半にかけては日米の主要経済指標や政治イベントが集中し、金融市場の方向性を左右しやすい時期である。今回の確認済み情報では、具体的な日程や結果は記載されていない。",
+      "japan_impact": "日銀の主な意見などが予定されているため、日本の金融政策の先行きに関する思惑を通じて為替や株式市場に影響を与える可能性があるが、見出し・概要からは具体的な影響の程度は確認できない。",
       "scenarios": {
-        "optimistic": "米インフレが予想以上に鈍化し、FRBの利下げ観測が再浮上して円安圧力が和らぐシナリオ。",
-        "base": "米高金利が長期化し、底堅いドル高と円安基調が継続するシナリオ。",
-        "pessimistic": "インフレ再燃でFRBがさらなる引き締めを余儀なくされ、急激なドル高・円安が加速するシナリオ。"
+        "optimistic": "主要イベントが市場予想の範囲内で通過し、日米金融政策への過度な警戒感が後退して市場が安定する。",
+        "base": "米雇用統計やFOMC議事録、日銀関連の発表を受け、今後の利上げペースを巡る思惑で小幅に値動きが交錯する。",
+        "pessimistic": "米国の物価・雇用指標や新議会の動向が市場予想から大きく乖離し、金利・為替の乱高下を招く。"
       },
       "watch_points": [
-        "米国の主要物価指標の推移",
-        "FRB高官の発言や金融政策スタンス",
-        "為替市場における円相場の動向"
+        "米雇用統計の結果とFRBの動向",
+        "日銀の主な意見の内容",
+        "米新議会の発足に伴う政治・財政動向"
       ],
-      "importance": 4,
-      "uncertainty": "具体的な物価指標の数値やFRBの次の一手に関する詳細は、見出し・概要だけでは確認できない。",
-      "evidence_limits": "提供された見出しと概要以外の統計データや具体的発言は一切含まれていない。"
+      "importance": 3,
+      "uncertainty": "今後の予定一覧であり、個別の指標結果や政策判断の内容は一切不明。",
+      "evidence_limits": "入力情報からは予定されているイベント名のみが記載されており、数値や詳細な中身は確認できない。"
     },
     {
       "id": "2",
+      "title": "経済回顧２０２６＝日銀利上げ急ピッチ 円安阻止、継続に荒波も｜四国新聞WEB朝刊",
+      "summary": "経済回顧２０２６＝日銀利上げ急ピッチ 円安阻止、継続に荒波も｜四国新聞WEB朝刊 四国新聞",
+      "source": "四国新聞",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLYzBxc2pDZFNHYjNJc0ZKMlRrWlJFdjdUeWJaR2FGSWhlcm9iUmI0dGFoa29hUDJ1ckE5dVBONm9lcEcwZXNOSlRxLXBicEZMdlZvTWRlakNJNTlOa2RqQk1MdjF1Tng0OHZURXFGXzU5Z0hGQ1VV0gF8QVVfeXFMT2FMc3VyYkNlTGhub1F5cS1TQlREQjZvTDk1NlZpdC1zWS1UdU5YTDJ0aGthcHJuTmxKNXFMYTVhNGt6dnFRb0U2ODh0bTVIVGRmbWYxR1NRVThkTUFJbFpLWGZOeGQwc3VFLXpyYmdEaUFfS293anM3eTFFUA?oc=5",
+      "overview": "2026年の経済回顧として、日銀が急ピッチで利上げ（3回）を実施し、円安阻止に向けて荒波があったことが報じられている。",
+      "background": "一般論として、歴史的な円安局面において日銀は利上げによる通貨防衛と景気配慮のバランスを迫られる。今回の確認済み情報では、2026年に日銀が3回の利上げを急ピッチで行い、円安阻止を図ってきたことが示されている。",
+      "japan_impact": "急ピッチの利上げは国内の金利上昇や借入コスト増加につながる一方、円安抑制に向けた政策として国内経済に影響を与えたことが回顧されている。",
+      "scenarios": {
+        "optimistic": "過去の利上げの効果が円安の過度な進行を抑え、日本経済が安定的な物価・賃金上昇の好循環に乗る。",
+        "base": "今後も追加利上げの可能性や円安阻止を巡る環境変化への対応が継続的な課題となる。",
+        "pessimistic": "急激な利上げが景気回復の足かせとなり、金融市場や実体経済にさらなる荒波をもたらす。"
+      },
+      "watch_points": [
+        "2026年までの利上げ（3回）の経済への波及効果",
+        "今後の円安阻止に向けた日銀のスタンス",
+        "国内景気や物価の動向"
+      ],
+      "importance": 4,
+      "uncertainty": "2026年の回顧記事であり、今後の具体的な政策変更の断定はできない。",
+      "evidence_limits": "「日銀利上げ3回」「円安阻止、継続に荒波も」という過去の振り返りのみが確認できる。"
+    },
+    {
+      "id": "3",
+      "title": "日銀利上げ３回 円安阻止、継続に荒波も 経済回顧２０２６（５）",
+      "summary": "日銀利上げ３回 円安阻止、継続に荒波も 経済回顧２０２６（５） 福井新聞社",
+      "source": "福井新聞社",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pX1N4WFJ5MjRMbFNFVVBYWVRVc3lTS0xuMmhCZmwxTWRjYktOSHlLRGxfdVRHbU5DTmJCVnc2QXVSd2lZWDdsQWR3MWFPQzNLZUVmRk1iVGNLcXpTSHc?oc=5",
+      "overview": "経済回顧2026のシリーズとして、日銀が3回利上げを行い、円安阻止に向けた継続に荒波があることが伝えられている。",
+      "background": "一般論として、中央銀行の金融正常化局面では市場との対話や為替市場の変動対応が重要となる。今回の確認済み情報では、日銀による3回の利上げ実績と、円安阻止の難しさが指摘されている。",
+      "japan_impact": "金融政策の転換が国内の金利環境や企業活動、家計の負担に直接影響を与えていることが示唆されているが、見出しと概要のみでは詳細な統計や個別影響は確認できない。",
+      "scenarios": {
+        "optimistic": "これまでの利上げが適切に機能し、為替市場の過度な不安定さが和らぐ。",
+        "base": "円安阻止と景気下支えのバランスを取りながら、慎重な金融政策運営が続く。",
+        "pessimistic": "円安圧力が収まらず、追加の急速な利上げや景気悪化のリスクが意識される。"
+      },
+      "watch_points": [
+        "日銀のこれまでの利上げの評価",
+        "為替動向と政策対応の難易度"
+      ],
+      "importance": 3,
+      "uncertainty": "ID2と重複する内容の別メディアによる回顧記事であり、新規の詳細データはない。",
+      "evidence_limits": "見出しと概要の短文から、日銀が利上げを3回行ったこと以外の具体的数値は不明。"
+    },
+    {
+      "id": "4",
       "title": "【AI相場の失速か、インフレ再燃か】米国経済、FRBの「0.50％利上げ」に耐えられるか？ 1月に利上げ一巡となるシナリオと160円台ドル円の行方（THE GOLD ONLINE（ゴールドオンライン））",
       "summary": "【AI相場の失速か、インフレ再燃か】米国経済、FRBの「0.50％利上げ」に耐えられるか？ 1月に利上げ一巡となるシナリオと160円台ドル円の行方（THE GOLD ONLINE（ゴールドオンライン）） Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wQUJzS1RMbmFsUHAwbzF0WHE1eWY1RjY3MVgyN28ybFBpMDFBbjBDNmUwd3U1Sy1VNlRZTmlJR3JFZ3FnWVNTczFMMVZqc2pxVjJhNHRzblA0OFpseWE0RzZOQThDX0c1MHZ5YXVKSTA1anUtYWJCeVVEZW5LbVE?oc=5",
-      "overview": "米国経済の動向に関して、AI相場の失速やインフレ再燃、FRBの利上げ、160円台のドル円相場の行方が議論されている。",
-      "background": "一般論として、米国経済の過熱やインフレは金融引き締め策を長期化させる要因となる。確認済み情報では、AI相場の動向や0.50%利上げの是非、1月利上げ一巡の可能性、160円台のドル円が論点となっていること以外は不明。",
-      "japan_impact": "160円台のドル円の行方は、日本の輸入物価や企業の業績、海外展開に多大な影響を与える。",
+      "overview": "米国経済において、AI相場の失速やインフレ再燃の懸念に加え、FRBの利上げ（0.50%の可能性や一巡シナリオ）、160円台のドル円の行方が議論されている。",
+      "background": "一般論として、米国のインフレ動向やFRBの利上げ・利下げといった金融政策は、日米金利差を通じてドル円相場や株式市場に大きな影響を与える。今回の確認済み情報では、米国の利上げ耐性や160円台のドル円の行方が問われている。",
+      "japan_impact": "160円台のドル円相場や米国経済の動向は、日本の輸入物価や輸出企業業績、ひいては日銀の政策判断に大きな影響を及ぼす。",
       "scenarios": {
-        "optimistic": "1月に利上げが一巡し、米国経済がソフトランディングに向かって為替が落ち着くシナリオ。",
-        "base": "インフレ再燃懸念とAI相場のせめぎ合いの中、ドル円が高止まりで推移するシナリオ。",
-        "pessimistic": "大幅な利上げやAI相場失速のショックが重なり、金融市場全体のボラティリティが急上昇するシナリオ。"
+        "optimistic": "1月に米国の利上げが一巡し、インフレが落ち着くことで、ドル円相場やAI相場が安定を取り戻す。",
+        "base": "インフレ再燃懸念とFRBの政策対応を巡り、ドル円は160円台を挟んだ神経質な展開が続く。",
+        "pessimistic": "FRBの大幅利上げ観測やインフレの深刻化により、米国経済が耐えきれず市場全体が急落する。"
       },
       "watch_points": [
-        "FRBの利上げペースと1月の政策判断",
-        "米国株（特にAI関連相場）の動向",
-        "ドル円相場の160円台を巡る値動き"
-      ],
-      "importance": 5,
-      "uncertainty": "AI相場の実態やFRBの実際の政策判断がどうなるかは、見出し・概要だけでは確認できない。",
-      "evidence_limits": "提供された情報には具体的な経済指標や企業の決算データは含まれていない。"
-    },
-    {
-      "id": "3",
-      "title": "豪ドル円見通し｜105円割れはあるか？豪州経済に減速の兆し、RBA利上げ終了観測と豪GDP・AI関連株の動向に注目 2026年12月1日",
-      "summary": "豪ドル円見通し｜105円割れはあるか？豪州経済に減速の兆し、RBA利上げ終了観測と豪GDP・AI関連株の動向に注目 2026年12月1日 外為どっとコム",
-      "source": "外為どっとコム",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zb0xkWDh6LVIzQVpNTnJiLWFzRVdLN1RpQ0F0WkFaRm1RTXcxa2RaaGhSSzBVMU5GVUZyVkpjZnNGbXdxbkM3Yi10bWdjdUNMZzY3SzFDSklfaUxuWkJic1hhNA?oc=5",
-      "overview": "豪州経済に減速の兆しが見られる中、RBAの利上げ終了観測や豪GDP、AI関連株の動向が注目され、豪ドル円の105円割れが意識されている。",
-      "background": "一般論として、資源国通貨である豪ドルは、中国経済や世界景気、主要国の金利動向に左右されやすい。確認済み情報では、豪州経済の減速とRBAの利上げ終了観測が指摘されている。",
-      "japan_impact": "豪ドル円の変動は、クロス円全体の地合いや投資家心理に影響を与える可能性がある。",
-      "scenarios": {
-        "optimistic": "豪経済の減速が限定的で、AI関連株の好調を背景に豪ドル円が底堅さを維持するシナリオ。",
-        "base": "RBAの利上げ終了観測を受け、豪ドル円が上値の重い展開となるシナリオ。",
-        "pessimistic": "豪経済の失速が鮮明になり、105円割れを突破して豪ドル安が進行するシナリオ。"
-      },
-      "watch_points": [
-        "豪州のGDPおよび経済指標の結果",
-        "RBA（オーストラリア準備銀行）の金利政策方針",
-        "AI関連株を含むグローバル株式市場の動向"
-      ],
-      "importance": 3,
-      "uncertainty": "豪GDPの具体的数値やRBAの決定に関する背景の詳細は、見出し・概要だけでは確認できない。",
-      "evidence_limits": "提供された情報は概略的な見通しに留まり、裏付けとなる統計値はない。"
-    },
-    {
-      "id": "4",
-      "title": "日銀の利上げはかなりの出遅れ感、円安圧力の強まりも（久保田博幸） - エキスパート",
-      "summary": "日銀の利上げはかなりの出遅れ感、円安圧力の強まりも（久保田博幸） - エキスパート Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGJIaEJvY3lrWVBydllCYjdxb1VzSUIyNGtuMEFXSV92TGVJWkljUlBmRHRzVmlRRFlza1ZVa3ZNSHYwSVE2aDZUaWdSMWFSOG9PWGQ5R2dGTjl3WmhPYVFRSEM5c0k5YmY5RmZSb01ZZ1NNSGlrbzhMYjBHNmg3VnlnNzBVcDJm?oc=5",
-      "overview": "日銀の利上げに出遅れ感があるとの指摘がなされ、円安圧力が強まっている状況が伝えられている。",
-      "background": "一般論として、主要国が利上げや高金利を維持する中で日銀の政策対応が遅れると、日銀と他国中央銀行との金利差が意識され円売り材料になりやすい。確認済み情報では、専門家が日銀の利上げに出遅れ感があると評価していることのみ確認できる。",
-      "japan_impact": "円安圧力がさらに強まることで、国内の物価高や生活コストへの負担が増す可能性がある。",
-      "scenarios": {
-        "optimistic": "日銀が市場の予想を上回るペースで金融正常化を進め、円安圧力が後退するシナリオ。",
-        "base": "緩和的な金融環境が当面維持され、日銀の出遅れ感から円安圧力が継続するシナリオ。",
-        "pessimistic": "利上げの遅れが急激な円安を招き、輸入インフレと内需の冷え込みが深刻化するシナリオ。"
-      },
-      "watch_points": [
-        "日銀の金融政策決定会合での方針や総督の発言",
-        "為替市場における円安・ドル高の進行具合",
-        "国内の物価・賃金動向"
+        "FRBの利上げ動向とインフレ指標",
+        "160円台におけるドル円相場の推移",
+        "AI関連を中心とした米国株相場の動向"
       ],
       "importance": 4,
-      "uncertainty": "日銀の具体的な政策変更のタイミングや規模については、見出し・概要だけでは確認できない。",
-      "evidence_limits": "有識者・エコノミストの意見に基づく見出しであり、日銀の公式な決定事項を示すものではない。"
+      "uncertainty": "複数のシナリオや疑問形が含まれており、確定的な未来予測はできない。",
+      "evidence_limits": "記事のタイトルと概要にあるキーワード（0.50%利上げ、160円台ドル円、AI相場の失速など）以外の詳細な論拠は確認できない。"
     },
     {
       "id": "5",
-      "title": "インフレ懸念でロシア中央銀行、政策金利を年１４％で維持…３会合連続の据え置き",
-      "summary": "インフレ懸念でロシア中央銀行、政策金利を年１４％で維持…３会合連続の据え置き 読売新聞",
-      "source": "読売新聞",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82VmJFLVBRZHVha3BnT3pRMUFKSld1ZkxncHJPQzJnUHMtNk53MHp3dEtESUdsblEwRGNjRHo3VGFBY2V6c0psVl9aek91dUQ1RmlhMGRZVEkyWEFuSjM0a1ZR?oc=5",
-      "overview": "ロシア中央銀行はインフレ懸念を理由に、政策金利を年14％で維持し、3会合連続の据え置きを決定した。",
-      "background": "一般論として、高インフレに直面する新興国や資源国は高金利政策を採らざるを得ない。確認済み情報では、ロシア中銀が政策金利を14%で3会合連続据え置いたこと、その理由はインフレ懸念であること。",
-      "japan_impact": "直接的な日本経済への影響は限定的だが、国際的な資源・エネルギー価格や地政学リスクを伴う世界経済の動向を測る材料となる。",
+      "title": "米物価指標が固めた円の先安観 インフレ退治、遠いFRBの背中",
+      "summary": "米物価指標が固めた円の先安観 インフレ退治、遠いFRBの背中 日本経済新聞",
+      "source": "日本経済新聞",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzbEt0Mkhyd3NjNDU4R21CU2E3WDd0eGxwN3FMQ0VYMkMzVFdCclRaMV9RbjUxSkVWSzNreWNWWjFCVGRUTTVGMEtJckJMazE2OUNBb0JKcklZTjZmMDh2QnhIY0FMS3lleEVCdw?oc=5",
+      "overview": "米国の物価指標が円の先安観を固めており、FRBにとってインフレ退治が依然として遠い道のりであることが報じられている。",
+      "background": "一般論として、米国の物価上昇圧力が根強い場合、FRBの金融引き締め長期化観測から米金利が上昇し、円安・ドル高要因となる。今回の確認済み情報では、米物価指標が円の先安観を強める要因になったことが示されている。",
+      "japan_impact": "円の先安観が強まることで、日本の輸入コスト上昇や為替介入への警戒感が高まる可能性がある。",
       "scenarios": {
-        "optimistic": "ロシア国内のインフレが鎮静化に向かい、将来的な利下げ検討へシフトするシナリオ。",
-        "base": "高インフレが継続し、ロシア中銀が高金利政策（14%）を長期にわたり維持するシナリオ。",
-        "pessimistic": "インフレが加速し、さらなる追加利上げやロシア経済のスタグフレーションリスクが高まるシナリオ。"
+        "optimistic": "次以降の米物価指標でインフレ鎮静化が確認され、円安基調に歯止めがかかる。",
+        "base": "米国のインフレ退治の長期化を背景に、円安・ドル高傾向が継続または底堅く推移する。",
+        "pessimistic": "物価指標の悪化によってFRBが一段の強硬姿勢を示し、急激な円安や市場の混乱を引き起こす。"
       },
       "watch_points": [
-        "ロシア中央銀行の次回以降の金利変更の有無",
-        "ロシア国内のインフレ率の推移",
-        "ロシアの経済制裁およびエネルギー市場への影響"
+        "米国の物価指標の数値",
+        "円の先安観に対する市場の反応",
+        "FRBのインフレ抑制スタンス"
       ],
-      "importance": 2,
-      "uncertainty": "ロシア国内の経済統計の正確性や、制裁下における実体経済への波及効果の詳細は、見出し・概要だけでは確認できない。",
-      "evidence_limits": "提供された情報は「政策金利14%での維持」「3会合連続据え置き」「インフレ懸念」という事実のみに限定される。"
+      "importance": 4,
+      "uncertainty": "具体的な物価指標の数値や発表時期の詳細は見出し・概要からは確認できない。",
+      "evidence_limits": "入力情報からは「米物価指標が固めた円の先安観」「インフレ退治、遠いFRBの背中」という主旨のみが確認可能。"
     }
   ]
 }
