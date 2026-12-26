@@ -1,12 +1,122 @@
 {
   "articles": [
     {
+      "title": "クリスマス停戦終了で攻撃再開 ウクライナに弾道弾、ロシアに無人機",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "クリスマス停戦終了で攻撃再開 ウクライナに弾道弾、ロシアに無人機 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04aWR5MENwQUpkQlk4dWNyOVZGVDR4dG82ZmszbG1ISFBMSDZqSEFadVEteTdjUjJtLTNKTmZuRklvRVBvczlBQ0NvMFY3M2VtQTBreFh3ZmtSWDNKYU5VUE1JbVd1WjdFWDlxNQ?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 26
+    },
+    {
       "title": "クリスマスの一時停戦期間が終了 ロシアとウクライナ",
       "category": "ロシア",
       "date": "2026-12-26",
       "summary": "クリスマスの一時停戦期間が終了 ロシアとウクライナ 47NEWS",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tZ0V2Slkwd0U0Mm5RaGZvM1oxTkFxSjJpQjVBOU9PNE5fWVN3WXYxTmp2WUZOQUNjM3NwUEdUTDdYT3JnazRldU9Ydw?oc=5",
       "source": "47NEWS",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "ロシア、ミサイルとドローンでウクライナを攻撃 クリスマス停戦終了で CNN.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xRlhWOTVJZzFjYWVlLVNCVXhlYzV4UmV2THQxNG8zQy1sYjRKX1M0dFdNQ2JGTVNoVjJmQzdmcXIxMUxrOXVhQXVXVG9SUkFtd2lV?oc=5",
+      "source": "CNN.co.jp",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシアとウクライナの「停戦」終了 首都キーウにミサイル攻撃か（2026年12月25日掲載）｜日テレNEWS NNN",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "ロシアとウクライナの「停戦」終了 首都キーウにミサイル攻撃か（2026年12月25日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFZvSEtCN2Fabk5NdEkxdG04TjlNMnh1MVVZSk1Pb0E0bVdLNy1xUVhoSWN0bmNIaC1xWkdublBkMU13dVZlWUJpeE1XTWpGcTVBc1hTSEhueGtUYzNtMlh5MzNzeUFFWm1vZWFSTU13OEZpNjJfMnZYTjNvdHh4ZkRQZmU?oc=5",
+      "source": "日テレNEWS NNN",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OOFhMbVZTU0hnWmtZYlpTQjNFTl85TzBmTVM5YU1LQTRRRzBFMkVfMWZqU1h0MDBYcHNlMEpTYlN5TFBqcmE3SmZVaHZIazJ2dkhJWDFhVGxDWmVYRzR4OG56eUJTeU0?oc=5",
+      "source": "朝日新聞",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシア、クリスマス停戦終了直後に攻撃、キーウで1人死亡",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "ロシア、クリスマス停戦終了直後に攻撃、キーウで1人死亡 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZkpvOWpVQ2d3bXhrWlJfcVRKRXNCTHd0ZjN4OURyakdxU2VSaVk0bmRrVnJnUkpFWlBENE9XUmN0N3MzeG1oUHdGN3hZTVpBVFlidzNNbTZQUktweF9BMC01YjlfQWYycVgtcEZlSGtrcDgzTzdHNFltdTIxZGJhbXJRdXRkdw?oc=5",
+      "source": "Reuters",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後 テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5",
+      "source": "テレ朝NEWS",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News）",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "ロシアとウクライナのクリスマス停戦が終了、ロシアはキーウをミサイル攻撃（BBC News） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdnF3eUdpT1Z6Q3Y2SkVfY1VIWFI2MDNYWl9CY2JKTDRkaVdSaTRVMGoxOUpfM2FtRGVWcHJTR3JWTXRmOG9qal8zWE5VZnZwYTBiZW55OC1RZnBqVlVuTVBnRENEU1F5NTJjSWZZU040cU42dGk3NGR5Ums1TjQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシアとウクライナ クリスマス一時停戦終了 終了後に複数のミサイル攻撃1人死亡13人負傷",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "ロシアとウクライナ クリスマス一時停戦終了 終了後に複数のミサイル攻撃1人死亡13人負傷 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41NlAyU2RjbkRhUDNoRGpYNUVXREUzbEw4enBxcEVMb293Q01WUWR1dENqejVTVl80RThJU0pmd3lpc1Jycmc1TkFQbk00akRHM05GOGNLRQ?oc=5",
+      "source": "TBS NEWS DIG",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "2026年12月26日のウクライナ迎撃戦闘は弾道ミサイル11飛来、ロシアが停戦終了1時間後に攻撃開始（JSF） - エキスパート",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "2026年12月26日のウクライナ迎撃戦闘は弾道ミサイル11飛来、ロシアが停戦終了1時間後に攻撃開始（JSF） - エキスパート Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTF9pb1l4Q2RGRWhqcVNxdHY2ZkswcVBta1pRaDFNRFEwYTZvelpBOF9DQkpKN1V5QnU3WGZOYXo5MjJQaDNpSVhWTVB1elJWOXY4YzJVeDhfaks1b3o3Tk9jQThOcTdvalNZOXBrMDRsY0JlV0hwbmNmUldRNXYwbDZjZm5xdnhz?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "クリスマス停戦終了後にロシアが攻撃再開、キーウで少なくとも11人負傷",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "クリスマス停戦終了後にロシアが攻撃再開、キーウで少なくとも11人負傷 AFPBB News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52b0NDMTFUMFZiR3o5X3htYTlxd0JqSEQyTmVNaFN3WGVqc2l5LWVkMDNNVDNIczkzeWdNWHNXNXNkRmduR3J2YlFXY3JtU2tSRlHSAVRBVV95cUxPMi1aQ0lZaThhOTRqdmpnUFBrSUY1aVlrY2ZJQUtDaDlNYkhSSWhjSzFNOXJ4TDlwbVJpREJoczFVNUNqU0FqZGhfRDdVa2dYNjdMYlc?oc=5",
+      "source": "AFPBB News",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "クリスマス「停戦」が終了 ロシア軍、ウクライナ全土への攻撃再開 各地で死傷者（日テレNEWS NNN）",
+      "category": "ウクライナ",
+      "date": "2026-12-26",
+      "summary": "クリスマス「停戦」が終了 ロシア軍、ウクライナ全土への攻撃再開 各地で死傷者（日テレNEWS NNN） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Rkh0SVU1QktQODN2MHNvODNIT1Y2TDgtbHU3OXFHRHpzZTNQaER5eTRjQk44YmtrTmFLV3hTdWhRRGp1dlpxYzRlVF9PblUwb1JFbGNrX3lWRXFMbnNhSXhYYU5DcWZIWDYxZkpLVUxvc0YtSENYM3Y1YmdqWHM?oc=5",
+      "source": "Yahoo!ニュース",
       "language": "ja",
       "importance_score": 25
     },
@@ -41,6 +151,76 @@
       "importance_score": 18
     },
     {
+      "title": "屠光紹氏：中国で住民資産が不動産から金融市場へ移行、資産管理を経済発展戦略に格上げすべき",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "屠光紹氏：中国で住民資産が不動産から金融市場へ移行、資産管理を経済発展戦略に格上げすべき BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qQkxTTXJRNk9wX3dSMS1Uc1paR1dQWElXcjJ4VWRxaE5Gd09na0R2LTJDWll0bnhyRjRTNFdlYjk5ZGJONmNXZWNHcFVBcHRkYVdaVFIzTzRDMVdxcmxjdU1iQTk0TzBsNWEwZXNKX2JzZ1VH?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "【時評】いわゆる「貿易不均衡」を中国のせいにするのは筋違いだ",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "【時評】いわゆる「貿易不均衡」を中国のせいにするのは筋違いだ CGTN Japanese",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84c05ZcC1XazFmR2QwNFBZLVNFSHZjc1Q0eHlUNTBrS09qQzVPWnVESmFQdEpRRVJmY2NNV1lBdEV2U2Rkd0llcXRnSXNEMjF3bFdpZGhyOWdpdFVDZmx2Qk9HdlRudw?oc=5",
+      "source": "CGTN Japanese",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "中国の情報機関「位置情報の流出に警戒を」 日本経済新聞報道に言及",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "中国の情報機関「位置情報の流出に警戒を」 日本経済新聞報道に言及 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EbWZ3anJPa3A2YjU5bjhhUWVUTDVLTUc1aVR4LVZmaUhJMlFJaV9QN2J5S0l0aGY3bEdJS2dvWmZvQjU0dVdCeEhTMmdrc1JNRVgxNXVWX014WGdELU9qaS1OeDRhdUh5aTgyZw?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "中国、「世界経済に大混乱」招くと警告 アメリカの半導体輸出規制法が成立すれば（BBC News）",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "中国、「世界経済に大混乱」招くと警告 アメリカの半導体輸出規制法が成立すれば（BBC News） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBndFJ5UjFyZ2tTMUdZUlFvSE0zQ3kxUDU1WG5KTW1KUHBjNVRDb2IxRDRoRUIyU0MyRFJJMWhVZEtRTGRFTjhHeFJLRTNvMjI1OUhyNS0zaFd4bzNkNlQzdWZrdlMwc25VazlwNXFGUFltbXozaVBkMHdtX25kYU0?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "今年1～11月 中国浙江省義烏市の貿易額が8000億元を突破",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "今年1～11月 中国浙江省義烏市の貿易額が8000億元を突破 AFPBB News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZQkxWcFR0TXJoQUZJNG1lUHgyQ3BMcWRjQzNseHpJOXZyb3hLRVFydG1PQ0lPbXlqdXB2NzBCbXpfRlE2Yko1ckEzVzV6bU5PX3fSAVRBVV95cUxNMXZQaDVldlVhVkhRNG45dEd2cVBEbFI5U1BwZFdEdkJZczFLWEEzQlJqY0FuNmlNRDhPSGRDR01UdWU2dG5xd3BBWERFN3dQTVUwbl8?oc=5",
+      "source": "AFPBB News",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "貿易休戦ムード一変 中国 米規制強化なら「対抗」",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "貿易休戦ムード一変 中国 米規制強化なら「対抗」 テレ東BIZ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FX0tDTy02UDlDUW1PbURlSG9wVjBwbkIyNVktZnNzU1F6TkkwVVV0cGFleHhBQzNXZ3YwQVh6d3A2RGgzdjVDOUpyN0tWQTdiRTVIcnZZRTdiTkFmUGQ4dnV3?oc=5",
+      "source": "テレ東BIZ",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "「日本が大好き。ただ…」ロシアの国民的キャスターの娘が東大に留学 「かわいい文化」が政治への関心そらす【『さよなら、私のロシア』監督と娘が語る祖国】",
+      "category": "ロシア",
+      "date": "2026-12-26",
+      "summary": "「日本が大好き。ただ…」ロシアの国民的キャスターの娘が東大に留学 「かわいい文化」が政治への関心そらす【『さよなら、私のロシア』監督と娘が語る祖国】 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tcGliNzY1WVMybmx0VE9JcW84RTh6UExFNnpyajI1a1FreG9NcGpQTEh0RmMxenN5QWotT2dsNVlKRy11M3lOeFBVNlNOVlk5bzh4UHJibENCUFRYM0E?oc=5",
+      "source": "沖縄タイムス社",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
       "title": "ＩＮＰＥＸ[1605]の株価・株主優待など。",
       "category": "日本",
       "date": "2026-12-26",
@@ -49,6 +229,56 @@
       "source": "日本経済新聞",
       "language": "ja",
       "importance_score": 16
+    },
+    {
+      "title": "中国国境近くにスキーリゾート完工",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "中国国境近くにスキーリゾート完工 佐賀経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3ZmNWS1JGV21JdjVydFp2WmQ2YllLdzVfN3FLdW5URVJJcDRydjR0aUliVnV4R09RRk81OWNhZERpRm5IUzQzWWx0R0ZDVU03?oc=5",
+      "source": "佐賀経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "G20で国際舞台へ復帰したロシアと米中との3カ国の協商が進む､今こそ独自の外交戦略の立案が日本に必要だ",
+      "category": "ロシア",
+      "date": "2026-12-26",
+      "summary": "G20で国際舞台へ復帰したロシアと米中との3カ国の協商が進む､今こそ独自の外交戦略の立案が日本に必要だ 東洋経済オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MNTl3QUFHRnh3cVVXWG1xcUttXzczUmhnSjZwdUZSNVBEbGdrSFlhWjE5Mk5Mbl8wMzZvMTJQQ01FZl8wX05pOXdHWUFQODFUSzk3TExoTFQzR3ZQN1NV?oc=5",
+      "source": "東洋経済オンライン",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "中国の習近平主席、反腐敗運動の継続を示唆－来年の党大会控え",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "中国の習近平主席、反腐敗運動の継続を示唆－来年の党大会控え TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DYXBNNFlEcXBURUtLWXc4SVh4eXVYdFM2RG9LS0VDTWJLN3RrQUJMSXczam9oMUR2XzBZQW1zN0FkYzMtQWVBQkV1VnV1NjBsaE44MXFzdW16NnVJWWxmTzRfQWdGYUU?oc=5",
+      "source": "TBS NEWS DIG",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "「中国の国力は対等以上」米国民の5割 自国への失望を反映？米調査 [トランプ再来]",
+      "category": "中国",
+      "date": "2026-12-26",
+      "summary": "「中国の国力は対等以上」米国民の5割 自国への失望を反映？米調査 [トランプ再来] 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43bnJ0N3phYW1QeW1oZm1Kc1h2TVREeHJOdnNQSnVCa3VDZmpPUGNMS01Rb3BySnBiYlVvVkl3MHVabmQ2V1hYOW05Y2pWcUtMR0ZyelY5VVF3MVVaS0p5OTV0d0FDdkE?oc=5",
+      "source": "朝日新聞",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "飲酒場面の検閲巡り論争 ロシア重鎮映画監督と大統領",
+      "category": "ロシア",
+      "date": "2026-12-26",
+      "summary": "飲酒場面の検閲巡り論争 ロシア重鎮映画監督と大統領 静岡新聞DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15anBad00xaHpDa2p4d1hmNnlfWjR3ZWdIM0xEVjF3eERySEdTV0VIYk1uQnJybXYyR0podTdTTXFDZ01fRWZVZjVTSzA5QQ?oc=5",
+      "source": "静岡新聞DIGITAL",
+      "language": "ja",
+      "importance_score": 15
     },
     {
       "title": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI -",
@@ -127,6 +357,16 @@
       "summary": "｢イラン製ドローンにエヌビディア半導体｣で高まる懸念 中国は核兵器関連施設での使用を模索､ロシアは… 東洋経済オンライン",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTU1BJMk9tU003dndBXzBLQjVJcS1QZ2lNMm13VW0yMDRMZUt0VTB0TEwybmk0MVgyVThkTG1oTDgwdG5zWmN4RWp6d1ljbDE4YnBDdFZzUDBHNEpNbEdn?oc=5",
       "source": "東洋経済オンライン",
+      "language": "ja",
+      "importance_score": 24
+    },
+    {
+      "title": "ウクライナ首都に弾道ミサイル クリスマス停戦終了の1時間後に",
+      "category": "ウクライナ",
+      "date": "2026-12-25",
+      "summary": "ウクライナ首都に弾道ミサイル クリスマス停戦終了の1時間後に 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OZEtRUWc3dWJZbkZjZ1JseWFvSWNqZUJSeG1aSG1Zdi1BclhabTFhQU1yTFhEREs0Y3phZmNYOGRZUzQtTENYazIwM3dfWUR3VjV1dFd1SHA1eW5FSkc3azUtQXNOQW9HenRVUw?oc=5",
+      "source": "日本経済新聞",
       "language": "ja",
       "importance_score": 24
     },
@@ -247,6 +487,36 @@
       "summary": "クリスマスの一時停戦期間が終了 埼玉新聞",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHUWpCTGNPMzBKbXhqZGN6Yk45azg2WXItRzNoSkh6MG52ZFRHWDRmRDlTQzhObW9yWkRiUDVsdUxVZ1RKeXNNNnRTanNzQUFTN05KTDMwbw?oc=5",
       "source": "埼玉新聞",
+      "language": "ja",
+      "importance_score": 23
+    },
+    {
+      "title": "ロシア軍、停戦２日目にウクライナ防衛戦力の陣地を３８回襲撃",
+      "category": "ウクライナ",
+      "date": "2026-12-25",
+      "summary": "ロシア軍、停戦２日目にウクライナ防衛戦力の陣地を３８回襲撃 ウクルインフォルム通信",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXFybDBDWGJ0aUJDTGZUdGljX0ZKX2RCak1PT3NiU1RsQjBVakpXcHdSSm5meHhncnE4QWpOc2xwV2NCcmUzWEs0b2U2UlRDZ1JvY0xtLXNBMGQyRkJEQ2VMalV4b1JTbkoxUUFLMHdYektPMVZTdU1ESzVGUTJwY0xMbDFzSzhhRllWeWpGd2xiWXVONFNGcGlCQzVwTmdZd3NhX0xVWnpfVkVrbVdTLTFLVGVCMEhhMFVfa0dVb9IBxAFBVV95cUxQSmc5N0Vsc0xCaGpoNTl6M1VMYm9XbmFqRUd1T3RWOU1ZWElVQUEwSmJtR1B6em9aakNMOGxVZnI3cWs2QTRKX1VENk5iMzNNb2NGaHNUbEdQb3lETW1uWTl1NW5aLUdFdWNUWTlVWmdjVXlNcEstMTF1VzA0UnRuaTlqM2hMbkR2Sk9HelpLSlV0cEtuRXBtTk15a1VaNDFhcWVGY0VFZWlkUEw3c09XczJ3bUFwT2g2ajRpMW9rc0lTYXZp?oc=5",
+      "source": "ウクルインフォルム通信",
+      "language": "ja",
+      "importance_score": 23
+    },
+    {
+      "title": "ロシア・ウクライナのクリスマス停戦終了 大規模攻撃止む 年越しに2回目停戦も",
+      "category": "ウクライナ",
+      "date": "2026-12-25",
+      "summary": "ロシア・ウクライナのクリスマス停戦終了 大規模攻撃止む 年越しに2回目停戦も テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Wb3YxQ3RDY0hlZ0pzQXV5azNQRzd5X1dqcjEtVUZPS2t2TkFmaG16Umx3TVlSSFIxM3R2MklmenpqcHBEZjRlYjNVeWJBaXRmNlBwY215RWdkZ2pydVA5cGNBR1ZwaEJIN0pJMWkyd2lNLUVMLXhFV1N3?oc=5",
+      "source": "テレ朝NEWS",
+      "language": "ja",
+      "importance_score": 23
+    },
+    {
+      "title": "ローマ教皇、「クリスマスの平和」の拡大を祈る ウクライナとロシアの停戦続く中",
+      "category": "ウクライナ",
+      "date": "2026-12-25",
+      "summary": "ローマ教皇、「クリスマスの平和」の拡大を祈る ウクライナとロシアの停戦続く中 BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3dWNmQWFtUFBqTzdZaHMtR1MxT1lDMkdPSlU4OGJYSVQzTEdRXzNxV05VLTF2YXhvUHo1bEJYM1c0ZGVfbGNZbmFfQjhqOXF0dm9Mdml5d3RlVmRZZDFKWdIBZkFVX3lxTE9QMV93c21uVm4zdE9OOGJteWQ1LW93MzZpQ2g1YnhMX2tyNHE0UE1Oc0xrZk5IRGQ2d1RTOWQ4VElsMkhnUXVoQ2xfelF3b3JuNXNsc3pqVUN5aUszU2s1RWJkNmkzUQ?oc=5",
+      "source": "BBC",
       "language": "ja",
       "importance_score": 23
     },
@@ -617,6 +887,36 @@
       "summary": "日本経済新聞 朝刊 日本経済新聞",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOODV0amltbGEzR0s3Q1ctYTZDV1BNUTQ2MHdYX0tHU2o3OW9JdE5ROS1KeEtWMnZxZ1JzVnVPQ2NrVzg1NVlubDlsYmdERDR2Vmp6MnZkRjJtTlVBVUc3d2J1Y193RG0yTmw1M2pSbDc0UUEzVjlXNFRCYXpkNGsyTlJtbHItZ3BqejZTSkpyX0FnU0xfc2xJUGJtUjVUVkE?oc=5",
       "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "習近平が抱える「2億人超」の時限爆弾…中国経済の「出血」はハイテク急成長でも止まらない",
+      "category": "中国",
+      "date": "2026-12-25",
+      "summary": "習近平が抱える「2億人超」の時限爆弾…中国経済の「出血」はハイテク急成長でも止まらない ニューズウィーク日本版",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90WUlyQzFldGhhR00wYUFveUV1YXZDVnRkZGFkMW9TdTUybjN0YUg2ejFxQWNLWnljYllmVWxxTWxEWl9qTkc4ZkJTNE5Pc0FLcW1YV1ZmYVEtMmxpcW9sTld2M0NfU2s?oc=5",
+      "source": "ニューズウィーク日本版",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "中国共産党中央政治局、民主生活会を開催 習近平総書記が重要演説",
+      "category": "中国",
+      "date": "2026-12-25",
+      "summary": "中国共産党中央政治局、民主生活会を開催 習近平総書記が重要演説 新華網日本語",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY29wOGxUSFBxTTRacXBhamVGUUFLUzF1eUFjMFUtZTRWRFR4ejg5T1NOdnc1NENBTTVGVUc1My1aVDBGbTVrVVpfZkhFdldHMVJkLXMxeVNGOW1Ed1AzZnkxMEgtOElES3VKaElrYkNaTmI3MGc?oc=5",
+      "source": "新華網日本語",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "半導体規制を強める米国、レアアースを握る中国 危うい貿易休戦",
+      "category": "中国",
+      "date": "2026-12-25",
+      "summary": "半導体規制を強める米国、レアアースを握る中国 危うい貿易休戦 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RMmwxZjZnRi1aWHNUUncxbG5TNS1YajdQYzhqMlUwM3N2eV9MTTNoUnVsTFJlNzZ1eDJtMG5KSmR3WUpXeTV0Y29neDZzLXdHOFpScU5RYno0UFdDWWk3YUhiUHFGdw?oc=5",
+      "source": "동아일보",
       "language": "ja",
       "importance_score": 16
     },
@@ -1077,6 +1377,26 @@
       "summary": "為替相場まとめ１２月２１日から１２月２５日の週 みんかぶ FX/為替",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3LWZrT2FSLU5WQWJYSDFFV3ZDdjZKbG9oT3BtQmZYNFU0bzJLMnFhWm5FOW5XVm0xcHJsaGhpYkdESHA0bWxMLQ?oc=5",
       "source": "みんかぶ FX/為替",
+      "language": "ja",
+      "importance_score": 13
+    },
+    {
+      "title": "米国・中国 “フレネミー”関係の限界、なぜトランプは習近平を喜ばせることに必死なのか？ G2の影響力、実は低下中(1/4)",
+      "category": "中国",
+      "date": "2026-12-25",
+      "summary": "米国・中国 “フレネミー”関係の限界、なぜトランプは習近平を喜ばせることに必死なのか？ G2の影響力、実は低下中(1/4) JBpress",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iM3cxVzQ1RWpfSXcwRk04dTV0dlgwQTB1UHdSR1VpNTl6VXpBenJYUkM0MzNLSTZ5bEhaVVl0czIxbGctUzdoM3ZuSDZ2Sm5HUGxXQWlR?oc=5",
+      "source": "JBpress",
+      "language": "ja",
+      "importance_score": 13
+    },
+    {
+      "title": "繰り返されるロシアの対日制裁 首相や学者、報道関係者も",
+      "category": "ロシア",
+      "date": "2026-12-25",
+      "summary": "繰り返されるロシアの対日制裁 首相や学者、報道関係者も 山陰中央新報デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XWEVvR1dTdW8xSk56UFJtTmxIZy1FU3RubTNUZ0gxOHB1RzBJcFZEaWl5b0FfOTNmbHkxb2RmdUlrRVRZQXljaEhOeWxTcDN5TUI4SjJMY3h2dzA?oc=5",
+      "source": "山陰中央新報デジタル",
       "language": "ja",
       "importance_score": 13
     },
@@ -2679,326 +2999,6 @@
       "source": "Yahoo!ニュース",
       "language": "ja",
       "importance_score": 10
-    },
-    {
-      "title": "ロシアが新たに日本人15人と英国人1人を入国禁止 ウクライナ支援企業トップが中心（産経新聞）",
-      "category": "ロシア",
-      "date": "2026-12-24",
-      "summary": "ロシアが新たに日本人15人と英国人1人を入国禁止 ウクライナ支援企業トップが中心（産経新聞） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvaGdrUUc2eVdSZ0tzSXRadktHMzhTNkNnSWpUWEpwTGRlUGJMcVhVcFhZbVRRX2ZqMkpiVDRhYkJMbWJuVW5TdUlQYlpYeWVaRHREM242NklTcW0yWlVHZTZtY1ZrTHY1d292cVN2UnF1Z0xlMUxRc1EwanI5TzA?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "日本企業幹部１６人を入国禁止＝ウクライナ支援に関与―ロシア",
-      "category": "ロシア",
-      "date": "2026-12-24",
-      "summary": "日本企業幹部１６人を入国禁止＝ウクライナ支援に関与―ロシア Nippon.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sSjJnSmlEUUlvRUN2TVBETnhIc01Xdmg5RlpfNzJuWTRFc3dfTjFDRmhyRlVTY3Z0UEoxb3c3QTFaQi05LXE2ZGV4M2pmSjlGWGpZTw?oc=5",
-      "source": "Nippon.com",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "米特使2人、際立つロシア寄り発言 「プーチン氏は自制してきた」（朝日新聞）",
-      "category": "ロシア",
-      "date": "2026-12-24",
-      "summary": "米特使2人、際立つロシア寄り発言 「プーチン氏は自制してきた」（朝日新聞） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQcWdGZ19vRWprVUVxSzZRRngzSHpacXR3N3IyS2NkbGtGa0M0V0poajhkTXVxNGFHSkFIT2tJS2dKNlF5amp2dGFpNGVyTm1FTXctRS1aUjA3Sk1BV1Itd242VndkYnlzVGhHelF3V2htQlotMnd2UjdIdEp6cmM?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "ロシアの原油海上輸出、6週間ぶり低水準 11月生産量は2003年以来最低に",
-      "category": "ロシア",
-      "date": "2026-12-24",
-      "summary": "ロシアの原油海上輸出、6週間ぶり低水準 11月生産量は2003年以来最低に BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyMm1EMmU1UEpJM3hhSzhVR0x5YnlxdEFnVVpCX1RCb2twVnpJaVBJTFp1S2RxZ3Z4QVc2bUdRUWlId1V1MnZ1US0wMkpKRWRSZWdVYl9aeFdaYnhTaENsWXpHSEg4QnZ5OG12R2pGT0tTVTVD?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "石油国家ロシアを覆う「資源の呪い」、民主化の鍵はエネルギー転換か",
-      "category": "ロシア",
-      "date": "2026-12-24",
-      "summary": "石油国家ロシアを覆う「資源の呪い」、民主化の鍵はエネルギー転換か Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQampQaTUxNldlaS1kZUZYYXVZQ3Z6dzJJWFc0S3J1Z1V4VXlBcjI1T3RGYTV4ZkhfVGttdWxDNk16eUpma0dzTnhMR0hEQ0QyQ2Z0eDJuV3JjYktvZV9nOUxGWXNLWlBMYXZuSHlFMmZVZF9rUDJERklkVDVqcVM2Q0FMd3BTbDg4?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "米物価、年初に燃料高の転嫁拡大か FRB「インフレ下で大幅値上げに」",
-      "category": "アメリカ",
-      "date": "2026-12-23",
-      "summary": "米物価、年初に燃料高の転嫁拡大か FRB「インフレ下で大幅値上げに」 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50SnF6eWFpN2h0UFNiSVpiN09kRnJpX2JZRHpvUUMyNm9maUYzbHIyNC1QQ1lvemJkbHhZMGJxRUotTjVINFFJX0NGWWVvWkdvWlo1RGx6UWU5b0F3RU1uNDNyMk5kcjhfZVR4bw?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 28
-    },
-    {
-      "title": "米11月PCEインフレが粘着性を維持、FRBの利上げ路線継続でビットコインが4万7000ドル割れ",
-      "category": "アメリカ",
-      "date": "2026-12-23",
-      "summary": "米11月PCEインフレが粘着性を維持、FRBの利上げ路線継続でビットコインが4万7000ドル割れ BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuZjBNZWtKRHd5dmtsNko0NXpZdmhJZHk5emg5cTlmYktRZDFTTlZIektvdVpBUXRxamlsc2lUMmprQXYwd2pBa2dfWm1LNHE4LUxaVXdWSm54UzhJTHFqcG1HQUFtNUd4QXlUVlVIa0hXQTJO?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 27
-    },
-    {
-      "title": "FRB「利上げ後の利下げ」先読みする市場の危うさ、長期金利低下が招くインフレ長期化と米国株の大幅調整リスク",
-      "category": "アメリカ",
-      "date": "2026-12-23",
-      "summary": "FRB「利上げ後の利下げ」先読みする市場の危うさ、長期金利低下が招くインフレ長期化と米国株の大幅調整リスク ダイヤモンド・オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kc1dSdGVMVXVXZ2pRM3lScVRjMDZNa2M4XzV5WVR2U2hMWlUzUmx2ZVd3Y3pDOUNxQTVqQlVNb1pFZDUyV1AwdEtxd1g?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "language": "ja",
-      "importance_score": 27
-    },
-    {
-      "title": "物価高招く円安～どう影響する日米の利上げ",
-      "category": "為替",
-      "date": "2026-12-23",
-      "summary": "物価高招く円安～どう影響する日米の利上げ NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IaEgzVHhGV204UTRGQnpxXzNoV1lCYUpfUmo0cW1DMEg3c05kajJaMGRuVVdiWGRLcEtYa1FUM2J0cmNUSlZIRjRGT0RnWjE2YVVaREFZSWI0RFRDcVhR?oc=5",
-      "source": "NHKニュース",
-      "language": "ja",
-      "importance_score": 26
-    },
-    {
-      "title": "ドル円は利上げペースをにらみクリスマス休暇へ。2027年、年前半と後半で「円安の構図」はどう変わる？",
-      "category": "為替",
-      "date": "2026-12-23",
-      "summary": "ドル円は利上げペースをにらみクリスマス休暇へ。2027年、年前半と後半で「円安の構図」はどう変わる？ トウシル",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzeU9VbHJpQVVHZlBBWWV1elRIdlFEUk1TYzFpLTNROWFBMUdBM0lwVnVoQ2N0a1Z0UW5MbTdoRmdIT0dNeEZCR1AtcUZlTVotZURxU1ZYQnNzQQ?oc=5",
-      "source": "トウシル",
-      "language": "ja",
-      "importance_score": 26
-    },
-    {
-      "title": "日銀総裁講演と企業向けサービス価格指数、24日の国内経済日程",
-      "category": "日本",
-      "date": "2026-12-23",
-      "summary": "日銀総裁講演と企業向けサービス価格指数、24日の国内経済日程 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11NTllTHJPbDNveVRPajBZQUJFOUZEY0NVNnpHVlludl9vOFFmTlZvVnVaYUZTLUlMSTM5dFpvc1ZFb3NIV3JVZ0U2eWdKbERESWU0aDRvNTlJZVphOXZiWGtucndvcWRldFVCenlNNURiSFIt?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 22
-    },
-    {
-      "title": "2027世界経済総予測 米国経済を支え続けるAI投資 インフレ鈍化で実質所得回復へ 高橋尚太郎",
-      "category": "アメリカ",
-      "date": "2026-12-23",
-      "summary": "2027世界経済総予測 米国経済を支え続けるAI投資 インフレ鈍化で実質所得回復へ 高橋尚太郎 Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFNFRwampSVmZrWTdxTVphcFNHT3h2SHF0OTNXZXNNSjdtcE96dktpOU5GYXg1REZQYURjN3RGUDBTdnI1aWktaFhmSHl4X282UXBoQk5WOEJjakl3VkRKVWdCUlY2WDBKdFJnWkhoaUE3ZEQ4elpoOGFvUHZka1E?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 21
-    },
-    {
-      "title": "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTN0o1VkUxa1RBSzEwRUdGc2dXSkdWTDhsV2V0VFlqanBTWl9aTGRZbV9td2c3aXBUNUFVUU5xc0lEZkZfSWl2M1J0M1d3ck9HNkxqQjh6YWNHUTh6MHRkNWRCYVMweF95MkVjSQ?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 21
-    },
-    {
-      "title": "ロシアとウクライナ、年末年始の停戦入り 黒海も条件付きで対象",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシアとウクライナ、年末年始の停戦入り 黒海も条件付きで対象 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YS2VsVC1UaV9QTEVWVlg4WGtYOGIxeWY4OUxTdk1YNExWQVRLVmdSRVZrRlg0cERZdTZYb2ZKUEw5anBBTU9rQkRtQ0JuSlFJTExBQ0xrcDlwb2pxVUFXaU13cnA2Mi1WMGcyTg?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 21
-    },
-    {
-      "title": "中国経済は来年「有事」に突入する…若者失業率18.9％にデフレスパイラル・リスクという大爆弾(マネー現代)",
-      "category": "中国",
-      "date": "2026-12-23",
-      "summary": "中国経済は来年「有事」に突入する…若者失業率18.9％にデフレスパイラル・リスクという大爆弾(マネー現代) Yahoo!ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUVoSlU5SzVfYlRHT2NoV005T05DeU01NWpHU1ljbXB6TzgxMzh1QTlBc0VvUDdUd3VqdWR2TUxKWEY0M1d3dmNzZ2FiN1J0MEpKOFJGY3ozSmV3Y0d2VW1vYjFYODdVUkhjUkVTUWZYOXR3bVpxWV96eXh6ZWMwY04zWEFtVGc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "language": "ja",
-      "importance_score": 21
-    },
-    {
-      "title": "「トランプ氏」の切り札を“圧倒的多数”で覆した米議会…民主党“反トランプ”の前哨戦は既に開始 対立激化なら米国経済は景気後退入りか（デイリー新潮）",
-      "category": "アメリカ",
-      "date": "2026-12-23",
-      "summary": "「トランプ氏」の切り札を“圧倒的多数”で覆した米議会…民主党“反トランプ”の前哨戦は既に開始 対立激化なら米国経済は景気後退入りか（デイリー新潮） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Z1JlbWFlWGlYTkFLaTM0eWhjZDdJWVVyZmJxVGstbmFZZlRSdlN5dTY1RlBXTHIxa0RzaGdkMUtUMkR5cEZqbmN6S3ZPemV0YTc5UmRSR1JtNWZZd0xjQ3lQd2F0MXczUzMtWG5kQ2tjZ3hzS3dlc2lXOGlKTEk?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 21
-    },
-    {
-      "title": "追加の債務再編がなければ「持続不可能」…ロシアの侵攻が長引くウクライナの国家財政にIMFが厳しい警告",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "追加の債務再編がなければ「持続不可能」…ロシアの侵攻が長引くウクライナの国家財政にIMFが厳しい警告 ニューズウィーク日本版",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QcVAwejdBQVZzUld5MlI0SXBhVFJwNzhWWndtVDJ4WUpUSXZaV1NLT1ZKbnhYaWJVektNRVhBd2Jnd1RSLTNpUHBLWENLaXRsa1gtdmtyVjFkQQ?oc=5",
-      "source": "ニューズウィーク日本版",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシアとウクライナが攻撃を激化、クリスマス停戦を目前に",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシアとウクライナが攻撃を激化、クリスマス停戦を目前に BBC",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqYzF6enBaaTBwZWRtblg3dU50TzVON192aGNaSmRpYnJHZFlOMGZ6aXBrZUY5UWRHejN4ckNEUjVHX0pRTEpvSDRBU1U0WDE3ZnVZU0I3aXlSSjN4RFhhVtIBZkFVX3lxTE1ZVllIZGdvQlpGeDZSNDgtMlI4OUVEdUMyVGxGUWRadmdhcFpQaHk2SkNTYkR5V2xiTDlJWVJ5cjloQUdrYnI3MFowVFZsY3BZWmpYVDdLTTcya3lPOGtrenpLRnpJQQ?oc=5",
-      "source": "BBC",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ウクライナとロシア 停戦前に攻撃の応酬で死者も",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ウクライナとロシア 停戦前に攻撃の応酬で死者も NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPX2tfYVZaUXJjbjY4SGR0bXp0UWZDbW1GR28zTGFDX2hpbGgwZE45SThXc2taN1MwelVEcng2LVgxZ1JxazJSS3NXcU5Kbno1VGZkNnZHRm01ekltd21j?oc=5",
-      "source": "NHKニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "クリスマス停戦前にロシア軍がウクライナへ大規模攻撃 キーウで22人死傷（FNNプライムオンライン（フジテレビ系））",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "クリスマス停戦前にロシア軍がウクライナへ大規模攻撃 キーウで22人死傷（FNNプライムオンライン（フジテレビ系）） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuU0lySDZqYWgwYlJBZ3ZrbUNyd0FqN0ptdFdBT2VVVFF4a1BkTlRub0tLVTU3RjJRY1JQXzR2Um01cE1aNjl0Nm9zRWNwNFBaMlpRbm82OXRpdk1CM25mb0o4Vm1FeGF1RFIxMjAyOUJGM0hjYjZWeG9UWFZTS2s?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシア軍の攻撃激化、ウクライナ各地で14人死亡 「停戦重要」とゼレンスキー氏",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシア軍の攻撃激化、ウクライナ各地で14人死亡 「停戦重要」とゼレンスキー氏 産経ニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkVHJiQ2sweVd3WTdYZ2UwclJUcU1DaEkxNUFSc3VMVVlTa2szQ0kydEpyZ2trRWtuRUxfbElENmpqVW1SMTg4aFcxbkxQSjFRLXZFTlFKWHhsWjBmUkVJazdEbGdrTHhwenp1OHdNbnp0UkFxRnc?oc=5",
-      "source": "産経ニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "クリスマス停戦直前、ロシア軍の攻撃で１０人死亡 ウクライナ",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "クリスマス停戦直前、ロシア軍の攻撃で１０人死亡 ウクライナ 時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05ektXemV1R3pGeXowVDNvaVpKRmE0VGJNWkx6OFA3aEM1dUZBRW9FVmhvc1V2cmZDRFljR1BaT2V5QnRWSzZ6NzZxUTdXSGczclVRQlA4bk9UN0oxbjNsdndLZEpPUQ?oc=5",
-      "source": "時事ドットコム",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシア、クリスマス停戦直前にウクライナを大規模攻撃―少なくとも19人死亡",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシア、クリスマス停戦直前にウクライナを大規模攻撃―少なくとも19人死亡 財経新聞",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yRGhaYVh1eEJCVVA1VlJvREZGRENUd2piTHNBaTR0aTJEaHhaa1pTcEdrWUVKeFpnN3U2c2toZnRZNzZJOTNiLTJaQVNueDdmM09ZSm1vWEJ0U1VtVUl0eURpY9IBaEFVX3lxTE1JZkNJM2VuZlhrbl8takl6bVdBSHhGLWRDWTZoUl9vcVJJMkd1b1lEMnlGVkFKR3hPNksxYWdSaVAtb3g4QmNFR0VsN3JBUXhvX250R0FxQ2hlTE1iUW5zeVF3X3pmaE8y?oc=5",
-      "source": "財経新聞",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロ、クリスマス停戦順守へ ウが違反なら「大規模」対応",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロ、クリスマス停戦順守へ ウが違反なら「大規模」対応 Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcU14NkVaMXA4UmI5a1VSTFhZVzA5VWtCbVFaQkdiV3poNDZMTFotcm9jcWEwaXJUTXd0ZlFESXlON3BsaVZLUWxvWVZObEtwaGJ5R3BaSzlzUVhzMkdtd3h6aXlMVmxpWjRLNFViM25LT3VQZjVjZFFOQTlhbmhXdGpvYlhnZw?oc=5",
-      "source": "Reuters",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "2026年12月23日のウクライナ迎撃戦闘は合計319飛来、ロシア軍がクリスマス停戦直前の大規模空襲（JSF） - エキスパート",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "2026年12月23日のウクライナ迎撃戦闘は合計319飛来、ロシア軍がクリスマス停戦直前の大規模空襲（JSF） - エキスパート Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTJMLTRoV043VlUzYl9zRkxuVHhyLWltRHdmOF8wZGEyUUQwT01YQ2RqLXgxNEJvWV92WDM3OXp3akMtZmc3RFVrajNTYTdWcDNzOXpHWEplUTN1a2x3TjQxTDlsdmNHSzZWQ1pXemNoOHl1OFozblZ6aHlEX3ZXT3ZqLU44a2JR?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシア軍、キーウなどにミサイル・無人機攻撃、12人死亡",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシア軍、キーウなどにミサイル・無人機攻撃、12人死亡 Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQampaOEh1SHBOeE4wMFBQTEJmOGZkWVI2cmo3cWRZa1BwY2FZQ1Y2SWRRbHRvdGZSU0FTNFFhNzZVNktNdmVuazNVeFR2LWoyY21aTUpkeEFqNy1RLWpCX0NsNmFEbmNDWXE5QUd5TExUUFF6c2hhQTYtWTJyNDdPY1ZfbUxQQQ?oc=5",
-      "source": "Reuters",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシア、クリスマス停戦直前にウクライナ大規模攻撃－インフラに被害",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシア、クリスマス停戦直前にウクライナ大規模攻撃－インフラに被害 Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmhod0c1T1dZOTF1V243UkpHTEdtYjVKaUVNUUhDVk85c0RZUVlXbkM1MXgzQTBBOGRkSjVxTEVpM01PXzF2bDVySFI3X2MtdFh6MzdPLWpGLV8zTUg1b1RnX2pJOWVjUkJYSU16OXQwSmJLSndoTmp6R2E0eUlfcmxiSkdfcTgxZmZPMXFB?oc=5",
-      "source": "Bloomberg",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "米長期金利「5%」時代に 利上げ・財政懸念が上昇圧力",
-      "category": "アメリカ",
-      "date": "2026-12-23",
-      "summary": "米長期金利「5%」時代に 利上げ・財政懸念が上昇圧力 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4TVlfaTZOZ29TRFJYeVBUVUZqVGpjM1p5UHR1eVFDSU9VMGRESlhwUXp5cmY3NjVId0h4QmhodnNGSW9obGk0WWt3RFJEV1FHM2Fpa2VIZTh5MFZYNFpZeVlYRkFscEVyREF5Sg?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "日銀「政策金利を早く中立水準に」 10月議事要旨",
-      "category": "為替",
-      "date": "2026-12-23",
-      "summary": "日銀「政策金利を早く中立水準に」 10月議事要旨 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Uci1sZnJMXzhHQlJoVVpSby1MMWtmR0RWOENsWUhQcGVHV2J1Uk1hMEZBMkhZZXZPT2hwRTdScm5TTk92RjB1bHBrNHlneDhITHFwQXB6SF9YdWZEc3o2OTdsUy1IRTJFbVhlcg?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ウクライナとロシア 48時間のクリスマス一時停戦始まる 直前まで大規模攻撃の応酬（TBS NEWS DIG Powered by JNN）",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ウクライナとロシア 48時間のクリスマス一時停戦始まる 直前まで大規模攻撃の応酬（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UM09JOXNqSUpYRVRrT0V3U190UWlodnJkY19mcHA2bXoxZGdRcnpRd2ZFVjliVmNNZVVjLW5sbkFZRjJacTlRS0V3R25lSGVJYjJxamJBRkJIY1ZKWWlqRnZUWlRLRFJ3S21KTXpMZ3pKbWlkcHRpRXBlU3NhMVk?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシアとウクライナ「クリスマス停戦」合意が発効",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシアとウクライナ「クリスマス停戦」合意が発効 NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GZkhwTUdvRjBiSGlibDBkMmljbncyU2NQa2Q3ZVlLYzFOV0JLcFVadHVxU1VERGdmamc3WFBCd2RiNGkwQ3FDWHRpd0Rqc3JZR252bm5GQ2lIOUF3OWtB?oc=5",
-      "source": "NHKニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシアとウクライナ48時間のクリスマス停戦開始 直前には大規模攻撃で19人死亡",
-      "category": "ウクライナ",
-      "date": "2026-12-23",
-      "summary": "ロシアとウクライナ48時間のクリスマス停戦開始 直前には大規模攻撃で19人死亡 テレ朝NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JMjhXa1g2MTYwVVhhaEVmT2o4ck5OQk1hN3RaSVJhSVp5TlNfbHZ5NDZNTllsRFlLSWs2VmpaNTVMVW45T2xnZ3BPUzBLU0tvd3QzQlpnckhmMk51RWhzeXdLTnQ3SVFrSUtYVE1za0VLYlJDcG01Tzd3?oc=5",
-      "source": "テレ朝NEWS",
-      "language": "ja",
-      "importance_score": 20
     }
   ],
   "top_news": [
@@ -6391,39 +6391,39 @@
       "pair": "USDJPY",
       "name": "ドル円",
       "date": "2026-12-26",
-      "rate": 161.95119,
+      "rate": 161.94857,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "previous_date": "2026-12-25",
-      "previous_rate": 161.94594,
-      "change": 0.00525,
-      "change_pct": 0.003
+      "previous_rate": 161.94857,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-26",
-      "rate": 173.13319,
+      "rate": 173.15118,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "previous_date": "2026-12-25",
-      "previous_rate": 173.1242,
-      "change": 0.00899,
-      "change_pct": 0.005
+      "previous_rate": 173.13619,
+      "change": 0.01499,
+      "change_pct": 0.009
     },
     {
       "pair": "CNYJPY",
       "name": "人民元円",
       "date": "2026-12-26",
-      "rate": 24.21718,
+      "rate": 24.21953,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "previous_date": "2026-12-25",
-      "previous_rate": 24.22129,
-      "change": -0.00411,
+      "previous_rate": 24.22363,
+      "change": -0.0041,
       "change_pct": -0.017
     }
   ],
@@ -7314,7 +7314,7 @@
       "pair": "CNYJPY",
       "name": "人民元円",
       "date": "2026-12-24",
-      "rate": 24.19843,
+      "rate": 24.1996,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -7323,7 +7323,7 @@
       "pair": "CNYJPY",
       "name": "人民元円",
       "date": "2026-12-25",
-      "rate": 24.22129,
+      "rate": 24.22363,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -7332,7 +7332,7 @@
       "pair": "CNYJPY",
       "name": "人民元円",
       "date": "2026-12-26",
-      "rate": 24.21718,
+      "rate": 24.21953,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -8223,7 +8223,7 @@
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-24",
-      "rate": 173.0493,
+      "rate": 173.0523,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -8232,7 +8232,7 @@
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-25",
-      "rate": 173.1242,
+      "rate": 173.13619,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -8241,7 +8241,7 @@
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-26",
-      "rate": 173.13319,
+      "rate": 173.15118,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -9132,7 +9132,7 @@
       "pair": "USDJPY",
       "name": "ドル円",
       "date": "2026-12-24",
-      "rate": 161.90923,
+      "rate": 161.91186,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -9141,7 +9141,7 @@
       "pair": "USDJPY",
       "name": "ドル円",
       "date": "2026-12-25",
-      "rate": 161.94594,
+      "rate": 161.94857,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -9150,26 +9150,27 @@
       "pair": "USDJPY",
       "name": "ドル円",
       "date": "2026-12-26",
-      "rate": 161.95119,
+      "rate": 161.94857,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
     }
   ],
   "meta": {
-    "updated_at": "2026-12-26T02:01:44.709333+00:00",
-    "new_articles": 192,
+    "updated_at": "2026-12-26T16:01:42.850248+00:00",
+    "new_articles": 159,
     "new_indicators": 0,
     "article_count": 300,
     "archived_article_count": 4000,
-    "duplicate_removed": 145,
+    "duplicate_removed": 103,
     "top_news_count": 5,
     "indicator_count": 370,
     "fx_count": 3,
     "new_fx_points": 303,
     "errors": [
-      "RSS ウクライナ: HTTPError: HTTP Error 429: Too Many Requests",
-      "RSS 中国: HTTPError: HTTP Error 429: Too Many Requests"
+      "RSS アメリカ: HTTPError: HTTP Error 429: Too Many Requests",
+      "RSS 為替: HTTPError: HTTP Error 429: Too Many Requests",
+      "RSS 日本: HTTPError: HTTP Error 429: Too Many Requests"
     ],
     "notes": [
       "重要度はキーワードと新しさに基づく自動評価です。AI分析ではありません。",
