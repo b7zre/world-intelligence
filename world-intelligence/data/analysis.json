@@ -1,78 +1,79 @@
 {
-  "generated_at": "2026-12-26T16:28:36.641523+00:00",
+  "generated_at": "2026-12-27T01:39:25.740447+00:00",
   "model": "gemini-3.5-flash-lite",
   "basis": "News titles and RSS summaries only; not full-article verification",
   "analyses": [
     {
       "id": "1",
+      "title": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 -",
+      "summary": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 - みんかぶ FX/為替",
+      "source": "みんかぶ FX/為替",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sOXRqQ2x0cWhMcDh6dVZJVG92Ull3UldIZE9ndlZGd3lfcVNWeXozSFdGLVo3MFd6REtYZ2d4OFk5ZjlJVHhXeg?oc=5",
+      "overview": "2027年の主な予定として、仏大統領選、中国共産党大会、米新議会発足、タカ派日銀メンバー2名の任期満了が挙げられている。",
+      "background": "一般論として政権交代や中央銀行の人事、大型政治イベントは金融市場や為替動向に影響を与える可能性がある。今回の確認済み情報としては、これらが2027年の予定として報じられている点のみ。",
+      "japan_impact": "日銀のタカ派メンバー2名の任期満了が含まれており、将来の日本における金融政策運営や円相場への影響が注目される可能性がある。",
+      "scenarios": {
+        "optimistic": "政治的安定とスムーズな中央銀行の人事移行が進み、市場の不確実性が低下する。",
+        "base": "各国の政治・経済イベントに向けて個別に思惑が交錯し、イベント前後に相場や政策動向が注目される。",
+        "pessimistic": "海外の大型政治リスクや国内の金融政策変更への懸念が重なり、市場のボラティリティが高まる。"
+      },
+      "watch_points": [
+        "2027年の各国政治日程の具体的スケジュール",
+        "日銀の該当メンバーの任期満了に伴う後任人事の観測",
+        "仏大統領選および中国共産党大会に関する動向"
+      ],
+      "importance": 3,
+      "uncertainty": "具体的な政策の中身や選挙結果、人事の詳細は見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報は2027年の予定として複数の重要イベントが並記されている点のみ。"
+    },
+    {
+      "id": "2",
+      "title": "FRBの利上げ続いても、2027年米国経済の「景気後退確率は10％」以下とみる理由",
+      "summary": "FRBの利上げ続いても、2027年米国経済の「景気後退確率は10％」以下とみる理由 Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jdE10UmRDS1ZjZkdkRUNuZGJldm5tb3FqSGVWam9naHM0dDhJQmxWaVk1QmM1dEV3b3I3QXBKTlVMcGJVbDFmNzloZThyaEFJSFAzc016N2puWDVnTktxemNSeWdGdVd3YThKdEYtZ3J6UjBoMjJBS2NUZTczRVU?oc=5",
+      "overview": "FRBの利上げが続く中でも、2027年の米国経済における景気後退確率は10％以下と見られている。",
+      "background": "一般論として、米国の金利動向や景気後退確率はドル相場や世界経済全体の成長に影響を与える。今回の確認済み情報としては、2027年の米国景気後退確率が10％以下と予測されていることのみ。",
+      "japan_impact": "米国経済の減速リスク低下が意識される場合、日米金利差やドル円相場の地合いに影響を与える可能性がある。",
+      "scenarios": {
+        "optimistic": "米国経済が堅調を維持し、ソフトランディングへの期待からリスクオンの円安・ドル高傾向が続く。",
+        "base": "FRBの動向を見極めつつ、米国経済の底堅さを背景にレンジ内での推移が続く。",
+        "pessimistic": "予想に反して景気指標の悪化やインフレ再燃が生じた場合、金融政策の先行き不透明感が強まる。"
+      },
+      "watch_points": [
+        "FRBの利上げ姿勢と今後の金利見通し",
+        "米国のマクロ経済指標（雇用統計など）の推移",
+        "米国経済の景気後退確率に関する根拠データの変化"
+      ],
+      "importance": 4,
+      "uncertainty": "「景気後退確率10％以下とみる理由」の具体的な統計数値や背景にある経済モデルは見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報はFRBの利上げ継続と2027年の景気後退確率が10%以下であるという見方のみ。"
+    },
+    {
+      "id": "3",
       "title": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI -",
       "summary": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI - みんかぶ FX/為替",
       "source": "みんかぶ FX/為替",
       "date": "2026-12-25",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lOUZBSzlRTXpZTklPRFdKN0d3RVRKY2M1ZlQ2OVlhWU5KU3hZUjVZUE1oZXE0TGVVdTE5NUlIYmVjbVdlV3NyWA?oc=5",
-      "overview": "今後2週間の主要な経済・政治イベントとして、米新議会発足、米雇用統計、FOMC議事録、日銀の主な意見、豪CPIの予定が挙げられている。",
-      "background": "一般論として、年末年始から年明けにかけては、主要国の政治日程や重要な経済指標の発表が相次ぎ、市場参加者の関心が高まる時期である。",
-      "japan_impact": "日銀の「主な意見」の公表が予定されており、金融政策の方向性に関する市場の解釈に影響を与える可能性がある。",
+      "overview": "今後2週間の予定として、米新議会発足、米雇用統計、FOMC議事録、日銀主な意見、豪CPIの公表が挙げられている。",
+      "background": "一般論として、主要国の経済指標や中央銀行の議事録公表は、短期的な為替や株式市場の価格変動要因となる。今回の確認済み情報としては、今後予定されているイベントの項目のみ。",
+      "japan_impact": "日銀の「主な意見」や米国の雇用統計・FOMC議事録の公表により、円相場や日本株の短期的な値動きにつながる可能性がある。",
       "scenarios": {
-        "optimistic": "発表される米雇用統計や日銀の意見が市場の予想通りの内容にとどまり、主要市場が大きな混乱なく推移する。",
-        "base": "米新議会の動向やFOMC議事録、米雇用統計の結果を受けて、ドル円相場や株式市場が方向感を模索する展開となる。",
-        "pessimistic": "雇用統計やFOMCの内容が市場予想から大きく乖離し、金利や為替のボラティリティが急上昇する。"
+        "optimistic": "各経済指標が市場予想の範囲内に収まり、大きな混乱なくイベントを通過する。",
+        "base": "発表される指標の結果を受けて一時的なボラティリティの上昇はあるものの、既存のトレンドが継続する。",
+        "pessimistic": "発表された指標や議事録の内容が市場の事前予想から大きく乖離し、急激な為替・株価の変動を招く。"
       },
       "watch_points": [
         "米雇用統計の結果",
-        "FOMC議事録の内容",
-        "日銀の主な意見における政策スタンス"
+        "日銀の「主な意見」における政策スタンスの記述",
+        "FOMC議事録の内容"
       ],
       "importance": 3,
-      "uncertainty": "具体的な数値や議事録の詳細は、今後の発表を待つ必要がある。",
-      "evidence_limits": "見出しと概要以外の詳細なデータやスケジュールの中身は確認できない。"
-    },
-    {
-      "id": "2",
-      "title": "経済回顧２０２６＝日銀利上げ急ピッチ 円安阻止、継続に荒波も｜四国新聞WEB朝刊",
-      "summary": "経済回顧２０２６＝日銀利上げ急ピッチ 円安阻止、継続に荒波も｜四国新聞WEB朝刊 四国新聞",
-      "source": "四国新聞",
-      "date": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLYzBxc2pDZFNHYjNJc0ZKMlRrWlJFdjdUeWJaR2FGSWhlcm9iUmI0dGFoa29hUDJ1ckE5dVBONm9lcEcwZXNOSlRxLXBicEZMdlZvTWRlakNJNTlOa2RqQk1MdjF1Tng0OHZURXFGXzU5Z0hGQ1VV0gF8QVVfeXFMT2FMc3VyYkNlTGhub1F5cS1TQlREQjZvTDk1NlZpdC1zWS1UdU5YTDJ0aGthcHJuTmxKNXFMYTVhNGt6dnFRb0U2ODh0bTVIVGRmbWYxR1NRVThkTUFJbFpLWGZOeGQwc3VFLXpyYmdEaUFfS293anM3eTFFUA?oc=5",
-      "overview": "2026年の経済回顧として、日銀が急ピッチで3回の利上げを実施したこと、円安阻止に向けた継続に荒波が懸念されていることが報じられている。",
-      "background": "一般論として、日本銀行は長年の大規模金融緩和から正常化へ向けて利上げを進めており、為替の安定との両立が課題となる。",
-      "japan_impact": "日銀の利上げ継続が国内金利や為替（円安阻止への影響）を通じて日本経済全般に影響を与える。",
-      "scenarios": {
-        "optimistic": "日銀の適切な政策運営により、急激な円安が抑制され、経済への悪影響が最小限に抑えられる。",
-        "base": "利上げが継続される中で、円安阻止への効果と国内景気への影響を巡り、市場で議論が続く。",
-        "pessimistic": "利上げペースや市場の反応を巡り混乱が生じ、円安阻止が困難になるなどの荒波に直面する。"
-      },
-      "watch_points": [
-        "日銀の今後の利上げ方針",
-        "為替市場（ドル円）の動向",
-        "国内景気への影響"
-      ],
-      "importance": 4,
-      "uncertainty": "2026年の回顧記事であり、今後の具体的な政策決定会合の結果は確認できない。",
-      "evidence_limits": "詳細な統計数値や個別の政策決定の背景は入力情報からは確認できない。"
-    },
-    {
-      "id": "3",
-      "title": "日銀利上げ３回 円安阻止、継続に荒波も 経済回顧２０２６（５）",
-      "summary": "日銀利上げ３回 円安阻止、継続に荒波も 経済回顧２０２６（５） 福井新聞社",
-      "source": "福井新聞社",
-      "date": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pX1N4WFJ5MjRMbFNFVVBYWVRVc3lTS0xuMmhCZmwxTWRjYktOSHlLRGxfdVRHbU5DTmJCVnc2QXVSd2lZWDdsQWR3MWFPQzNLZUVmRk1iVGNLcXpTSHc?oc=5",
-      "overview": "2026年経済回顧の連載において、日銀が3回利上げを行い、円安阻止と政策継続の難しさが指摘されている。",
-      "background": "一般論として、金利引き上げは円安抑制の手段となる一方で、景気の下押し圧力や金融市場への副作用が懸念される。",
-      "japan_impact": "過去の利上げ実績と今後の政策継続に対する見方が、日本の金融政策の信頼性や為替レートに影響を与える。",
-      "scenarios": {
-        "optimistic": "金融政策の正常化が円滑に進み、市場の安定が保たれる。",
-        "base": "円安阻止に向けた当局の対応と利上げの継続を巡り、神経質な展開が続く。",
-        "pessimistic": "金融環境の引き締めが景気を冷え込ませ、同時に円安抑制も果たせないジレンマに陥る。"
-      },
-      "watch_points": [
-        "利上げの累積的影響",
-        "円安阻止に向けた為替動向"
-      ],
-      "importance": 4,
-      "uncertainty": "回顧録の要約のみであり、今後の具体的な利上げスケジュールは不明。",
-      "evidence_limits": "入力された概要以外の個別データは存在しない。"
+      "uncertainty": "各指標の具体的な数値や議事録のトーンは見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報は今後2週間に予定されている経済イベントのリストのみ。"
     },
     {
       "id": "4",
@@ -81,46 +82,46 @@
       "source": "Yahoo!ニュース",
       "date": "2026-12-09",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wQUJzS1RMbmFsUHAwbzF0WHE1eWY1RjY3MVgyN28ybFBpMDFBbjBDNmUwd3U1Sy1VNlRZTmlJR3JFZ3FnWVNTczFMMVZqc2pxVjJhNHRzblA0OFpseWE0RzZOQThDX0c1MHZ5YXVKSTA1anUtYWJCeVVEZW5LbVE?oc=5",
-      "overview": "AI相場の失速やインフレ再燃の懸念に加え、FRBの利上げ（概要では0.50%利上げや1月利上げ一巡シナリオに言及）と160円台のドル円の行方が問われている。",
-      "background": "一般論として、米国のインフレ動向とFRBの金融政策は、世界の株式市場やドル円相場に決定的な影響を与える。",
-      "japan_impact": "米国の利上げや金利動向、160円台のドル円相場を通じて、日本の輸入物価や輸出企業業績、金融市場に大きな影響を及ぼす。",
+      "overview": "米国経済におけるFRBの「0.50％利上げ」への耐性や、AI相場の失速・インフレ再燃の懸念、1月の利上げ一巡シナリオ、160円台のドル円の行方が問われている。",
+      "background": "一般論として、利上げやAI関連相場の動向、インフレ率は為替市場（特にドル円）の方向性に強い影響を与える。今回の確認済み情報としては、これらの論点が挙げられている点のみ。",
+      "japan_impact": "ドル円が160円台にある中での米国の利上げやインフレ動向は、輸入物価や為替介入警戒感を含めて日本経済に直接的な影響を与える。",
       "scenarios": {
-        "optimistic": "米国経済がソフトランディングに向かい、インフレが落ち着くことでFRBの利上げが一巡する。",
-        "base": "インフレ再燃リスクとAI相場の動向を睨みながら、ドル円が160円台周辺で膠着または不安定な値動きをする。",
-        "pessimistic": "FRBの大幅利上げ観測が強まり、米国経済やAI相場が急激な失速とインフレ再燃のダブルショックに見舞われる。"
+        "optimistic": "利上げが1月に一巡し、インフレが落ち着きを取り戻すことで、ドル円相場が安定する。",
+        "base": "インフレ再燃懸念と利上げ観測のせめぎ合いが続き、ドル円は高値圏での推移を維持する。",
+        "pessimistic": "大幅な利上げやAI相場の急失速により米国経済が打撃を受け、急激な市場変動が発生する。"
       },
       "watch_points": [
-        "米国のインフレ指標とFRBの政策金利動向",
-        "AI関連相場の動向",
-        "ドル円相場の160円台での推移"
+        "FRBによる追加利上げの有無と利上げ一巡の時期",
+        "米国のインフレ指標とAI関連株の相場動向",
+        "160円台におけるドル円相場の値動き"
       ],
       "importance": 5,
-      "uncertainty": "記事の前提とする具体的な利上げ幅や時期の確実性については、見出しと概要だけでは確認できない。",
-      "evidence_limits": "記事の全文や詳細な分析数値は入力されていないため、限定的な情報に基づく。"
+      "uncertainty": "0.50%利上げの現実味や具体的なインフレ・AI相場の詳細なデータは見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報は米国経済の利上げ耐性、インフレ・AI相場の懸念、160円台のドル円に関する言及のみ。"
     },
     {
       "id": "5",
-      "title": "米物価指標が固めた円の先安観 インフレ退治、遠いFRBの背中",
-      "summary": "米物価指標が固めた円の先安観 インフレ退治、遠いFRBの背中 日本経済新聞",
-      "source": "日本経済新聞",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzbEt0Mkhyd3NjNDU4R21CU2E3WDd0eGxwN3FMQ0VYMkMzVFdCclRaMV9RbjUxSkVWSzNreWNWWjFCVGRUTTVGMEtJckJMazE2OUNBb0JKcklZTjZmMDh2QnhIY0FMS3lleEVCdw?oc=5",
-      "overview": "米国の物価指標が円の先安観を固めており、FRBのインフレ退治が遠い状況にあると報じられている。",
-      "background": "一般論として、米国でインフレ圧力が根強い場合、FRBは高金利を維持せざるを得ず、日米金利差から円安ドル高圧力が生じやすい。",
-      "japan_impact": "米物価指標を起因とする円安観の強まりは、日本の輸入コスト上昇や金融政策の判断に直接的な影響を与える。",
+      "title": "豪ドル円見通し｜105円割れはあるか？豪州経済に減速の兆し、RBA利上げ終了観測と豪GDP・AI関連株の動向に注目 2026年12月1日",
+      "summary": "豪ドル円見通し｜105円割れはあるか？豪州経済に減速の兆し、RBA利上げ終了観測と豪GDP・AI関連株の動向に注目 2026年12月1日 外為どっとコム",
+      "source": "外為どっとコム",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zb0xkWDh6LVIzQVpNTnJiLWFzRVdLN1RpQ0F0WkFaRm1RTXcxa2RaaGhSSzBVMU5GVUZyVkpjZnNGbXdxbkM3Yi10bWdjdUNMZzY3SzFDSklfaUxuWkJic1hhNA?oc=5",
+      "overview": "豪ドル円の105円割れの可能性、豪州経済の減速兆候、RBAの利上げ終了観測、豪GDPやAI関連株の動向が注目されている。",
+      "background": "一般論として、資源国通貨である豪ドルの動向は中国経済やグローバルな景気動向、商品市況と連動しやすい。今回の確認済み情報としては、2026年12月時点での豪州経済の減速兆候やRBAの利上げ終了観測など。",
+      "japan_impact": "豪ドル円の変動は、クロス円相場や投資家のリスク選好度に影響を与える可能性がある。",
       "scenarios": {
-        "optimistic": "米物価の伸びが市場予想を下回り、FRBの利下げ期待が再燃して円安圧力が和らぐ。",
-        "base": "米インフレのしぶとさを背景に、円安基調が継続・維持される。",
-        "pessimistic": "米インフレが予想以上に再加速し、日米金利差の拡大と一段の円安が進行する。"
+        "optimistic": "豪州経済の減速懸念が和らぎ、AI関連株やGDPの堅調を背景に豪ドル円が底堅く推移する。",
+        "base": "RBAの利上げ終了観測が意識され、豪ドル円は上値が重い展開となる。",
+        "pessimistic": "景気減速が鮮明になり、105円割れをはじめとした豪ドルの下落圧力が強まる。"
       },
       "watch_points": [
-        "米国の物価指標（CPI・PCE等）の結果",
-        "日米金利差の動向",
-        "為替市場における円の価値変動"
+        "豪州のGDPなど主要経済指標の結",
+        "RBA（オーストラリア準備銀行）の利上げ終了に関する観測",
+        "AI関連株の動向と豪ドル円のレート（105円割れの有無）"
       ],
-      "importance": 5,
-      "uncertainty": "どの特定の物価指標を指しているのかは、見出しと概要からは詳細を確認できない。",
-      "evidence_limits": "具体的な統計数値や指標の数値そのものは入力に含まれていない。"
+      "importance": 3,
+      "uncertainty": "GDPの具体的数値や105円割れが現実化する正確なトリガーは見出し・概要だけでは確認できない。",
+      "evidence_limits": "入力情報は豪州経済の減速、RBA利上げ終了観測、豪GDP・AI関連株の動向に関する2026年12月1日時点の指摘のみ。"
     }
   ]
 }
