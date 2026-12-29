@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-28T02:12:41.714815+00:00",
+  "generated_at": "2026-12-29T04:14:28.536471+00:00",
   "model": "gemini-3.5-flash-lite",
   "basis": "News titles and RSS summaries only; not full-article verification",
   "analyses": [
     {
       "id": "1",
-      "title": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 -",
-      "summary": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 - みんかぶ FX/為替",
-      "source": "みんかぶ FX/為替",
-      "date": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sOXRqQ2x0cWhMcDh6dVZJVG92Ull3UldIZE9ndlZGd3lfcVNWeXozSFdGLVo3MFd6REtYZ2d4OFk5ZjlJVHhXeg?oc=5",
-      "overview": "2027年の主要予定として、仏大統領選、中国共産党大会、米新議会発足、タカ派日銀2名の任期満了が挙げられている。",
-      "background": "一般論として、政治日程や中央銀行人事の変更は国際情勢や金融市場に影響を与え得る。確認済み情報としては、2027年にこれら複数の政治・経済イベントが予定されていることのみ。",
-      "japan_impact": "日銀のタカ派メンバー2名の任期満了が予定されており、今後の金融政策運営の方向性に影響を与える可能性がある。",
+      "title": "経済プラス：過去最大の為替介入に3度の利上げ なのに続く円安、打つ手は？",
+      "summary": "経済プラス：過去最大の為替介入に3度の利上げ なのに続く円安、打つ手は？ 毎日新聞",
+      "source": "毎日新聞",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XTUpwNVdiLUttMkpOM0I0akRybjdmYWszNjhOanRrM0h3VVB4bmM2MmpubjJockFuRkplTkJZSWY1X19MVW05OTJDM2x5cTBTcHAtRXJDMGpHT2J3Nzhra1FJWDhlSzRo?oc=5",
+      "overview": "過去最大の為替介入と3度の利上げが行われたにもかかわらず、円安が続いている現状について報じられている。",
+      "background": "一般論として、金利差や市場の動向が為替に影響を与えるとされるが、今回の具体的な介入規模や利上げの時期・背景などの詳細は入力情報からは確認できない。",
+      "japan_impact": "日本国内における円安の継続が指摘されているが、輸入物価や国内経済への具体的な影響の詳細は見出し・概要だけでは確認できない。",
       "scenarios": {
-        "optimistic": "政治的安定とスムーズな中央銀行の人事移行が進み、市場の不確実性が低下する。",
-        "base": "予定されている選挙や人事、党大会に向けた思惑から、国内外の金融・政治市場で神経質な値動きが散発する。",
-        "pessimistic": "海外の大型政治イベントや日銀の人事を巡る思惑が重なり、市場のボラティリティが急上昇する。"
+        "optimistic": "追加的な政策や市場環境の変化により円安が和らぐ",
+        "base": "為替介入や利上げが行われつつも円安傾向が継続する",
+        "pessimistic": "有効な手が打てず、さらなる円安や経済的負担の増大が進む"
       },
       "watch_points": [
-        "2027年の各国政治日程の進捗",
-        "日銀の該当メンバーの任期満了に伴う後任人事の動向",
-        "仏大統領選や中国共産党大会に関する動向"
+        "今後の為替介入の有無",
+        "追加の利上げ政策の動向",
+        "円安が経済に与える影響"
       ],
-      "importance": 3,
-      "uncertainty": "具体的な選挙日程や人事の候補者名は見出し・概要だけでは確認できない。",
-      "evidence_limits": "入力情報には2027年の予定として項目が列挙されているのみで、詳細な背景や影響の因果関係は記載されていない。"
+      "importance": 4,
+      "uncertainty": "具体的な介入実績や政策決定の背景データが不足している。",
+      "evidence_limits": "入力には「過去最大の為替介入に3度の利上げ なのに続く円安」という点のみ記載されており、具体的な数値や期間、政策的背景の詳細は含まれていない。"
     },
     {
       "id": "2",
@@ -34,94 +34,94 @@
       "source": "Yahoo!ニュース",
       "date": "2026-12-28",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9McnVVS1VHUmlJakszYWNVRnNkdks4YmRRN0EwaVhYbVhZTnBTa2tVSFE1NnBYRGhiX1dlcktBS1N4NUZDZVpvSG1kNVhPM25MS25WZFJtSkp2M0JwdDA3UmViZ1JBcVYyVldQMzI3VkVpWmpzVlhORjAyZTM5blE?oc=5",
-      "overview": "米国では金利上昇にもかかわらず企業が強気の値上げを続け、根強いインフレが発生しており、その影響が韓国にも波及している。",
-      "background": "一般論として、米国のインフレや金利動向は世界経済や他国の物価に影響を与える。確認済み情報としては、米国で金利上昇下でも企業の強気の値上げによる根強いインフレがあり、それが韓国へ波及していること。",
-      "japan_impact": "米国の根強いインフレや他国への波及が、世界的な金融政策や為替の動向を通じて日本経済へ間接的な影響を与える可能性がある。",
+      "overview": "米国の根強いインフレや企業による強気の値上げが、金利引き上げにもかかわらず韓国へ波及していると報じられている。",
+      "background": "一般論として米国のインフレや金利政策はグローバルな市場や他国経済に影響を与えるが、今回の韓国への具体的な波及経路や影響の規模は確認できない。",
+      "japan_impact": "見出し・概要だけでは日本への直接的な影響は確認できない。",
       "scenarios": {
-        "optimistic": "米国のインフレ圧力が鈍化し、韓国を含む周辺国への波及リスクが和らぐ。",
-        "base": "米国の根強いインフレと値上げ傾向が継続し、各国経済への波及が警戒され続ける。",
-        "pessimistic": "インフレの長期化により米国の金利高止まりが続き、世界的な景気減速懸念が強まる。"
+        "optimistic": "米国のインフレ圧力が和らぎ、韓国など周辺国への波及が収束する",
+        "base": "米国の根強いインフレと値上げの動きが続き、国際的な影響が継続する",
+        "pessimistic": "世界的なインフレと金利高止まりが長期化し、各国経済への負担が増大する"
       },
       "watch_points": [
-        "米国のインフレ指標と企業の価格転嫁の動向",
-        "韓国における物価・金融動向",
-        "米国金利の引き締め姿勢の継続期間"
+        "米国のインフレ動向と企業の価格設定",
+        "韓国をはじめとする他国へのインフレ波及状況",
+        "各国の中央銀行による金利政策"
       ],
-      "importance": 4,
-      "uncertainty": "韓国への具体的な波及経路や統計数値は見出し・概要だけでは確認できない。",
-      "evidence_limits": "入力情報は米国企業の強気の値上げと韓国への波及を指摘する記述に限定されている。"
+      "importance": 3,
+      "uncertainty": "韓国への具体的な波及内容や統計データが記載されていない。",
+      "evidence_limits": "米国の根強いインフレと韓国への波及という指摘のみで、具体的な経済指標や企業の事例は含まれていない。"
     },
     {
       "id": "3",
-      "title": "日銀、利上げ見送り「リスク大きい」 円安進行で物価上振れ警戒 12月会合意見",
-      "summary": "日銀、利上げ見送り「リスク大きい」 円安進行で物価上振れ警戒 12月会合意見 ニッキンONLINE",
-      "source": "ニッキンONLINE",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyVTFwM1BWNFJvNkdoemZQMDNhQTVjNlpPSFctZXd2NEpWQmpQb3d3RjlDZEQ4VHNYR1pmWVhOcXBSUjJBRkxpRDhKU0V3M1c4dVhUNVJ3?oc=5",
-      "overview": "日銀の12月会合の意見において、利上げ見送りは「リスクが大きい」とし、円安進行による物価上振れを警戒する意見が示された。",
-      "background": "一般論として、円安は輸入物価の上昇を通じて国内の物価を押し上げる要因となる。確認済み情報としては、日銀の12月会合で利上げ見送りに「リスクが大きい」とする意見や、円安進行による物価上振れの警戒があったこと。",
-      "japan_impact": "円安進行と物価上振れに対する警戒感が示されたことで、今後の追加利上げ観測や為替相場に影響を与える。",
+      "title": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 -",
+      "summary": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 - みんかぶ FX/為替",
+      "source": "みんかぶ FX/為替",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sOXRqQ2x0cWhMcDh6dVZJVG92Ull3UldIZE9ndlZGd3lfcVNWeXozSFdGLVo3MFd6REtYZ2d4OFk5ZjlJVHhXeg?oc=5",
+      "overview": "2027年の予定として、仏大統領選、中国共産党大会、米新議会発足、タカ派日銀2名の任期満了が挙げられている。",
+      "background": "一般論として、各国の政治イベントや中央銀行の人事・政策は国際情勢や金融市場に大きな影響を与える。",
+      "japan_impact": "日銀のタカ派メンバー2名の任期満了が2027年に予定されており、日本の金融政策や為替市場に影響を与える可能性があるが、詳細は確認できない。",
       "scenarios": {
-        "optimistic": "円安が一段落し、物価上振れリスクが低下することで、日銀が慎重かつ安定的な政策運営を維持する。",
-        "base": "円安進行と物価上振れへの警戒から、追加利上げのタイミングを巡る市場の思惑が交錯する。",
-        "pessimistic": "円安と物価上振れ圧力がさらに強まり、市場の利上げ催促や金利上昇圧力が急激に高まる。"
+        "optimistic": "主要政治・経済イベントが市場の予測通りに円滑に通過し、大きな混乱が生じない",
+        "base": "各国の選挙や党大会、日銀の人事等を背景に、政治・金融情勢の不確実性が高まる",
+        "pessimistic": "政治的イベントや中央銀行の人事を巡る思惑から、国内外の金融市場で大きな変動が発生する"
       },
       "watch_points": [
-        "日銀の金融政策決定会合における意見の多様性",
-        "為替（円安）の推移",
-        "国内の物価指標の動向"
+        "2027年の仏大統領選および中国共産党大会の動向",
+        "米新議会の発足に伴う政策運営",
+        "日銀のタカ派メンバー任期満了に伴う人事と金融政策への影響"
       ],
       "importance": 4,
-      "uncertainty": "会合での多数意見や次回の具体的な政策変更の有無は見出し・概要だけでは確認できない。",
-      "evidence_limits": "入力情報は12月会合での一部の意見（利上げ見送りはリスク、円安による物価上振れ警戒）のみに基づく。"
+      "uncertainty": "各イベントの具体的な日程や後任人事などの詳細は不明。",
+      "evidence_limits": "2027年の予定項目（仏大統領選、中国共産党大会、米新議会発足、日銀タカ派2名任期満了）が列挙されているのみである。"
     },
     {
       "id": "4",
-      "title": "AI設備投資の米GDP比が過去最高に 独銀が冷え込みシナリオを試算：2027年成長率は1%程度に低下、FRBは利下げへ転換か",
-      "summary": "AI設備投資の米GDP比が過去最高に 独銀が冷え込みシナリオを試算：2027年成長率は1%程度に低下、FRBは利下げへ転換か BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "date": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DVjRxWG1zSXY5dGNOaXNLcWNpQTdMaVl3RGp3dGpPNU9fSjdxc3RiaUxOWlZRTDhZRm8zdXRoWFJrM0ZPWWYxM2VLeGlvNXBCb3VMQXRicTBUd2dBWVRyd0ZvOTJJU08tTFo5RGFjSWg3eFhm?oc=5",
-      "overview": "AI設備投資の米GDP比が過去最高に達した一方、独銀の試算では冷え込みにより2027年成長率が1%程度に低下し、FRBが利下げへ転換する可能性がある。",
-      "background": "一般論として、特定のセクターへの過度な投資が冷え込んだ場合、景気全体の下押し圧力となる。確認済み情報としては、AI設備投資の米GDP比が過去最高であり、独銀が冷え込みシナリオ（2027年成長率1%程度への低下、FRBの利下げ転換）を試算していること。",
-      "japan_impact": "米国のAI関連投資の動向や景気減速、FRBの利下げ転換は、日本の輸出環境や金融市場、株価に直接的な影響を与える。",
+      "title": "FRBの利上げ続いても、2027年米国経済の「景気後退確率は10％」以下とみる理由",
+      "summary": "FRBの利上げ続いても、2027年米国経済の「景気後退確率は10％」以下とみる理由 Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jdE10UmRDS1ZjZkdkRUNuZGJldm5tb3FqSGVWam9naHM0dDhJQmxWaVk1QmM1dEV3b3I3QXBKTlVMcGJVbDFmNzloZThyaEFJSFAzc016N2puWDVnTktxemNSeWdGdVd3YThKdEYtZ3J6UjBoMjJBS2NUZTczRVU?oc=5",
+      "overview": "FRBの利上げが続く中でも、2027年の米国経済の景気後退確率は10％以下とみる理由について報じられている。",
+      "background": "一般論として金利引き上げは景気後退リスクを高めるとされるが、今回の予測の具体的な根拠や経済モデルの詳細は入力からは確認できない。",
+      "japan_impact": "見出し・概要だけでは日本経済への直接的な影響は確認できない。",
       "scenarios": {
-        "optimistic": "AI設備投資が堅調を維持し、米国経済がソフトランディングを達成する。",
-        "base": "AI設備投資の伸びが鈍化し、成長率低下やFRBの利下げ転換を巡る議論が活発化する。",
-        "pessimistic": "AI設備投資の急冷が景気減速を招き、米国経済が大幅な成長率低下に陥る。"
+        "optimistic": "利上げ局面を経ても米国経済が強さを維持し、景気後退を回避して安定成長を続ける",
+        "base": "FRBの政策を背景としつつも低確率とされる景気後退リスクを横目に、底堅い米国経済が推移する",
+        "pessimistic": "想定を超えた要因により景気後退確率が上昇し、米国経済が失速する"
       },
       "watch_points": [
-        "米国のAI関連設備投資の推移",
-        "独銀などの主要金融機関による経済予測",
-        "FRBの金融政策転換に関するシグナル"
+        "FRBの利上げおよび金融引き締め政策の継続状況",
+        "米国の主要経済指標の推移",
+        "景気後退確率に関する専門家の分析・根拠"
       ],
-      "importance": 4,
-      "uncertainty": "独銀の試算の前提条件や詳細なモデルは見出し・概要だけでは確認できない。",
-      "evidence_limits": "入力情報はAI設備投資がGDP比過去最高であることと、独銀の冷え込みシナリオ（成長率1%低下、FRB利下げ転換）の指摘に限定される。"
+      "importance": 3,
+      "uncertainty": "「景気後退確率が10％以下とみる理由」の具体的な中身が記述されていない。",
+      "evidence_limits": "景気後退確率が10％以下であるという見方と、FRBの利上げ継続という点のみが示されている。"
     },
     {
       "id": "5",
-      "title": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI -",
-      "summary": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI - みんかぶ FX/為替",
-      "source": "みんかぶ FX/為替",
-      "date": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lOUZBSzlRTXpZTklPRFdKN0d3RVRKY2M1ZlQ2OVlhWU5KU3hZUjVZUE1oZXE0TGVVdTE5NUlIYmVjbVdlV3NyWA?oc=5",
-      "overview": "今後2週間の予定として、米新議会発足、米雇用統計、FOMC議事録、日銀主な意見、豪CPIの発表が予定されている。",
-      "background": "一般論として、主要国の経済指標や政治イベントの発表前後は市場の注目が集まりやすい。確認済み情報としては、今後2週間以内にこれら5つのイベントが予定されていること。",
-      "japan_impact": "米国の雇用統計やFOMC議事録、日銀関連の予定が控えており、為替や株価などの金融市場が変動しやすくなる。",
+      "title": "「縮小均衡」から「人に報いる経済」へ――財政・金融政策と企業の自己変革",
+      "summary": "「縮小均衡」から「人に報いる経済」へ――財政・金融政策と企業の自己変革 PwC",
+      "source": "PwC",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ0xRLWhNRXpHX3NSMGM1UmR5V2Z6YnNqN2NaS080WnFWXzQ5dWlTaGZIZU9QY3JMME5Lb1lZcDJld2RZV2wtY1lVN2pydGVaa1RFSkZIT2hVT2l3emw5Qy1xQjliMnJwNGM3aXpLLTZYYS1UbkViak1RQ0xpRFN2RUFhWnhSUzlN?oc=5",
+      "overview": "「縮小均衡」から「人に報いる経済」への転換に向けた、財政・金融政策と企業の自己変革についてPwCが言及している。",
+      "background": "一般論として経済構造の変革や賃上げ・投資の重要性が議論されるが、本件における具体的な政策や企業変革の具体策は入力からは確認できない。",
+      "japan_impact": "「人に報いる経済」や企業の自己変革、財政・金融政策への言及があり、日本国内の経済構造改革や賃金動向に関連する内容と推測されるが、詳細は見出し・概要だけでは確認できない。",
       "scenarios": {
-        "optimistic": "発表される経済指標やイベントが市場予想の範囲内に収まり、市場が安定して推移する。",
-        "base": "各種指標や議事録の内容を受け、今後の金融政策や景況感を巡り市場が一時的に上下動する。",
-        "pessimistic": "発表された指標や議事録の内容が市場にネガティブなサプライズを与え、ボラティリティが急拡大する。"
+        "optimistic": "政策と企業の変革が噛み合い、「人に報いる経済」への移行がスムーズに進む",
+        "base": "構造変革への模索が続きつつも、従来の縮小均衡からの脱却には時間がかかる",
+        "pessimistic": "変革が進まず、縮小均衡の状態から抜け出せないまま経済的な停滞が続く"
       },
       "watch_points": [
-        "米雇用統計の結果",
-        "FOMC議事録の内容",
-        "米新議会の発足に伴う政治的動向"
+        "財政・金融政策の方向性",
+        "企業の自己変革や賃上げ・人的投資の動向",
+        "「縮小均衡」からの脱却に向けた具体策"
       ],
       "importance": 3,
-      "uncertainty": "各指標の具体的な数値やイベントの詳細なタイムスケジュールは見出し・概要だけでは確認できない。",
-      "evidence_limits": "入力情報は今後2週間の予定項目が列挙されているのみである。"
+      "uncertainty": "PwCのレポートの具体的な提言内容や実行手段の詳細は不明。",
+      "evidence_limits": "「縮小均衡」から「人に報いる経済」へというキーワードと、財政・金融政策、企業の自己変革という抽象的な項目のみが記載されている。"
     }
   ]
 }
