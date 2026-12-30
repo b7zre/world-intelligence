@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "title": "日本株、試されるインフレ耐性 積極財政・利上げで「辛抱」の年に",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "日本株、試されるインフレ耐性 積極財政・利上げで「辛抱」の年に 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yQjVyeTFpTER5dlQ0b0tLbnNTTWswUU4tbDRRRHYtVENHQ1ppMWRDUW5lM1ZaNU1kaUNCcy1lbTZFTVotSDNiM013RGl1X25kTjdxb0VxSWxCUmc4Y1A3Sm9pc1RSajlUT3Z2Qg?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 33
+    },
+    {
       "title": "円安進む のんびりできない年末年始、為替介入にらむ",
       "category": "為替",
       "date": "2026-12-30",
@@ -9,6 +19,26 @@
       "source": "日本経済新聞",
       "language": "ja",
       "importance_score": 32
+    },
+    {
+      "title": "ロシアが停戦前に攻撃激化、キーウに弾道ミサイル 捕虜350人ずつ交換",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "ロシアが停戦前に攻撃激化、キーウに弾道ミサイル 捕虜350人ずつ交換 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44WEZHdDRDcENBaW5ramd5QW5PaDRWRFc0MU0yMUVHV2dsWFdKSmNQZldJbUFrcF9LRjJmWEZ1dlRGX1dQNmpzdnNMRzlMam9aSWR5aWMxVGtFWllFZUpST19xRVVrV1EzakNGOQ?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 26
+    },
+    {
+      "title": "インフレ3.7％、住宅ローン7.21％：2027年に入っても物価と闘う米経済を示す5つの指標",
+      "category": "アメリカ",
+      "date": "2026-12-30",
+      "summary": "インフレ3.7％、住宅ローン7.21％：2027年に入っても物価と闘う米経済を示す5つの指標 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XdnlxdVdEeGNQTklVTzNiQWxSMU5nRF9hTHE0MFZsMzk2TjBoNjh3Z1gtbkw2RlQ0TFhoZUpfd3NoOEhhVkJFUmd2dkRNS0I1X0ZHRGhfQXlyUHExZmJxWlNLclZIUTd4NUIyZ1ltZ2g4dktU?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 26
     },
     {
       "title": "年末停戦前にロシアが攻撃 10人死亡 エネルギー施設など被害",
@@ -51,6 +81,86 @@
       "importance_score": 25
     },
     {
+      "title": "ロシア、年末停戦前にウクライナ波状攻撃 各地で大規模停電",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "ロシア、年末停戦前にウクライナ波状攻撃 各地で大規模停電 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeWdRRzR4WGVQNUdBeWd3QlJpU0VOcWRONmxQVUxSY2x2Mm1vX0NPUmtTVXpWakVNRmpVZHBkQmlIdkY1U3RfN2xwWFA4NTJVY1ZtbHlPVFFCb0lzZENrSmllc1hmaUhqVVAwN1NLRzV6aTFoRkZPQjF6dFQtUEpYamhYUWFNUQ?oc=5",
+      "source": "Reuters",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロ、年末停戦前に攻撃激化 ウクライナと捕虜交換",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "ロ、年末停戦前に攻撃激化 ウクライナと捕虜交換 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tRms0aDJ5c2tHQWdJSVpqMllyVUtMVzdFbkhjMEVaeFJuNUZRWkF1cVhWZlFoM3UzOWNPZDBuNGd1Sl85VGl3U0pMQQ?oc=5",
+      "source": "47NEWS",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシア軍 ウクライナ首都・キーウなど攻撃 年末年始の停戦入り前に攻勢",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "ロシア軍 ウクライナ首都・キーウなど攻撃 年末年始の停戦入り前に攻勢 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04X1hxTUJFLTZXN0R6ZjU5dzNxTTRzanUxc3JlRWZra1lXSEJaeFRLSjVEeXZfbGpXd0pLUmpCZHJPbzFWZUY0bjU5cWhSdVBEYVhhbjh1VQ?oc=5",
+      "source": "TBS NEWS DIG",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "年末年始の停戦前に“ロシアがさらなる大規模攻撃を準備”ゼレンスキー大統領が警戒呼びかけ（2026年12月29日掲載）",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "年末年始の停戦前に“ロシアがさらなる大規模攻撃を準備”ゼレンスキー大統領が警戒呼びかけ（2026年12月29日掲載） 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemZVWW1idXJnUExvRjZGMnJNRXUzRlBKeTdONmRGMm40TE5qdHZlaF9nR05tdVN5Y2FBTnZhLS1RYjBscVE3MkVTaWRBRlB2bV9GcjlQcHp5aHNNTENaRXdpX21Fb1JZNnNJd0VmUXZhMU55T2Y3MzdjZXZXNS01R1lTUnE?oc=5",
+      "source": "日テレNEWS NNN",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "年末年始の停戦直前 攻撃激化 インフラ標的か ウクライナで42万世帯停電",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "年末年始の停戦直前 攻撃激化 インフラ標的か ウクライナで42万世帯停電 テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsVDBuNjNiTjQ1V0p5MlF2MFFyVFFMOEg0bGFsQ3dKbTZxM1hXMDhRb2NwZ2lHOGdtSHl0MkNTaWctdjlKYkZ4cEN4eTY5YXJuT3dRZkVwRUo4cy1FUG5Yb0Z3a1NLd1NqeGpRd3hwTW9mVWl5NGhEUVpn?oc=5",
+      "source": "テレ朝NEWS",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシアがウクライナを大規模空爆、新年の停戦前－極超音速兵器も使用",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "ロシアがウクライナを大規模空爆、新年の停戦前－極超音速兵器も使用 Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4b05yNjhkS3lfZXkzVDZUZkc4aTliM0RVU013eWktLU5yZFhIclNOTWFwTVhIbWNDUUZFWGtPYVp1N3p0aU1Wc3hZbHNXVEJzdmU1S243akNOMUctMjA0RzJUQkwwMUxYbGZMczRLSzhFeEJsMW5J?oc=5",
+      "source": "Bloomberg.com",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "ロシア軍がウクライナ･キーウなどを弾道ミサイルで攻撃 年末年始の一時停戦前に攻勢強める 31日から1月2日にかけての48時間",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "ロシア軍がウクライナ･キーウなどを弾道ミサイルで攻撃 年末年始の一時停戦前に攻勢強める 31日から1月2日にかけての48時間 TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00SThBWjJxZ2JMZTRkMnk4Vm54MXk3T0htNlZzUnpTV0xlbzhwaUxoZkJsYm9jeHBZWHloU0hqYUlwcU5GZEpKR3NmeTNOd3FQU2dXajF6VQ?oc=5",
+      "source": "TBS NEWS DIG",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
+      "title": "2026年12月30日のウクライナ迎撃戦闘は合計405飛来、年末年始停戦の直前にロシア軍が大規模空襲（JSF） - エキスパート",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "2026年12月30日のウクライナ迎撃戦闘は合計405飛来、年末年始停戦の直前にロシア軍が大規模空襲（JSF） - エキスパート Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMF9ISlFPNkpSNXhkT2NYaXdoWEwzUG9EU2ZDQXkyWnZPR09HN19feUgtZnNWTXJMLUJxQ2pISVVZQVZjcURmbVlMalJMa0ZwdUVuaUlrajJ2b01tc3pldnljZzBERTlrRk5zWlF5S3QyM0h2eWpORFlPQkg1RmZnMzJBVE5kdVd6?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 25
+    },
+    {
       "title": "米国、27年以降もAI投資支えに2%成長 GDPで中国の接近許さず",
       "category": "中国",
       "date": "2026-12-30",
@@ -69,6 +179,46 @@
       "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
       "language": "ja",
       "importance_score": 24
+    },
+    {
+      "title": "2027年の円金利見通し 政策金利1.75％で利上げ終了なら、秋の長期金利は2％台前半に 野村證券・宍戸知暁",
+      "category": "アメリカ",
+      "date": "2026-12-30",
+      "summary": "2027年の円金利見通し 政策金利1.75％で利上げ終了なら、秋の長期金利は2％台前半に 野村證券・宍戸知暁 野村證券",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UakRVMEtHZERUMTYyZkZIaEthXzRuZGpZME1OWGhOMDhQNmJtTExueUk3UnM5ZV9LdUIzTW90WXRDVVp0dzRlS0syM2wwY1FJZ3lHQml3cks2Y1RLR0JR?oc=5",
+      "source": "野村證券",
+      "language": "ja",
+      "importance_score": 24
+    },
+    {
+      "title": "イタリア、ウクライナ支援を延長 武器供与は総選挙まで見送り",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "イタリア、ウクライナ支援を延長 武器供与は総選挙まで見送り Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUdDVVdLNEZNRTJJdWphQ1o1aTVtQlplQkkyNkZQc1lNMmtGTllSX1N5aWRpd2daamJhSUF6R0VzTE5ZTkRrRGkzaVBxbUNyc01HY3RYX3ZVUVpIazdwUzBNVWtiNUt1ZkQ3TEhMVjgxcjVzYVIwaEMwUTVkTWdoY2tfa0lGUQ?oc=5",
+      "source": "Reuters",
+      "language": "ja",
+      "importance_score": 23
+    },
+    {
+      "title": "中国の実質成長4.6％と失業率5.1％の乖離、2億4000万人の「柔軟就業」が支える統計の実像",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "中国の実質成長4.6％と失業率5.1％の乖離、2億4000万人の「柔軟就業」が支える統計の実像 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuc1ZBUFpES1dSWXowSEE2R2FFY3d5eF90YmJnZ2Fka3BiZmFJMW1yRUxxSEl4Y1FyZFhtSDBmTFAwSHdSaTVsZ2t6ZXdaeHh4YUJJVmFSalo3N2YybTJBVk9jTDM1N2RvWDYtVjVySll0M0g2?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 23
+    },
+    {
+      "title": "中国の2025年GDP最終確定値 140兆573億元に",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "中国の2025年GDP最終確定値 140兆573億元に AFPBB News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JYTFyd2NpZ1h2NEo4TWYyLUppOG1sbjBRUWxPVVJvMnNqSkFzRHY0ZFlNbVB1SXkwMm5PUjZUMERtMmhJUzZNM1BJRGV6VW1jeUHSAVRBVV95cUxOQVcwUXpNU1NRX3NiSzJKMDRKNjNGRV9BUEFJUzJEQzRyeVRQNXBxNDl5aDRERFI5a2FYMHVnSC0yczUtbF9DTjNvdDBzN2t6SExaUGw?oc=5",
+      "source": "AFPBB News",
+      "language": "ja",
+      "importance_score": 23
     },
     {
       "title": "2027年の為替見通し 160円台前半がピーク、2027年後半に向けて円高方向へ 野村證券・後藤祐二朗",
@@ -101,6 +251,156 @@
       "importance_score": 22
     },
     {
+      "title": "ドル円162円台で綱引き続く、介入前水準の警戒感と米金利高が拮抗",
+      "category": "為替",
+      "date": "2026-12-30",
+      "summary": "ドル円162円台で綱引き続く、介入前水準の警戒感と米金利高が拮抗 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2Tzc0V1lTOHdLWlZqem16V0NBSmFCRXhrNkM4WFczd2FUTjhFQ2FfY0hMVWE4QmZHaDM2a1NnUmR5S3RxZkJQSHRhN0Y1M1ZhWlY0VDFUWDZiM21uckJUZmFRN2xsd0U3Rk1JMzE5d2tWUVpm?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 22
+    },
+    {
+      "title": "27年中国経済、4.4%成長に減速 エコノミスト予測「輸出も逆風」",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "27年中国経済、4.4%成長に減速 エコノミスト予測「輸出も逆風」 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsSmVmNlFMNzY0REtwZUFENEdTVDN0RDI1WnZjWm8zNTl1VzktSkp5U1pCT2RGVndUa215VFdhZ2piem5OZVBTUkc2UHZPd3VIYnVUSEM3d2FqNk5uVUc4alZjYmcyNTFZdENKeQ?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "【三里河中国経済観察】中国、不動産・株式市場の安定化を重視",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "【三里河中国経済観察】中国、不動産・株式市場の安定化を重視 AFPBB News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93NXJ4YnppSkF2QTB3MF9vYXBfbjFGOVJtZExIT0NRcEdjdGlyaFN5RDNLdXNpUnBEVkhtZDE2TGVlT2FnV19aZ2lEXzdyb3Q3S0HSAVRBVV95cUxQVUJxaDVRN0tMNUlwNWIyMUt6T2dtZV9wck9pU2J0eVF0Sl84Q1MwZW52ZjZfaGc1ZkVXWl9DWmNKMXVKOUl1NzQzb2diUExkWFNCVEU?oc=5",
+      "source": "AFPBB News",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "＜企画＞2026年1-11月の経済情勢に関するデータを発表 中国",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "＜企画＞2026年1-11月の経済情勢に関するデータを発表 中国 人民網日本語版",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DY0xTZjJ0XzEtX19UTXp5YkNnSXdjVTdEbzREUFFRbW14cVpPT0tsbUN3WG5IZzA2czdtVlNRNWtDeGFGbzYyeXlXVkpWSXVQR0k4UWxLYnhLZGtXX0ZmMHYwT29lNjhi?oc=5",
+      "source": "人民網日本語版",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "世界銀行などが中国経済の成長率見通しを上方修正、中国外務省は「総合的な優位性が際立つ」と反応",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "世界銀行などが中国経済の成長率見通しを上方修正、中国外務省は「総合的な優位性が際立つ」と反応 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wWi1OeDBaQi1TV3ZSdmxmUkYyVHE2WTltdHJGZlUwNHlZdTJVVFhIWWpXRHdXaUVpMHhUaDhhSE1UOXVNR2JZdTNubGJ5LUFvSXBHVGMyNEdyMUItZkFmQjFXTlZzSkFsVjQ4YlZVMldkb0xj?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "首相「力強く経済を引っ張る」",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "首相「力強く経済を引っ張る」 中国新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SG9hRGtlMkJSNENuQ1l2aTBQMEx0SUF1Z01ZYmVFZjBpMEtJODRXa2NkNDM2VjdvbEFlc1JBSXdCNlhHbzg1YklUQ3FRTEZVM3lYMDRaUEI5QQ?oc=5",
+      "source": "中国新聞デジタル",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "習近平が抱える「2億人超」の時限爆弾…中国経済の「出血」はハイテク急成長でも止まらない (ニューズウィーク日本版)",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "習近平が抱える「2億人超」の時限爆弾…中国経済の「出血」はハイテク急成長でも止まらない (ニューズウィーク日本版) Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMG1oT2c1cTFGeEYzdTIwOW80bkhqcGpEUkpQdzNPTDRrSHo0b294dFdqNkhoVExSNmQyYnhwZk5EcDhhclZNWjR3eG5VUk93MkJNY0ZlLTk3YjdNZWpGbm1HYjdaX1dJS2RCSVdJXzdpeldySkNhVTJma3VucTRtYnV6YVZuWmxhdWxKamV3?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "中国、2026年1〜9月の経常収支黒字は6,624億ドル 財貿易が黒字の基盤を支える",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "中国、2026年1〜9月の経常収支黒字は6,624億ドル 財貿易が黒字の基盤を支える BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zeEIyVHZKemhWTk5sZWVVNXdBUFF5SWg3bklwanBXSGR5eXlGSm5CODhpOTl2TjY3ZUtTZ0tVUXJ4ZG52NjJhNkJyV014S0N1OUpGT1V2SmNSSXJmc0Y2VkdlblUxZkJNVnRieExvYVc4MDk4?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "ロシアの新年「モミの木も買えず」、戦時経済に物価高と増税の痛み（ロイター）",
+      "category": "ロシア",
+      "date": "2026-12-30",
+      "summary": "ロシアの新年「モミの木も買えず」、戦時経済に物価高と増税の痛み（ロイター） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zOWlCcndrSEpXYUVFaENxTGNkRXR0WlhwcWJ0VF8yUzVPbExzdUVUWm5KcjFZa2g1aXBmclNFTUJPR3loZ1NBZ1lvVFBHOFd2VlFsakZUVHJUczg2a2NQa0ZkeFJxSWxNZnFET3Z6c016M25SNlYyNGZtQTVnQ0U?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "予想外が起きた2026年の米国経済…2027年初の米国株は「2つの懸念材料」がどう変化するか次第（ニューズウィーク日本版）",
+      "category": "アメリカ",
+      "date": "2026-12-30",
+      "summary": "予想外が起きた2026年の米国経済…2027年初の米国株は「2つの懸念材料」がどう変化するか次第（ニューズウィーク日本版） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03SGRhUmZxSmUzMzNzT0FwUXRhSzk2SkRqTXZ5Tl95Qm05Z3ZtWWtpeXp6RzVkUGE1R1V6OTAxdlpyLUNTemRQQTJ1YVdqZ3YtdHJkU2VINXJERnlvUVVlWnFDQzZ3WkFYbXpzT0JzeGlrS3ljTmZ3VGJiUDZmOW8?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "サーム・ルール提唱者が警告：米国経済データの信頼性は2027年に三重の試練に直面",
+      "category": "アメリカ",
+      "date": "2026-12-30",
+      "summary": "サーム・ルール提唱者が警告：米国経済データの信頼性は2027年に三重の試練に直面 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZcDBpRzhQZW1odlNSamlWUVFfc3Y4M2VMNUNFYzh2NGxNS2wtRkFxdnBzWU52bGZPT0szajdqSjN1SlFUQndWZHJ1dWxXZmtIQ0VfYjJ5LU5XRzAwczZLbU1GdUNPSk85QU9wTVRINzR4RzhB?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "高市総理 大納会で「ロケットスタートで日本経済を引っ張る」 年末終値が初の6万円超",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "高市総理 大納会で「ロケットスタートで日本経済を引っ張る」 年末終値が初の6万円超 テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tVUNUTzFvTEpvZ1RydGl1RWk0WkVrR1Mzd01kTlYxbHJub3VzQ1hUT0YyZTRDeHp3YUh2QWtldldYblF6NFRMQk5WY3ZQQWV5ZjJuazBUWHVab1dCb2hycjRXZi15LWJ1WmRxTE9sekRhdw?oc=5",
+      "source": "テレ朝NEWS",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "高市首相、「ロケットスタート」で力強く日本経済引っ張る－大納会",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "高市首相、「ロケットスタート」で力強く日本経済引っ張る－大納会 Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yYVprRFVxSkRWLXBHUGlacnM0QnRrcjJweHdpeHlMUmJ0ay1zMEFjYnU1RHJ6ckhubEFHXzNMWnlrak9MbFh2a0pfT09fUnoyWVF4ZFBmV2pudE5KOXNSRXFld2k4QWdDU2Jhb2E0WnJvQ255WXkw?oc=5",
+      "source": "Bloomberg.com",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "26年の日経平均上げ幅は最大、高市首相「ロケットスタートで経済引っ張る」",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "26年の日経平均上げ幅は最大、高市首相「ロケットスタートで経済引っ張る」 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT2M4UnpYZEJtcVVKSTBXS3pZTUJXcngzZTBCcXQycUt1VVJURHNqcXA2SG9xbGZ3TlRWTWZVM000bDJhZTZLc0dTWWUyZjdBNENFRUJLdGcxcXd3dDBpQzFEczNrVDZZeDdZckx6bmYyWEtIWGFYdEVmdXBBdlFPSUhBX0tQQQ?oc=5",
+      "source": "Reuters",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
+      "title": "経済プラス：AI、中東情勢、高市積極財政… 急騰と急落で揺れた金融市場",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "経済プラス：AI、中東情勢、高市積極財政… 急騰と急落で揺れた金融市場 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GY21wLXE5bVBUcGxScmxhTnRIbzd6UVkzV0VkazN5SEJXalNCYy1JZUxJOVI2aWJmazQ0RzJMNTB5M2k5R3JkYUMxeThmT3lJOHlVTElkWTNIRGhFU0NMVXAxYVItSGR2?oc=5",
+      "source": "毎日新聞",
+      "language": "ja",
+      "importance_score": 18
+    },
+    {
       "title": "2026年日中関係十大ニュース",
       "category": "中国",
       "date": "2026-12-30",
@@ -116,6 +416,126 @@
       "date": "2026-12-30",
       "summary": "日経平均、反落で始まる 米半導体株安で 日本経済新聞",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pamVvcnhnNU5PdS0zQjhyVFYtbm42UjJOd0NpTGZQQjdtWDFKRVZPNGFBcmQ5OXNDYTlfX3JtMy1vVUw2Vm43VFlEQ2lYWVA0TU0xX2l3dkIwVWZtc05rMXJzMGZQOXBVUHpMUw?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "DeepSeekショックの顚末 米国が突いたパラドックス",
+      "category": "アメリカ",
+      "date": "2026-12-30",
+      "summary": "DeepSeekショックの顚末 米国が突いたパラドックス 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EeU5kN1QtSmZpaG5DMzFfNG5XdXRrVWdpbC1KRlpCaXI0SWwzd2ZsLWEzdzdWeV8xQXpPSFE2RDhnRk4tYlNya3diTmwtR3F4eTU2ZDZaUlI1QzhGNlQ1TGZBTFdIQUtMck1abg?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "30日の高市首相の動静",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "30日の高市首相の動静 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XTGRRX3poNTZoUlFEU2FwelczLTY4WjYwemRGYkhqSzRwVlVoeko4VXRNXy0yb29TbGF2Tkhjb25ZbnFkek4yOWNMdk10emR5c2h4XzBzN0gtRkVLR0UtQXV6eW9zSlpVeUJlbg?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "我々の将来は我々が決めよう",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "我々の将来は我々が決めよう 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yN3l0RFdXOXUteW93SmNXTHVEdk9rS1pCcy12WXpORDBaNmNLZThkLVFVVnZ4azdMWE1BcE02emx4MXlwREJQdDUtYjJaZlByelVPSk1GdF82TDZFWjFRTVNMXzJSV2xHeEdVUw?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "おやじ殿 内閣府政務官・根本拓",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "おやじ殿 内閣府政務官・根本拓 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xcUlKNnc2cVhzcVNSRDBxQU1xS3p4Y2Q1SXJmWnJ4Nm1SeUt2OUU0UE5ySUxXSlNEN25aaEZmODZqSFhmeTExYk82MnB1QlRWX1g5SWVQcm1iMG9fVzQtd29wRUFjWG42bXhGQw?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "春秋（12月31日）餅と平和",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "春秋（12月31日）餅と平和 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXc3cteTV3TEVGMHNUZ1l1WlFYS0pSUGl4NVpjZlplVmRIY3Y5T1A2SlMwQkNFTlVuVThCV3pMaEd1MHRNNFhMMXN3NW5EdG5MVFFmTFFSZk14MHRYeWxybE1PbWgtY0F3UXZJZw?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "澤田瞳子「江戸を隠してふところに」（257）",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "澤田瞳子「江戸を隠してふところに」（257） 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FOU1ZWk15aFNKTlN1NW5DRE8zc2tIUDVaYlo1WlJxdzYwZFp1RVNLc2l4b2hYQVVnR2RFWU5UY0FQS1VLd0ljb3kwWExCcUs5bml0a3I0SUFUSG9vZkVIaFpHQzlLV1NVT095LQ?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "NTT株が反発、一時3%高 野村証券が目標株価引き上げで",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "NTT株が反発、一時3%高 野村証券が目標株価引き上げで 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QR19KaFVZWmlwYVVuNWhPVHNVeVBqODJ2X3FlNUV3c3Fxb19mVUJoMU1WTW5kdFZNLTVub3ZhNTUybWQyX2loM05SbkdNSkRxZlVNZW5BOW5DN3lrYWZBal9zSVViWmF6T3dsVg?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "全国高校ラグビー、中部大春日丘など3回戦へ",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "全国高校ラグビー、中部大春日丘など3回戦へ 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mX3VqVVVBTzFwUkpDcjVXRXVrTUdHQnFVLTBoVVFibV8teWRBNzNlVzRBYVZ3My1aa0NhVnJnT2RHMlB4ZTZ6cl9YSUJsdWFyTHpyYlF0eTIteE93Q1U0UFlWc2dJcGpiZmN5aQ?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "地域と共生するデータセンター ジェナ・ライナー氏",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "地域と共生するデータセンター ジェナ・ライナー氏 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zdFgwWFczTkZGOHkzMzZISjQyczNJblg1Ymo0dWwyX2Y5VnlwUDU0b1ZhQjF3WENBa0FzWllCay03NlFHMmFIMHRHWFh3ODJjVUY3ZXd3RTBPVXhrMjdWZVZJQXVHb18xb3hRUg?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "ロンドン株、続伸で始まる 独・仏株も上昇",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "ロンドン株、続伸で始まる 独・仏株も上昇 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TM1B5Nk5KdmNGU0lEZllFUVZtMzMtYlFnNlpndlIxc3dkV0Y5aTJkZGNyWENoNWVLM1ZKYkIzUGUyN0ZwRWpFTGFPdG1OX3l1S19naTRaeG9IWUJHMHk0TldoVk43S2pjZEF0eA?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "大納会の日経平均終値6万1060円、年間上げ幅は過去最大",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "大納会の日経平均終値6万1060円、年間上げ幅は過去最大 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EaVN1MUdNdlhYbHNvb0wtMEtpLUctNVJvUTZTTXJYWjQwc3ZEN1Nhb3NVWWdYOXhmcTlJdjgyWmFydzdKYWVNbFAzVG5hN21VbGhJR1Z1UkNfNHJJcnU2TjkyRDUzRjRYSjQ1MQ?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "東証前引け 日経平均は続伸 出遅れ銘柄に物色、AI半導体は重荷",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "東証前引け 日経平均は続伸 出遅れ銘柄に物色、AI半導体は重荷 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sTnB0Y0xTTW9qMEVRUVQ4bE5CRFAzU1pjamQ1X3V1eWtxVXBPT2FmQlpTWTBrZjZJMGk4MU5fLWtCSjhUR1M4aW9aSE5uZ0ZZS2JDSVBjdGJ1dmQtUHlUbE5XbnBQampxRk9Yag?oc=5",
       "source": "日本経済新聞",
       "language": "ja",
       "importance_score": 16
@@ -191,6 +611,126 @@
       "importance_score": 15
     },
     {
+      "title": "マスク氏、ウクライナ戦争で超大国と対等になった男",
+      "category": "ウクライナ",
+      "date": "2026-12-30",
+      "summary": "マスク氏、ウクライナ戦争で超大国と対等になった男 WSJ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHFVdnB3VlB2WW11WXEzVXR3azJhczhSbGdRX1NlRWpCeG5hVDYycFVJeEVaRnRTOFkxMEhWdGVqQUpFdU5VdUFwNzgxMVB1SnVoQTZKVDd2VmItT19KR3ZTX29LeUktNS1GOWZJVzRGTUI3UkozdThyRHByNTZtTzJxaTJpUTRpYUlnZ2w2VVlOdmtWOC02em5nTmFydw?oc=5",
+      "source": "WSJ",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "【EU・中国】欧州委、中国の乳製品相殺関税をWTO提訴。CAP補助金の扱いが争点に | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "【EU・中国】欧州委、中国の乳製品相殺関税をWTO提訴。CAP補助金の扱いが争点に | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs Sustainable Japan",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyWndVMGVBVFdqdUREZ0FEckswenh1RUxXYWRlZ1F1dmpxaU85NWx2dTNaaWJodWRmd2l2dVgxQ1RPT2ZsUUtwLUtYUU5xdmlQdG9NTTFNdUh2M1hYbEVxRS1keFVaWktZckHSAW9BVV95cUxObGVseWFEMm1XZ2pHTWlhVUxXOEdsbFZjU25pamtEWi1CNXhyU24yOUZpZW1RaG55dGNhYW9FaXZrSFVrZy1tcDA4N2VrcUtCR1VlOGhiM1E0a182aTBXaTJndU5KU1lodUNhaWN6cTA?oc=5",
+      "source": "Sustainable Japan",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "金融ＡＩで効率化を提唱",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "金融ＡＩで効率化を提唱 中国新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RXzJNa3kwcUVCcVFBWHhDaHhlMEJFM0JaZUVLTURjZmplQnpySW1Jc0dQbGxOYlo0UE5YVlJ4b2IxbTBJSjdpbDFJY3pLb2pud0ZUYWJsMTctUQ?oc=5",
+      "source": "中国新聞デジタル",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "習近平国家主席 31日に2027年の新年のあいさつを発表",
+      "category": "中国",
+      "date": "2026-12-30",
+      "summary": "習近平国家主席 31日に2027年の新年のあいさつを発表 CGTN Japanese",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xX1BVYzRZVnQ1bks1cHplS0hXbFVOTmtmZ3JoUWx1UjVNeHFFd0VwRVRkb0NiNzk4ekQ1SFVyZ1haYXBianBHbTNpZkhmTzVtNVd4dlJLSE8wYU5hZTNuS0lZSjdXZw?oc=5",
+      "source": "CGTN Japanese",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "ロシア中銀の外貨売却、来年上半期は拡大 国家基金関連の需給調整措置",
+      "category": "ロシア",
+      "date": "2026-12-30",
+      "summary": "ロシア中銀の外貨売却、来年上半期は拡大 国家基金関連の需給調整措置 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlbU9iN3JhejBBU3ZUb2FBcGpXY19wUlhQVzFqa2pMRzloTVNBaDBpQmIwaHJlQ3ViQXQ0SUxYNWR3MEhud3M1SzdDQ3FTVnh1NWJhck52T2V0Wml4WDhCVGlJclBjLXRkcl8ydlhfRjR1dTNkSThVZXF4QU82QQ?oc=5",
+      "source": "Reuters",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "ロシア大統領と電話会談 トランプ氏（時事通信）",
+      "category": "ロシア",
+      "date": "2026-12-30",
+      "summary": "ロシア大統領と電話会談 トランプ氏（時事通信） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wT2txaVN6eGZDRnhXRTNRT2FYMnFmVXZ5cjNZVDJmTFBhVmZFM3ZsSkszczdyUW1wRkpnMW1nSkhtWFZNRUJudWpUaUxHYmk2TEVxRDdMVmlPZVg3czBOT2FTenNBLVkzaUZ2V2JUUV9rUGVlMUhOYkVNVmU5VGM?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "トルコ、ロシア製防空システムを国外移送 米戦闘機調達へ道",
+      "category": "ロシア",
+      "date": "2026-12-30",
+      "summary": "トルコ、ロシア製防空システムを国外移送 米戦闘機調達へ道 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3am1tRl9Pczdtb3lUelFQRVhRNUI0Sl9HUEpTeUNQSGlLZ2VzVTY5eTcwVEc1ZWhxb1pFZXRSNjVWM0xnSmRXdUR3STZBVUtkbklDNDdVb2V5UXhVVmJWbTBlM2ZiN24tRFNTcUtwc2hRekRyeEJnVDljRmFpTWs?oc=5",
+      "source": "Reuters",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "ロシア製造業、12月に回復 生産と受注が約2年ぶりの高水準",
+      "category": "ロシア",
+      "date": "2026-12-30",
+      "summary": "ロシア製造業、12月に回復 生産と受注が約2年ぶりの高水準 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zY2J0ZlRzekg2OEVQMFdGb0sxT3h2TlB0aDZYZmNGcW1PSFlfNVFJN2duOTdMQWRqM1NYRTFmM05ZaGdTbWNPaUlvRl93dms1NlFwVS1sblNzeGV0Vlo4bXNWLVNyTGNadFh0ZkJHamp0TWxa?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "円相場、3営業日ぶり反発 162円台半ば 介入警戒感と日米金利差が交錯",
+      "category": "為替",
+      "date": "2026-12-30",
+      "summary": "円相場、3営業日ぶり反発 162円台半ば 介入警戒感と日米金利差が交錯 BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zMnhQR1YzdzJHTkp0dXQ5UHVYUXBRX3Flb05GR09Fc3hiYXBuekdCSS1wWmFEdWxubF9fbWhJT3ZianZ3MjNlemVzeXJmNk1LZjZHSE00RV96WU5pclRNYU1UUmZvRjd0aWRKQ3VzOXJqTWFZ?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "【為替】「有事の米ドル買い」になるのか？",
+      "category": "為替",
+      "date": "2026-12-30",
+      "summary": "【為替】「有事の米ドル買い」になるのか？ マネクリ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyQzd5cU9zOHBIOGFWd3k4M1lwSzBqbDNQTnNabDgyTkdhZXVUZU9MdmpNYmRGRFUxUklOVmRxS29HNnZ5Q0p3MzJrYTVFLTNOVnNlSdIBV0FVX3lxTE0tOUhneUw1QUFyV0gzY1FaUTJvWE1XeEg0WG9FN3Atczg0NWVIeWlxaDJQQk5yXzVOUmc3V1NTaFJDaV9vSTg1UHZUNDZWWl9faktES2hSWQ?oc=5",
+      "source": "マネクリ",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "ユーロ、対ドルで1年9カ月ぶり安値から反発 米長期金利低下で買い戻し",
+      "category": "為替",
+      "date": "2026-12-30",
+      "summary": "ユーロ、対ドルで1年9カ月ぶり安値から反発 米長期金利低下で買い戻し BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YYk1WLVc0Rk1HU3ZBdm5kLXNpREdPbm1VYkRoOTBqcmRVQXQ0b01lZ2hYU1Q5UTZKbk5FS0dDa0trcFdjbTFyLUdUSGNsVWtHOEc2bjNITC0zVk4yTXZyVk9nMEg2eU5RcURtendQOXJmODhK?oc=5",
+      "source": "BigGo ファイナンス",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
+      "title": "日本取引所グループ大納会",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "日本取引所グループ大納会 首相官邸",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HREIybVd3TnJZcENkeVNYdjFfblZmQlBLbWpMT2hjbXFaX2NSX21oX2pnT1FpbkJSbkt3TkkzaFRodkl5SXJhaW1HNmFMUzM4dEI0OEkta2NycV93RV9CR25DelM3c0RrcTlPaWFjbmY?oc=5",
+      "source": "首相官邸",
+      "language": "ja",
+      "importance_score": 15
+    },
+    {
       "title": "迎春2027年 年間経済・投資カレンダー｜FOMCの政策決定は年7回に減少、日銀・米雇用統計・CPIの日程一覧 2026年12月30日",
       "category": "為替",
       "date": "2026-12-29",
@@ -199,6 +739,16 @@
       "source": "外為どっとコム",
       "language": "ja",
       "importance_score": 33
+    },
+    {
+      "title": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
+      "category": "為替",
+      "date": "2026-12-29",
+      "summary": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン） Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nLTQ0bE9Id1ZWWDNHX1gta2JzR1dGTk50MGxydTRjWFJHVlBiVDNLTUpJWUV1OVQ5cUlpRnFaS0kzUWwwOHpIcE1NMTZGNUJVU1lHQzl5bEhyb2RLTHg1dGlOOXlmNFFrTGdnTjNKRm5NUkVZS3V4dVJtWlI1TlE?oc=5",
+      "source": "Yahoo!ニュース",
+      "language": "ja",
+      "importance_score": 30
     },
     {
       "title": "「縮小均衡」から「人に報いる経済」へ――財政・金融政策と企業の自己変革",
@@ -431,16 +981,6 @@
       "importance_score": 22
     },
     {
-      "title": "中国の2025年GDP確定値、140兆573億元に",
-      "category": "中国",
-      "date": "2026-12-29",
-      "summary": "中国の2025年GDP確定値、140兆573億元に 人民網日本語版",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iZW5ya2dHdVdSRmRKWHpuMTdsTWJSNXo5M19vYndJS1ZiRnVtMTdVUGNtaERXUVc4VER6Y2dxZFRBNmhtai03U2NSdXFFdC1ya2VpZkFJdWQ2cDRLU0hZcEZKeVNYeVJR?oc=5",
-      "source": "人民網日本語版",
-      "language": "ja",
-      "importance_score": 21
-    },
-    {
       "title": "米国債下落、10年物利回り5.1%に－キューバ攻撃で財政・インフレ懸念",
       "category": "アメリカ",
       "date": "2026-12-29",
@@ -631,16 +1171,6 @@
       "importance_score": 16
     },
     {
-      "title": "習近平が抱える「2億人超」の時限爆弾…中国経済の「出血」はハイテク急成長でも止まらない（ニューズウィーク日本版）",
-      "category": "中国",
-      "date": "2026-12-29",
-      "summary": "習近平が抱える「2億人超」の時限爆弾…中国経済の「出血」はハイテク急成長でも止まらない（ニューズウィーク日本版） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56ZUVJc0pHOUc0ZTRaNXdNd1BfUWkxT2VWY21FX0lZbllVbUdsNnhHY0RGQlhKUUFoNFE1SEhNd3hTY1RXTDJnLXpkVklXZG40eVFqZzBlbnlXRHdfUHJMUV81cG9PSTNtX3N1ZWl1eGFaVlY3WUYwQnVaTjRVYkE?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 16
-    },
-    {
       "title": "中国人がもたらす「商売特需」 北朝鮮の経済特区に全国から商品集結（高英起） - エキスパート",
       "category": "中国",
       "date": "2026-12-29",
@@ -707,6 +1237,16 @@
       "summary": "日本にVIVANTあるか・国の機関の格・中道敗者の弁 26年の政治裏話 日本経済新聞",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QWFMyQ1FqSEJDMVRFR0xZMnNoSlNVYmdFTFJPdjFOR3lwMEV2SVRLMUJLbm1KRVBEM3l0YkpBWHVGc2NfS19BaDMxN2hiZWZUMWdaRFBJMjR1ZVpva1dfVGVHRS1RdFRPXzlTUQ?oc=5",
       "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 16
+    },
+    {
+      "title": "多くの国際機関が中国の通年経済成長率見通しを上方修正=外交部",
+      "category": "中国",
+      "date": "2026-12-29",
+      "summary": "多くの国際機関が中国の通年経済成長率見通しを上方修正=外交部 CGTN Japanese",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3LXhXUHR2dlhGaF9JQVM0SHRXUnBiUVdfaVM5RXRTQmdhSER2b1VyczI2aUFfb3ByRTZRNlFoUVpSWVR6ekg3ZU9PT21SOWMtUzRFaEE3R242V0tEMUJNRXgwYlRHdw?oc=5",
+      "source": "CGTN Japanese",
       "language": "ja",
       "importance_score": 16
     },
@@ -851,31 +1391,11 @@
       "importance_score": 14
     },
     {
-      "title": "澤田瞳子「江戸を隠してふところに」（256）",
-      "category": "日本",
-      "date": "2026-12-29",
-      "summary": "澤田瞳子「江戸を隠してふところに」（256） 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vTUhqcU5JVTFIWFQtTGl4dnh0dENzY1RfTVRodmEtSHd3R0VnV1diNlRKVEdxV3RpMFIyc3NZWmlYdW1VWXpING5WeTZoYUdXdUx2ZzNaN1JHNElDbk9Db1doRUdRdEM4Umg1bw?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 14
-    },
-    {
       "title": "地方競馬の東京大賞典、フィンガーがGⅠ3勝目",
       "category": "日本",
       "date": "2026-12-29",
       "summary": "地方競馬の東京大賞典、フィンガーがGⅠ3勝目 日本経済新聞",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SNlI2Z1lsTjdGSEE1WGw1ZVJobkh5dTk1OUt5bTNYR2Y4ODJNMU5pUW1ZeWZUemswRjVBaVpEWWFlLWZlYnE3Uy1pem5vZDJSZm9NejFGSTlyZ1ktSEFQeDZBM2RDdWJiXzJiTA?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 14
-    },
-    {
-      "title": "ロンドン株、続伸で始まる 独・仏株も高い",
-      "category": "日本",
-      "date": "2026-12-29",
-      "summary": "ロンドン株、続伸で始まる 独・仏株も高い 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSkpORWVLYmZabG5DdUpWQkNmOGpSck9rN2V0aEp0MTBoT2Y0dE5mTGQtY1RkNjR5U2k2SnR2ajlSRzdGZ3pLUThrbFF2d3pVZERfQWsxQkl1QUc0RjM1WGRsZHdFdDdEVGRvRg?oc=5",
       "source": "日本経済新聞",
       "language": "ja",
       "importance_score": 14
@@ -1297,6 +1817,26 @@
       "summary": "2027年景気見通し 官民投資拡充で供給力強化へ ニッキンONLINE",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtUDNfNTZZR3FEa2Y5ZU02M0NBcDRyR3BYT0JaTFZuTEtfRUtjUVVjejZLN0JidnZUMS1yMUZsQjQwQ1oxTmtMaWJlc2JIem1ETUZfaEh3?oc=5",
       "source": "ニッキンONLINE",
+      "language": "ja",
+      "importance_score": 13
+    },
+    {
+      "title": "続落、米金利上昇やドル高で戻り売り＝ＮＹ金概況",
+      "category": "アメリカ",
+      "date": "2026-12-29",
+      "summary": "続落、米金利上昇やドル高で戻り売り＝ＮＹ金概況 みんかぶ FX/為替",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0yNHlFZ3N0dmlVOUN5dEFVRFktdWJ6QkxGN2NsbHlMZVNKcENaLWx0amlTMjdXQktza0xDMXFlQ29ORDRleC10Xw?oc=5",
+      "source": "みんかぶ FX/為替",
+      "language": "ja",
+      "importance_score": 13
+    },
+    {
+      "title": "日経VI30急騰と米金利5%超｜米国株・金の今後の見通し",
+      "category": "アメリカ",
+      "date": "2026-12-29",
+      "summary": "日経VI30急騰と米金利5%超｜米国株・金の今後の見通し 株探",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSVy1iQWdSZllRSEhXNDRXRUs4NXZydjI3Y1YwNXJQOFJEOXZqUUxlR1RiRWFQNXBKeWt6M0JuTzBWdmpmWFBJY1IwZzl5VEdZWGNLZVFB?oc=5",
+      "source": "株探",
       "language": "ja",
       "importance_score": 13
     },
@@ -2459,549 +2999,19 @@
       "source": "Yahoo!ニュース",
       "language": "ja",
       "importance_score": 10
-    },
-    {
-      "title": "米、中国ＣＸＭＴを軍関連企業リストから除外へ",
-      "category": "中国",
-      "date": "2026-12-28",
-      "summary": "米、中国ＣＸＭＴを軍関連企業リストから除外へ ニューズウィーク日本版",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YbTJfU2lMUGNwQ0VHYll4SXlUdG5jektGd3hrdE5nOGNqblZaYjREcnJCRVBsNE51Y1BnOFFHSGFUWHRWNW1sU3IyaTVTZFVTbTNDQWNRS3Vqdw?oc=5",
-      "source": "ニューズウィーク日本版",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "中国大手国有銀、サイバー対策費増額へ ＡＩ攻撃に備え＝関係者",
-      "category": "中国",
-      "date": "2026-12-28",
-      "summary": "中国大手国有銀、サイバー対策費増額へ ＡＩ攻撃に備え＝関係者 Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWhFeU5yakxadWF5TWlTcW9VejNjclJQU3RxajR6bzZTNXhTWGhlakV4ZjllUVk1RE9IVEhKaXZYcHhHek1hZkQ1MC11dmtiaExkUzMyal9Yc0ZIc1NJT1dMaFRyazJQQ25KTVc1T1NULTNjMnBJTnRmYWFrV05nQ3F3RERRUQ?oc=5",
-      "source": "Reuters",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "プーチン氏、フィンランド領空侵犯認める 技術的不具合が原因",
-      "category": "ロシア",
-      "date": "2026-12-28",
-      "summary": "プーチン氏、フィンランド領空侵犯認める 技術的不具合が原因 Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTVkM1ZWSkducUpxOEdCZDFkX0FDeGQwdENYaTZDd1ZfNTR1SlY0Q2Z0dlRJc2RhQ3pLSm5IaUtKNC1jT294ZDJNWEtxZkpwUzk3UXd0Q192N0pqRkJIUUxxMGxBZ2pXOXJTWVNDczNwR0RVVnJEZkJ3WUN4enpNNGl4VGRMZw?oc=5",
-      "source": "Reuters",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "ウクライナの戦果を「国家機密」に...プーチンがロシア国民にどうしても知られたくない「戦争の現実」",
-      "category": "ロシア",
-      "date": "2026-12-28",
-      "summary": "ウクライナの戦果を「国家機密」に...プーチンがロシア国民にどうしても知られたくない「戦争の現実」 ニューズウィーク日本版",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pdW4zc1d2VGxkUlJRVFM5VjNKNXpWdVdLRjFibnptX1dQNWYyWVZKSGdMTVFhSm5yeGQ3TXJKdHhUc013bFFHbHBVYUJJckUxZzI4b01WSGsxMzlLX0R1STNsbVphdWM?oc=5",
-      "source": "ニューズウィーク日本版",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "EUとロシアは「互いを必要としている」スロバキア首相、モスクワでプーチン氏と会談",
-      "category": "ロシア",
-      "date": "2026-12-28",
-      "summary": "EUとロシアは「互いを必要としている」スロバキア首相、モスクワでプーチン氏と会談 AFPBB News",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45cnppazFTOEUxdDZLazRTQ0JzTDVuMVl6VXVVbTBXNlByaF9ZZUtCVDRmQThQOXMzN0Vyd3RzSWFOVTIyUmwxNnE5YVNoRmdldkHSAVRBVV95cUxOWC01X3RRLW5oejJzNGdBMzBZOEd0dU5pa1RSbU53WTMtVXotWnNpczhKNjBkdU1mbzhXWVZxVVNLNkhFQ2RPNVAxRlVGUzRWVTBSUEE?oc=5",
-      "source": "AFPBB News",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか",
-      "category": "ロシア",
-      "date": "2026-12-28",
-      "summary": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WYjk1R2RLcmtLYzN3S1RzZGhPSkZvbDNnZWhTUHBfNmlqeWR3M1M3MGVFVWdOU0ZaNkwwdzlULXpYUVU1aWtsYWdzbUNXZ1hNZURteWVNVjVkME1hV2Jv?oc=5",
-      "source": "NHKニュース",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "ロシア、米のキューバ攻撃は「侵略行為」 対応は慎重姿勢も（毎日新聞）",
-      "category": "ロシア",
-      "date": "2026-12-28",
-      "summary": "ロシア、米のキューバ攻撃は「侵略行為」 対応は慎重姿勢も（毎日新聞） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpVWRTcm5KQlpKV3dramwtVWlkQS00UWVhVXVONGZYWHctLTVtUThYUGw0MXlZbkg3a2RGallFbHdONWx3Z3J5N2Q2Yl9GSlktZTZYWXdLT01lcENGbjlIRkJMa2RKQXlMTnJQeDVvWXpoVkoxVDhfaDd4RjVHZHM?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "米国のキューバ攻撃、原油相場は安定維持 市場はハバナよりイランとロシアに注目",
-      "category": "ロシア",
-      "date": "2026-12-28",
-      "summary": "米国のキューバ攻撃、原油相場は安定維持 市場はハバナよりイランとロシアに注目 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4YTFWUFFZRXROT1NqRUgyX1J1UjBDSVhmUkFPQ21iRGUzX0JrZjdZb0lLdVNPSFdXNHh5T3FuMUxhSV9UV1NRd01nakRJSkczWlNxUUxoanRmaExWc3pYazBsemFONnRSV0pGdktBSWNWbjVR?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "ロシアがウクライナ各地にドローン攻撃、キーウなどで7人死亡 | ロイター",
-      "category": "ロシア",
-      "date": "2026-12-28",
-      "summary": "ロシアがウクライナ各地にドローン攻撃、キーウなどで7人死亡 | ロイター Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHRuM2dSNzVWaXNGY2Fna2hQejRlcGhDQnduNDQzYklldVUwRzJ1Q3RKbkdlbnIxMm1MTm4zSElXbk9xTkRqelJadTVJR1RSVXphQXBQSFhNaTR5emFYUExrZ1ZLcXdRWlJ4Ni1xc1JFSXE1STYtclRyV1ZXM05LQmhNZkJSUQ?oc=5",
-      "source": "Reuters",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "ＮＹ市場サマリー（28日）キューバ攻撃受けドル・金利上昇、株は反落（ロイター）",
-      "category": "為替",
-      "date": "2026-12-28",
-      "summary": "ＮＹ市場サマリー（28日）キューバ攻撃受けドル・金利上昇、株は反落（ロイター） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92VWhOR1N0OWkwMDM1MWxsMzgxTFJ5ZDRJX1AwdVMyQnh6TVlkZDY2OHFxOERRUUFMemFiLUJ2b2JXb0VpSUpkTWh4VlRuNmpLdFhObWFEUkpOQVlDVWU5UFFEUnBjYk5wNER3U3p2TnJ2MlZVT0RIYV9rYXZjcWc?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "中国ＧＤＰ、２５年確定値１４０兆５７３億元",
-      "category": "中国",
-      "date": "2026-12-28",
-      "summary": "中国ＧＤＰ、２５年確定値１４０兆５７３億元 新華網日本語",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tWkNBMC1wb2gySUVzMHVEM2hoXzQ5a21wb2NLOERBSHJEQlB0czBxbDREaVJJckdWQUJnam9jcGtWODdNa1RoOHkyQS1ZbllJNEYyVkk0QnZtcDBNRkxyU3pwcTNCTHdXdFVjYWE2cnZWLXQ1QWc?oc=5",
-      "source": "新華網日本語",
-      "language": "ja",
-      "importance_score": 10
-    },
-    {
-      "title": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 -",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 - みんかぶ FX/為替",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sOXRqQ2x0cWhMcDh6dVZJVG92Ull3UldIZE9ndlZGd3lfcVNWeXozSFdGLVo3MFd6REtYZ2d4OFk5ZjlJVHhXeg?oc=5",
-      "source": "みんかぶ FX/為替",
-      "language": "ja",
-      "importance_score": 30
-    },
-    {
-      "title": "AI設備投資の米GDP比が過去最高に 独銀が冷え込みシナリオを試算：2027年成長率は1%程度に低下、FRBは利下げへ転換か",
-      "category": "アメリカ",
-      "date": "2026-12-27",
-      "summary": "AI設備投資の米GDP比が過去最高に 独銀が冷え込みシナリオを試算：2027年成長率は1%程度に低下、FRBは利下げへ転換か BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DVjRxWG1zSXY5dGNOaXNLcWNpQTdMaVl3RGp3dGpPNU9fSjdxc3RiaUxOWlZRTDhZRm8zdXRoWFJrM0ZPWWYxM2VLeGlvNXBCb3VMQXRicTBUd2dBWVRyd0ZvOTJJU08tTFo5RGFjSWg3eFhm?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 27
-    },
-    {
-      "title": "ドル円午前の為替予想、クリスマス休暇明け 日銀主な意見に注目 2026/12/28",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "ドル円午前の為替予想、クリスマス休暇明け 日銀主な意見に注目 2026/12/28 外為どっとコム",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqMkg1MUNZb3ZFaU01UWNFVUNtcFY1UUctcXhYRXNVRkF6em1iZWVpV2taZHJfY0k1RGdDUHlxZEdrcDBMTHUxSXlzTGVnX2xZc0F3b3VvVjgwbFNkaFhyak9Xdw?oc=5",
-      "source": "外為どっとコム",
-      "language": "ja",
-      "importance_score": 26
-    },
-    {
-      "title": "ドル円161円台、日銀「主な意見」公表で利上げペース巡る思惑強まるか",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "ドル円161円台、日銀「主な意見」公表で利上げペース巡る思惑強まるか BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nUVdJb0ZPNVQtWDBCN1hRQ0ZUSVAwLUtrS1BoREo1WlB6S0JRRUt6WVFOUWltUzhEOGtQNTYwQVJUUTRQXzJXbzdXWGhGRmdGYnZYdjRLWG01VjZJeFJ6bGRhWE41RzQ4d1FfWWg4ZVNfdlN0?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 26
-    },
-    {
-      "title": "東京為替見通し＝ドル円、日銀金融政策決定会合の「主な意見」に注目か(トレーダーズ・ウェブ)",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "東京為替見通し＝ドル円、日銀金融政策決定会合の「主な意見」に注目か(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHdvR1ZsSEJxMFgzS0tOdWxNaWhfR2VZd19kYVdVNk93M3YySG5IZFdYOG91b2Y4MGVsc0puZXpWeHYzUTBTMUFFYm9KVldWdHlWaGUtRkdpTUE3UUMyUzY4dUFIS2Y4Q1JCRkljbGZKVkN6RDJYTFNGR0NqMjNoWWF5Q2NGMTQ?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "language": "ja",
-      "importance_score": 26
-    },
-    {
-      "title": "ウクライナ、ロシア領に自国製弾道ミサイル 長距離攻撃の応酬再開",
-      "category": "ウクライナ",
-      "date": "2026-12-27",
-      "summary": "ウクライナ、ロシア領に自国製弾道ミサイル 長距離攻撃の応酬再開 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WFdjYUxWTVEyY1FtU05RNUdOUFFJZ3A0ek90N2RFeUdQVWk5UEo0cGswUjBIRVhQTXBFVXhEU05wc3Q3TlFvLVcxZHhVWmRvUms3UG4wMWxwZG1CYVFqYWs4VFNSZVJWMnlseQ?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 21
-    },
-    {
-      "title": "ロシア、ウクライナへ大規模攻撃準備 年末停戦前とゼレンスキー氏主張",
-      "category": "ウクライナ",
-      "date": "2026-12-27",
-      "summary": "ロシア、ウクライナへ大規模攻撃準備 年末停戦前とゼレンスキー氏主張 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzVDJGVHBCNnVjbTBXRjZNMVNqTThVNnNsbUhUOVN2VnNuTFRNUmh2YnRlQmpHS1dLVHBDUHlIU0FqWW13OXhiOG9ZTzdfaFVXUjd6U2V4OU1qRlJJSmY5cUQzOEFaQjZOS3VPZg?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 21
-    },
-    {
-      "title": "ロシア、停戦の終了直後にウクライナ攻撃を再開",
-      "category": "ウクライナ",
-      "date": "2026-12-27",
-      "summary": "ロシア、停戦の終了直後にウクライナ攻撃を再開 CNN.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BN2NzR2VNbmRvTUxydXVXLS01WHQzTFNfMmx0Um9GVmo3aFFZSjlwRDhXOGtIVDlBOUZnRDdfRDRqQWZfbDlLQ1A1SUR4Y2s?oc=5",
-      "source": "CNN.co.jp",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシア・ウクライナの「停戦」終了 露軍、ウクライナ全土への攻撃再開…年内に大規模攻撃の可能性も",
-      "category": "ウクライナ",
-      "date": "2026-12-27",
-      "summary": "ロシア・ウクライナの「停戦」終了 露軍、ウクライナ全土への攻撃再開…年内に大規模攻撃の可能性も TVer",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNzlKSEo4QnRCR2V0VDJfUlZjYXEwSWlKMGxiajEyekxBM3Z6Z2t6SThfbzE1V0tGbGdBUWNRckkzZDNhTkRZcEdZRQ?oc=5",
-      "source": "TVer",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシア、停戦終了直後にウクライナ空爆…NATO領空も侵犯",
-      "category": "ウクライナ",
-      "date": "2026-12-27",
-      "summary": "ロシア、停戦終了直後にウクライナ空爆…NATO領空も侵犯 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TM2thRWRwVDBxZ1c4TWdmQnJwY2hWOHVYeUdJbk01b2NtbHVEcHFLcWF6NHdHMlFETDZNNnd6OEcySjRjQl9PN0NfYThSWkU?oc=5",
-      "source": "매일경제",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシアが停戦終了後に攻撃強化 ゼレンスキー氏、次の停戦前に「露軍が大規模攻撃準備」",
-      "category": "ウクライナ",
-      "date": "2026-12-27",
-      "summary": "ロシアが停戦終了後に攻撃強化 ゼレンスキー氏、次の停戦前に「露軍が大規模攻撃準備」 産経ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkRaaTJRNzFpLVRnUHQ0ZjdENUd4UEJtc2tuanlENnhoclBQZzltOEwxOERCbFczV3puVV9MM0dEc01uMjZuRk1xX1VpR094NHhHbF9UekpOSHRMUTQ1N3JGajJwc0lMYTBqRFkwYkdoR1R2Tks5SFlBMy11eEVKSHI3emR6WDkzY1oyaQ?oc=5",
-      "source": "産経ニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "クリスマス停戦終了直後…ロシアが空爆再開、ウクライナ全土で12人死亡（中央日報日本語版）",
-      "category": "ウクライナ",
-      "date": "2026-12-27",
-      "summary": "クリスマス停戦終了直後…ロシアが空爆再開、ウクライナ全土で12人死亡（中央日報日本語版） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5ZkhfR2xBTFUtYktqUkhid0dGeFFDV3ZmREJXYUtlWVFncnJsQzdOY1YwX2tfY1Z6TFUwR1Uwdk1TQkhoZ1dYNFRhZmU3dVYzNHQ3SE1uMXdnZlZLd3ZSMWl2YmI2aElMY3hzVmtYZHcwdXJqS0wxbmZmX2g2OUU?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ロシアが年末にウクライナ大規模攻撃準備か 31日から停戦合意も",
-      "category": "ウクライナ",
-      "date": "2026-12-27",
-      "summary": "ロシアが年末にウクライナ大規模攻撃準備か 31日から停戦合意も テレ東BIZ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBteV9id1Q2NDRMazZyajlHb1RoTDg3OWh3ckliME1hbW5TM05PM1JwbmFTby11elNmakM2SXhQWWtVcEdnc3F2Nm4wMnptZEVMN1NlOFVSYWQ4M1k3dHp4NG50SQ?oc=5",
-      "source": "テレ東BIZ",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "日銀利上げ・情報漏洩・プルデンシャル…キャップが選ぶ金融ニュース",
-      "category": "日本",
-      "date": "2026-12-27",
-      "summary": "日銀利上げ・情報漏洩・プルデンシャル…キャップが選ぶ金融ニュース 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzLVJacS1Pb0ExaG9PRV96U0tQd0hIemxQSzYxeU9teWFkcWpPZExDRjdKTUg5RjhpX3FrRlFVbjlZaHA4RFU0eExZczdiR1BjMHJvVnkxQ3hSQjdrOTAza0JTQ1dNTjlNcVZOaw?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "米利上げ、21年ぶりに1月実施か 株市場に「オーバーキル」懸念",
-      "category": "アメリカ",
-      "date": "2026-12-27",
-      "summary": "米利上げ、21年ぶりに1月実施か 株市場に「オーバーキル」懸念 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00QmlGczhDMGJRMHdURDhLSmlCSEtiR2VYdl9mUjNyRmhRLUlsZ0NTczg0MGFZaWEzSW1XZVVXNEd0Y3cwLUZiNW45cXA1MmhvSW80NnlyRXlvVXNENGphRkM0MUR3TnhxOGtDYQ?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "プーチン大統領、停戦中に来年28．6万人の徴兵令に署名…2．5万人増（中央日報日本語版）",
-      "category": "ロシア",
-      "date": "2026-12-27",
-      "summary": "プーチン大統領、停戦中に来年28．6万人の徴兵令に署名…2．5万人増（中央日報日本語版） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15dUdHQTNCVEtpTUlZMURMa2ZWMF9RbG9VYkFSWlByVlgzVkVrLXBaYmg5cUtEWlF0VEtRUDk3WkdPS2p0eGdjOVIyZGJnbkhzbkdPcGJHM2VrdExtMkxDQlpFY2E0Ny1jQ3dwLUFQaWN4TkQyRXBqTnpjMDJBSWM?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 20
-    },
-    {
-      "title": "ソラナのヤコベンコ氏、2027年のFRB政策転換はないと予想 ステーブルコイン市場1兆ドル到達の見通し維持",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "ソラナのヤコベンコ氏、2027年のFRB政策転換はないと予想 ステーブルコイン市場1兆ドル到達の見通し維持 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhSUFIenU0dEtPM0ZlV0pXOV9mNXNWTjFnLXMzS0pWYWtjVms4c2d4QWZxX2ZBYnpSWEN5MmRjVkxDUjF3eW1wdU1QOVVWR2YxbkdNQWttVkprN0hLdVlwQnJ5a0RDaThTTXgxLWVEMFFHZ0Zu?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 19
-    },
-    {
-      "title": "Solana共同創業者、2027年見通しを公開…FRBの政策転換・量子コンピューティングの突破に「懐疑的」",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "Solana共同創業者、2027年見通しを公開…FRBの政策転換・量子コンピューティングの突破に「懐疑的」 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMajRlMG9IY1NJZ09PMjNKWmFLYlZQR2FGcDU2WlZ1QTNhTEFyN0hsdzFpeHVsWmxVT25NVDB5X1lMTzNvSjZGOHJwQlN1Q3lBcmdyQmcyUWxhU3I0VXByaHVkTjBnTVFFaFZlRENCMHQ4U1gx?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 19
-    },
-    {
-      "title": "米FRB、2年ぶり利上げ転換 2027年は原油安と住宅減速が緩和の鍵に",
-      "category": "アメリカ",
-      "date": "2026-12-27",
-      "summary": "米FRB、2年ぶり利上げ転換 2027年は原油安と住宅減速が緩和の鍵に BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XRTJYbHUxNGhHeUYybXd1OVRxSGtqLXN0VXJxd3E1Z0Z2UFdJWDJON29LWWFlRDNuWE1LV3JMTTV4dm5zNkxfV1p4X05FS01rakU1cUozc2VIelJmYTIzWXc5WEZkQlVzM29CWEsxSV9qVGd5?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 19
-    },
-    {
-      "title": "FRB引き締め・AI懐疑論でグローバル資金が「Uターン」…米国から欧州へ41兆ウォン流出",
-      "category": "アメリカ",
-      "date": "2026-12-27",
-      "summary": "FRB引き締め・AI懐疑論でグローバル資金が「Uターン」…米国から欧州へ41兆ウォン流出 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EcGJxSFVxTnh6QjU4ZURJaU9BVG50S3hwRjZ1emI1Y3BLLWZYNmtaVWFFX194YW5xLWxmcm9mN25ERGdUTWZiMG83MkduUmlBWWNFYko0UDRKODBWQzNXb0c5YTBBb1RXczJhQktRR2s4VGVY?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 19
-    },
-    {
-      "title": "日銀は27年のいつまで「金融緩和」を続けるのか？中立金利を推計する金融環境の“評価”は課題山積 | 日銀 早耳深掘",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "日銀は27年のいつまで「金融緩和」を続けるのか？中立金利を推計する金融環境の“評価”は課題山積 | 日銀 早耳深掘 ダイヤモンド・オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXOG4wTDRKWkp2OGJRd2FGTUFmMVNBeHAyX2Fkbkd1UTVScEptN2VUWnp1d1Y4eHZVLTRFM25XQzlFclZtRnI0YnRkRjQ?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "language": "ja",
-      "importance_score": 19
-    },
-    {
-      "title": "日銀金融政策決定会合（１２月１７日、１８日開催分）主な意見 先行きはデータ次第で緩和調整を継続",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "日銀金融政策決定会合（１２月１７日、１８日開催分）主な意見 先行きはデータ次第で緩和調整を継続 みんかぶ FX/為替",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WMVpkMzJUdXFHWW5lRlZJWG9Oc0tmLUFIeHU4czMzYW9XS05IbVZkVTFTSHhXcENzalVzcEhHc0N5Z2tGTjFUUA?oc=5",
-      "source": "みんかぶ FX/為替",
-      "language": "ja",
-      "importance_score": 19
-    },
-    {
-      "title": "日銀会合「主な意見」や鉱工業生産に注目(予定と注目材料)",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "日銀会合「主な意見」や鉱工業生産に注目(予定と注目材料) QUICK Money World",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WcVBHVzZyVjd0bDFmXzg2Y1p0a04tTG9MVHZWTGJGUE9HR29kcklENEdYWFFYX3JzNWx1QUotaU0zaEtFYUs5TDdGOG9pbWNMazdoRmFR?oc=5",
-      "source": "QUICK Money World",
-      "language": "ja",
-      "importance_score": 19
-    },
-    {
-      "title": "日銀、政策金利1.5％程度に物価高に対応変動金利で住宅購入者「想定外」",
-      "category": "為替",
-      "date": "2026-12-27",
-      "summary": "日銀、政策金利1.5％程度に物価高に対応変動金利で住宅購入者「想定外」 ABCテレビ",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Cc29VMjVYV25qUUpSMEYxZEtEd2dyMUhFazhReF9lUkVLVm1HMU9rWm9uNV8tOG5XV3FqRk82X2hzWVhzLUxNQ0ZJQ25qeEhOYUUwQVlUWDdBdUlTV2JiX3c2Z1R6UHc?oc=5",
-      "source": "ABCテレビ",
-      "language": "ja",
-      "importance_score": 19
-    },
-    {
-      "title": "GDPが5分の1の日本を中国はどう見ているのか 日中は「アルゼンチンと日本の関係」に【日中関係の現在地】",
-      "category": "中国",
-      "date": "2026-12-27",
-      "summary": "GDPが5分の1の日本を中国はどう見ているのか 日中は「アルゼンチンと日本の関係」に【日中関係の現在地】 FNNプライムオンライン",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WR0VvX3AxWG80LUZIaGNpYlItWjh4YWhaTUxkLWlNRnVwclNURmEwWGlrUGI5bncyLU9aYlpBTlNDdGRXejc5MkFRR2l4QQ?oc=5",
-      "source": "FNNプライムオンライン",
-      "language": "ja",
-      "importance_score": 18
-    },
-    {
-      "title": "やっぱり中国の数字は信用できない…成長率4.6％と若者失業率18％が両立する「不可解な統計」と、2027年の習近平政権の正念場",
-      "category": "中国",
-      "date": "2026-12-27",
-      "summary": "やっぱり中国の数字は信用できない…成長率4.6％と若者失業率18％が両立する「不可解な統計」と、2027年の習近平政権の正念場 みんかぶ（マガジン）",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRVAwZUViY182RmZHWk9FUjhkZFpLMjFGeEdnb2hMQjlqTU9WNzJSWTFFMVczZElZSFRwLTJhZ0JsSkJQbWY3Ulc0MA?oc=5",
-      "source": "みんかぶ（マガジン）",
-      "language": "ja",
-      "importance_score": 18
-    },
-    {
-      "title": "GDPが5分の1の日本を中国はどう見ているのか 日中は「アルゼンチンと日本の関係」に【日中関係の現在地】",
-      "category": "日本",
-      "date": "2026-12-27",
-      "summary": "GDPが5分の1の日本を中国はどう見ているのか 日中は「アルゼンチンと日本の関係」に【日中関係の現在地】 Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGY09XdVhCNGVteXNmWlhxdkE1Qkk1Qi1EemUxRXpabWVta0hkUkt1MmJxTTQ3TlJ5c0lPcVNjNGV6R3RPQzJ2cHdjZ3NNbWlqSllDUDZGdlh6WlBROUFJbmJHR0xER1lYaDhaUl9OYm51akVlSlA0RXdnTFFDUlU?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 18
-    },
-    {
-      "title": "「もっと円高が望ましい」52%「円安に」7% 日経郵送世論調査",
-      "category": "内閣支持率",
-      "date": "2026-12-27",
-      "summary": "「もっと円高が望ましい」52%「円安に」7% 日経郵送世論調査 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UY2Q4dlowTkktUWpTS09TMGQ0aDNFY19Sakx5bmV3cDJGWW56bE9scFVTT3c1LUVBZkpVZGtWMVZabXhPUEh0emVaLTFneG1rSDRLaVZzelg5NVFPbVpxMXpaWENSdVFqYlRNbg?oc=5",
-      "source": "日本経済新聞",
-      "language": "ja",
-      "importance_score": 18
-    },
-    {
-      "title": "日曜サロン 政治記者が引き出すゲストの本音、日本の未来図",
-      "category": "日本",
-      "date": "2026-12-27",
-      "summary": "日曜サロン 政治記者が引き出すゲストの本音、日本の未来図 www.tv-tokyo.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk9Sem5IWXFPYWFtbXVNRU0yU3YwZFQxVXVwSFlEYWpYbklKSHBocXducE1BandlMmNkRzFtOTZQNmdsRUVCX0hGYTVoUjY2clYwbkZ6eVdST0xHM3B4ZUNHZ3B1RXFMLVNSVU4zVlRZOFF6dU14YXdOZXVtUWRPN0VJNTVxV1diZkRqVjRjSGpKUQ?oc=5",
-      "source": "www.tv-tokyo.co.jp",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "【躍動中国】宅配便の取扱量５年で倍増 経済の活力示す物流の進化",
-      "category": "中国",
-      "date": "2026-12-27",
-      "summary": "【躍動中国】宅配便の取扱量５年で倍増 経済の活力示す物流の進化 新華網日本語",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xdmNfSExJQkVNdFJmQVVwb2c4T0ZMS20tSWtYclpNZHdkZG5Iak5DMzB4QnoyQlZWUHpGQjh6Sl85VlNjbi1HY04yNzV4aWVDVWYtZC1GTW05ZV9zR2tlSEFRQ1VSVlE0WUc4MjlCdklROHRyMkdDQ24wWmQ?oc=5",
-      "source": "新華網日本語",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "習近平に甘いトランプに､身内の共和党議員までが反旗…米議会が突いた｢ディール外交｣の意外な急所（プレジデントオンライン）",
-      "category": "中国",
-      "date": "2026-12-27",
-      "summary": "習近平に甘いトランプに､身内の共和党議員までが反旗…米議会が突いた｢ディール外交｣の意外な急所（プレジデントオンライン） Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uaHg4NjNTUDNITWlVZFF5aWpqOTdrTkdsMFF4VFlhbU5TcG5DaTNZRUE1UUxxUGFRN01pNUFnR3p2T0F1TUlUeGkwNXNCQkdmdGVQSU1kdHhZTVJ5MWtTc1dMTFV6bWFlNm5SQU5nQnhDQ3hfMVZ0dmV5VG9adW8?oc=5",
-      "source": "Yahoo!ニュース",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "世界の政治・経済日程（2027年）（中国、北アジア）",
-      "category": "中国",
-      "date": "2026-12-27",
-      "summary": "世界の政治・経済日程（2027年）（中国、北アジア） Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKZ3BVT29TZmU1VTRYNDZ3ekIwazZsMjhmVHFJNnhvYUVmcTlYSTluc2IzOVVualRoejhPQjVMWGV1NkJ3bWNxaFJ1dVlJXy1JMmhMTFhyVXc4OXVra3R2c3N0Q0xRcWlNYWFv?oc=5",
-      "source": "Infoseek",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "中国商務部、2件の対米貿易障壁調査完了 結論は適時公表",
-      "category": "中国",
-      "date": "2026-12-27",
-      "summary": "中国商務部、2件の対米貿易障壁調査完了 結論は適時公表 au Webポータル",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GNll6QWhELU9ZTkxnNlJKazlMS0VabHg4NnFndVVaeDY4amlDbHNvYnJ2SE9xQ0czLXJfX2NiWTh3Yy1wRThFbWtVVGphYm0wQzJpMEhEQkxRT21RUzZQUlpkNmZFX2l6ZTk3Z2Fn?oc=5",
-      "source": "au Webポータル",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "世界の政治・経済日程（2027年）（ロシア・中央アジア・コーカサス）",
-      "category": "ロシア",
-      "date": "2026-12-27",
-      "summary": "世界の政治・経済日程（2027年）（ロシア・中央アジア・コーカサス） Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zM3JTVmFKSE5JMkpwUG5uS0M4WUlFR0VtVnVQZ1p3Z0RMTU40TzFpbVlCVmlkM2JqbWo4TTJVX1NxM1FjY2lOR0p5VHVzTDJ5VmNWM0F6bV93UlRSSFMwYnpxS0oyVVA2RlNB?oc=5",
-      "source": "Infoseek",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "2026年の世界経済を一気に理解する｜小Lin说",
-      "category": "アメリカ",
-      "date": "2026-12-27",
-      "summary": "2026年の世界経済を一気に理解する｜小Lin说 BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LajJKLWFPdHp3U1UyWXlXMFpIUlRGb1JrNzlRSFNQRzBGaDdXNEMzN1BpR0J0VXVsVnktRjlFM2hKa2QxZF9LXzlRNzJBMVhQRUxqU0lWMThLVHM5bGc?oc=5",
-      "source": "BigGo ファイナンス",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "ＡＩ「バブル」がはじけたら？…「米国は景気減速レベル、アジアは大ショック」 : 経済",
-      "category": "アメリカ",
-      "date": "2026-12-27",
-      "summary": "ＡＩ「バブル」がはじけたら？…「米国は景気減速レベル、アジアは大ショック」 : 経済 ハンギョレ新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjNW5PVDVob3ZaOVROc0pEVjgtcFFBQnRiSXcyalZzWEdoQW5JbjNIczd2eGpnU2Jia1NDTENqMENjb0pZNmxDaExHZUJyRWRJNW1taGZydTltVFhl?oc=5",
-      "source": "ハンギョレ新聞",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "【経済倶楽部･講演録動画】元日本銀行理事の早川英男氏｢2027年の経済展望-『金利ある世界』の行方-｣",
-      "category": "日本",
-      "date": "2026-12-27",
-      "summary": "【経済倶楽部･講演録動画】元日本銀行理事の早川英男氏｢2027年の経済展望-『金利ある世界』の行方-｣ 東洋経済オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBENzRSVW9YWG1saUdKYldUQUsxdVc1WjhUdzVWYnNXSlpQQTV3WmhWdE02S1ctcUJLZWNoVXlYS1hCa3RFS3NaUVdFTndKcDZfNWFuS3JtVTBuekxSV2dJ?oc=5",
-      "source": "東洋経済オンライン",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "中国、米国の貿易障壁巡る調査2件終了 今後の対応に含み",
-      "category": "中国",
-      "date": "2026-12-27",
-      "summary": "中国、米国の貿易障壁巡る調査2件終了 今後の対応に含み ニューズウィーク日本版",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sZG5icGR3bGpaUHpMb19aaldrNG9kdTNBc0tnbGZRN0hMN2FmUVJFelBsMmlwcURud3NkMERlU2JNZHl4NFdoRHgxQTU0UnNTVHdTQkRaTWpBZw?oc=5",
-      "source": "ニューズウィーク日本版",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "【2027年のロシア経済】金準備まで減り始めたロシア、国民生活に重くのしかかる戦争のコスト",
-      "category": "ロシア",
-      "date": "2026-12-27",
-      "summary": "【2027年のロシア経済】金準備まで減り始めたロシア、国民生活に重くのしかかる戦争のコスト JBpress",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYcjJEaHpUcmZJbkxhUy1rdko2TXk5NGExNFI1RWhmNXRpWGJRLUhheUh3ak5QSHZkV003ZWpBZExPblcwSHBURk5DU05LT21aVmxVMmZ3?oc=5",
-      "source": "JBpress",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "予想外が起きた2026年の米国経済…2027年初の米国株は「2つの懸念材料」がどう変化するか次第",
-      "category": "アメリカ",
-      "date": "2026-12-27",
-      "summary": "予想外が起きた2026年の米国経済…2027年初の米国株は「2つの懸念材料」がどう変化するか次第 ニューズウィーク日本版",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MbWxtbXNjeUU4aURjVnFPYVBPcGlKSzJTMUNLajFZaTFkOC1zMlo5UWlaRktsa0NaZm51QlY5SHhOb05NekNIdGVaRnVqSkFHUXlMWjJXc2tEZw?oc=5",
-      "source": "ニューズウィーク日本版",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "ゴールドマン・サックスの2026年米経済予測を検証、的中率は60%",
-      "category": "アメリカ",
-      "date": "2026-12-27",
-      "summary": "ゴールドマン・サックスの2026年米経済予測を検証、的中率は60% Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYelRvUVdtbEtKYTFJUjBhNHVKZ0lWcUg5ekZGN3JCSUhlQ3RZT1pxb1gwQVRkblZlRUFtbldyeEt6WEtpX1NMamJvdXZtZlZZRENnY0dPQ1lpSGg3cnNISlhKajFRVVFjS1E?oc=5",
-      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "日本経済指標【百貨店・スーパー販売額】",
-      "category": "日本",
-      "date": "2026-12-27",
-      "summary": "日本経済指標【百貨店・スーパー販売額】 みんかぶ FX/為替",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDQzIwTTNGaUZmdmlYcWthZkVrVkRadTJ3ZFpEaG5wVVM4YzlKaURtSmNlcGo2bmtoVFotSVNZVUJFc21CdTdLYQ?oc=5",
-      "source": "みんかぶ FX/為替",
-      "language": "ja",
-      "importance_score": 13
-    },
-    {
-      "title": "人口が6000万人に減っても日本経済は大丈夫…経済学者が指摘する｢人口減少で本当に困る2つのこと｣",
-      "category": "日本",
-      "date": "2026-12-27",
-      "summary": "人口が6000万人に減っても日本経済は大丈夫…経済学者が指摘する｢人口減少で本当に困る2つのこと｣ PRESIDENT Online（プレジデントオンライン）",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBISWJWc0xvTWNURl9iYXNjYktrUUVmSmJVRGxNVHlQWnB1Z3JiUDJHa0dEcHNiNTVybGFkMko1dkFnbS1qRmk2TmI4WHdQNXpCeklZWWdTRGw?oc=5",
-      "source": "PRESIDENT Online（プレジデントオンライン）",
-      "language": "ja",
-      "importance_score": 13
     }
   ],
   "top_news": [
+    {
+      "title": "日本株、試されるインフレ耐性 積極財政・利上げで「辛抱」の年に",
+      "category": "日本",
+      "date": "2026-12-30",
+      "summary": "日本株、試されるインフレ耐性 積極財政・利上げで「辛抱」の年に 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yQjVyeTFpTER5dlQ0b0tLbnNTTWswUU4tbDRRRHYtVENHQ1ppMWRDUW5lM1ZaNU1kaUNCcy1lbTZFTVotSDNiM013RGl1X25kTjdxb0VxSWxCUmc4Y1A3Sm9pc1RSajlUT3Z2Qg?oc=5",
+      "source": "日本経済新聞",
+      "language": "ja",
+      "importance_score": 33
+    },
     {
       "title": "迎春2027年 年間経済・投資カレンダー｜FOMCの政策決定は年7回に減少、日銀・米雇用統計・CPIの日程一覧 2026年12月30日",
       "category": "為替",
@@ -3041,16 +3051,6 @@
       "source": "Yahoo!ニュース",
       "language": "ja",
       "importance_score": 27
-    },
-    {
-      "title": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI -",
-      "category": "日本",
-      "date": "2026-12-25",
-      "summary": "【今後2週間の予定】米新議会発足 米雇用統計にFOMC議事録 日銀主な意見 豪CPI - みんかぶ FX/為替",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lOUZBSzlRTXpZTklPRFdKN0d3RVRKY2M1ZlQ2OVlhWU5KU3hZUjVZUE1oZXE0TGVVdTE5NUlIYmVjbVdlV3NyWA?oc=5",
-      "source": "みんかぶ FX/為替",
-      "language": "ja",
-      "importance_score": 26
     }
   ],
   "indicators": [
@@ -6391,40 +6391,40 @@
       "pair": "USDJPY",
       "name": "ドル円",
       "date": "2026-12-30",
-      "rate": 162.71539,
+      "rate": 162.67834,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "previous_date": "2026-12-29",
-      "previous_rate": 162.69951,
-      "change": 0.01588,
-      "change_pct": 0.01
+      "previous_rate": 162.7101,
+      "change": -0.03176,
+      "change_pct": -0.02
     },
     {
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-30",
-      "rate": 173.6865,
+      "rate": 173.24417,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "previous_date": "2026-12-29",
-      "previous_rate": 173.68348,
-      "change": 0.00302,
-      "change_pct": 0.002
+      "previous_rate": 173.68046,
+      "change": -0.43629,
+      "change_pct": -0.251
     },
     {
       "pair": "CNYJPY",
       "name": "人民元円",
       "date": "2026-12-30",
-      "rate": 24.37241,
+      "rate": 24.39262,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/",
       "previous_date": "2026-12-29",
-      "previous_rate": 24.37003,
-      "change": 0.00238,
-      "change_pct": 0.01
+      "previous_rate": 24.37241,
+      "change": 0.02021,
+      "change_pct": 0.083
     }
   ],
   "fx_history": [
@@ -7314,7 +7314,7 @@
       "pair": "CNYJPY",
       "name": "人民元円",
       "date": "2026-12-28",
-      "rate": 24.29071,
+      "rate": 24.29012,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -7323,7 +7323,7 @@
       "pair": "CNYJPY",
       "name": "人民元円",
       "date": "2026-12-29",
-      "rate": 24.37003,
+      "rate": 24.37241,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -7332,7 +7332,7 @@
       "pair": "CNYJPY",
       "name": "人民元円",
       "date": "2026-12-30",
-      "rate": 24.37241,
+      "rate": 24.39262,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -8205,7 +8205,7 @@
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-26",
-      "rate": 173.15717,
+      "rate": 173.15418,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -8223,7 +8223,7 @@
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-28",
-      "rate": 173.44549,
+      "rate": 173.44249,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -8232,7 +8232,7 @@
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-29",
-      "rate": 173.68348,
+      "rate": 173.68046,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -8241,7 +8241,7 @@
       "pair": "EURJPY",
       "name": "ユーロ円",
       "date": "2026-12-30",
-      "rate": 173.6865,
+      "rate": 173.24417,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -9105,7 +9105,7 @@
       "pair": "USDJPY",
       "name": "ドル円",
       "date": "2026-12-25",
-      "rate": 161.93807,
+      "rate": 161.9407,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -9141,7 +9141,7 @@
       "pair": "USDJPY",
       "name": "ドル円",
       "date": "2026-12-29",
-      "rate": 162.69951,
+      "rate": 162.7101,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
@@ -9150,19 +9150,19 @@
       "pair": "USDJPY",
       "name": "ドル円",
       "date": "2026-12-30",
-      "rate": 162.71539,
+      "rate": 162.67834,
       "unit": "JPY",
       "source": "Frankfurter",
       "source_url": "https://frankfurter.dev/"
     }
   ],
   "meta": {
-    "updated_at": "2026-12-30T02:27:06.378839+00:00",
-    "new_articles": 274,
+    "updated_at": "2026-12-30T17:27:22.524346+00:00",
+    "new_articles": 273,
     "new_indicators": 0,
     "article_count": 300,
     "archived_article_count": 4000,
-    "duplicate_removed": 195,
+    "duplicate_removed": 192,
     "top_news_count": 5,
     "indicator_count": 370,
     "fx_count": 3,
