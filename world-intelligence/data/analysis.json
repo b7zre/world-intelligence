@@ -1,127 +1,127 @@
 {
-  "generated_at": "2026-12-29T18:07:34.691949+00:00",
+  "generated_at": "2026-12-31T02:49:29.683622+00:00",
   "model": "gemini-3.5-flash-lite",
   "basis": "News titles and RSS summaries only; not full-article verification",
   "analyses": [
     {
       "id": "1",
-      "title": "経済プラス：過去最大の為替介入に3度の利上げ なのに続く円安、打つ手は？",
-      "summary": "経済プラス：過去最大の為替介入に3度の利上げ なのに続く円安、打つ手は？ 毎日新聞",
-      "source": "毎日新聞",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XTUpwNVdiLUttMkpOM0I0akRybjdmYWszNjhOanRrM0h3VVB4bmM2MmpubjJockFuRkplTkJZSWY1X19MVW05OTJDM2x5cTBTcHAtRXJDMGpHT2J3Nzhra1FJWDhlSzRo?oc=5",
-      "overview": "過去最大の為替介入と3度の利上げが行われたにもかかわらず、円安が継続している現状について、打つ手はあるのかという課題が報じられている。",
-      "background": "一般論として為替介入や利上げは通貨安抑制の手段とされるが、今回の入力情報からは具体的な介入規模や実施時期、金利の水準、市場の反応などの詳細な背景は確認できない。",
-      "japan_impact": "日本国内において円安が継続していることにより、輸入物価や国内経済への影響が懸念されているが、見出し・概要だけでは確認できない具体的な影響は記載されていない。",
+      "title": "台湾海峡での開戦が米国経済に与える衝撃、研究機関は初年度のGDPが6.6%縮小の可能性を試算",
+      "summary": "台湾海峡での開戦が米国経済に与える衝撃、研究機関は初年度のGDPが6.6%縮小の可能性を試算 BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kN29nNlJab2k5d0JPMDZORTJPNFFESEh2Q3V0bGJBNTU3YXdaTm9oNEc0d20xalk0dld3RUdfaXA0cnpoY3JOT01ZeWRyMHVHdzdQVjVEOHZCQlFZYkxJcGZUeE9ncWNGdWFoMVhuRlVuNFBh?oc=5",
+      "overview": "台湾海峡での開戦が米国経済に与える影響について、研究機関が初年度のGDPが6.6%縮小する可能性を試算した。",
+      "background": "一般論として地政学リスクはサプライチェーンや金融市場に打撃を与えるが、今回の具体的な試算モデルや前提条件の詳細は見出し・概要だけでは確認できない。",
+      "japan_impact": "見出し・概要だけでは日本経済への直接的な影響や波及経路は確認できない。",
       "scenarios": {
-        "optimistic": "追加的な政策や市場環境の変化により円安傾向が和らぐ",
-        "base": "為替介入や利上げが行われた後も円安傾向が一定程度継続する",
-        "pessimistic": "有効な手がかりが見出せず、さらなる円安や経済的負担の増大が生じる"
+        "optimistic": "台湾海峡での緊張が緩和または現状維持され、試算されたような大規模な経済縮小が回避される。",
+        "base": "地政学リスクへの警戒感が継続し、米国経済やグローバル市場への不確実性要因として意識され続ける。",
+        "pessimistic": "台湾海峡での開戦が現実化し、試算通り米国初年度GDPが6.6%縮小するなど世界経済に甚大な打撃が生じる。"
       },
       "watch_points": [
-        "今後の追加的な為替介入や金融政策の行方",
-        "為替市場における円相場の動向",
-        "政府・日銀による新たな政策対応の有無"
+        "台湾海峡をめぐる地政学情勢の推移",
+        "研究機関による試算の詳細や前提条件",
+        "米国経済への具体的影響に関する追加報道"
       ],
       "importance": 4,
-      "uncertainty": "具体的な介入実績や利上げの時期、当局の発言などの詳細データが入力情報にない。",
-      "evidence_limits": "見出しと概要のみであり、政策の具体的な内容や数値データは一切含まれていない。"
+      "uncertainty": "試算の前提条件やモデルの詳細は不明であり、実際に開戦リスクがどの程度高まっているかは確認できない。",
+      "evidence_limits": "入力情報からは研究機関の名称、試算の具体的な前提条件、背景にある詳細なシナリオが確認できない。"
     },
     {
       "id": "2",
-      "title": "金利上げても企業は「強気の値上げ」…米国の「根強いインフレ」が韓国にも波及（中央日報日本語版）",
-      "summary": "金利上げても企業は「強気の値上げ」…米国の「根強いインフレ」が韓国にも波及（中央日報日本語版） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9McnVVS1VHUmlJakszYWNVRnNkdks4YmRRN0EwaVhYbVhZTnBTa2tVSFE1NnBYRGhiX1dlcktBS1N4NUZDZVpvSG1kNVhPM25MS25WZFJtSkp2M0JwdDA3UmViZ1JBcVYyVldQMzI3VkVpWmpzVlhORjAyZTM5blE?oc=5",
-      "overview": "米国で金利を引き上げても企業が強気の値上げを続け、根強いインフレが発生していることが韓国にも波及していると報じられている。",
-      "background": "一般論として米国のインフレや金利動向は世界経済や他国の物価・金融政策に影響を与えるとされるが、今回の入力情報からは個別の企業名や具体的な波及経路は確認できない。",
-      "japan_impact": "見出し・概要だけでは日本への直接的な影響は確認できない。",
+      "title": "日本株、試されるインフレ耐性 積極財政・利上げで「辛抱」の年に",
+      "summary": "日本株、試されるインフレ耐性 積極財政・利上げで「辛抱」の年に 日本経済新聞",
+      "source": "日本経済新聞",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yQjVyeTFpTER5dlQ0b0tLbnNTTWswUU4tbDRRRHYtVENHQ1ppMWRDUW5lM1ZaNU1kaUNCcy1lbTZFTVotSDNiM013RGl1X25kTjdxb0VxSWxCUmc4Y1A3Sm9pc1RSajlUT3Z2Qg?oc=5",
+      "overview": "日本株がインフレ耐性を試される状況にあり、積極財政や利上げの中で「辛抱」の年となると報じられている。",
+      "background": "一般論として、物価上昇や金融引き締め局面では企業の収益構造やコスト転嫁力が株価を左右する。",
+      "japan_impact": "日本国内のインフレ、日銀の利上げ、政府の積極財政の方針が日本株の動向に直接影響を与える。",
       "scenarios": {
-        "optimistic": "米国のインフレ圧力が和らぎ、韓国など周辺国への波及も収まる",
-        "base": "米国の根強いインフレと強気の値上げ傾向が継続し、他国への影響が続く",
-        "pessimistic": "世界的なインフレ長期化により金融引き締めが長期化し、各国経済に下押し圧力がかかる"
+        "optimistic": "企業の価格転嫁が進みインフレ耐性が証明され、日本株が堅調に推移する。",
+        "base": "利上げやインフレの影響で方向感に欠ける相場展開が続き、銘柄選別が重要になる。",
+        "pessimistic": "コスト高や利上げの負担に耐えられず、日本株全体の業績や市場心理が冷え込む。"
       },
       "watch_points": [
-        "米国のインフレ指標および企業の価格設定動向",
-        "韓国をはじめとする他国へのインフレ波及状況",
-        "各国中央銀行の金融政策の対応"
+        "日本国内のインフレ動向と企業の価格転嫁状況",
+        "日銀の金融政策（利上げ）の方針",
+        "政府の積極財政の具体策と市場の反応"
       ],
       "importance": 3,
-      "uncertainty": "米国および韓国における具体的な経済統計やインフレ率は確認できない。",
-      "evidence_limits": "見出しと概要のみで、波及のメカニズムや具体的な数値データは不明。"
+      "uncertainty": "「辛抱の年」とする具体的な市場予測の根拠や個別企業の業績への影響は、見出し・概要だけでは詳細を確認できない。",
+      "evidence_limits": "詳細な経済指標の予測値や、どの程度の利上げを想定しているかは入力情報に含まれていない。"
     },
     {
       "id": "3",
-      "title": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 -",
-      "summary": "【2027年の予定】仏大統領選に中国共産党大会 米新議会発足 タカ派日銀2名任期満了 - みんかぶ FX/為替",
-      "source": "みんかぶ FX/為替",
-      "date": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sOXRqQ2x0cWhMcDh6dVZJVG92Ull3UldIZE9ndlZGd3lfcVNWeXozSFdGLVo3MFd6REtYZ2d4OFk5ZjlJVHhXeg?oc=5",
-      "overview": "2027年の予定として、仏大統領選、中国共産党大会、米新議会発足、タカ派日銀2名の任期満了が挙げられている。",
-      "background": "政治日程や中央銀行人事の改選期は、それぞれの国・地域の政策方針や国際情勢に影響を与える重要なイベントである。",
-      "japan_impact": "タカ派日銀メンバー2名の任期満了が2027年に予定されていることから、日本の金融政策の方向性に影響を与える可能性があるが、見出し・概要だけでは確認できない。",
+      "title": "円安進む のんびりできない年末年始、為替介入にらむ",
+      "summary": "円安進む のんびりできない年末年始、為替介入にらむ 日本経済新聞",
+      "source": "日本経済新聞",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kUEhmNjVpRnpyS3dGakNXRDRYVnE5UGdQd2ZuTDFPTDdzWmFWNmdxY0xvLXYyMld5NDloUF9xNmdMcnQ0eHdHWnpPejUzT2N3UUJPVW5zVjBlaTBRVWcxcjNBcnZFa2dmcWRtSA?oc=5",
+      "overview": "円安が進行する中で年末年始も気が抜けない状況であり、為替介入への警戒感が高まっている。",
+      "background": "一般論として急激な円安は輸入物価の上昇などを通じて国民生活や企業業績に影響を与えるため、当局による為替介入への警戒感が生じる。",
+      "japan_impact": "輸入コストの上昇や輸出企業の業績、家計の負担に影響を与え、為替介入の有無が市場の焦点となる。",
       "scenarios": {
-        "optimistic": "主要国の政治・経済イベントが平穏に通過し、市場の不確実性が低下する",
-        "base": "予定された政治日程や人事の進行に伴い、各国の政策や市場が変動する",
-        "pessimistic": "政治的イベントや日銀の人事・政策変更を巡り、国内外の金融市場で大きな混乱が生じる"
+        "optimistic": "過度な円安が是正されるか、安定した推移に落ち着き、介入への警戒感が和らぐ。",
+        "base": "円安基調が継続し、当局の動向や発言をにらみながら神経質な値動きが続く。",
+        "pessimistic": "一段の円安進行により市場の混乱が生じ、実際の当局による為替介入が実施される。"
       },
       "watch_points": [
-        "2027年の仏大統領選や中国共産党大会の動向",
-        "米国新議会の構成と政策方針",
-        "日銀のタカ派メンバー任期満了に伴う人事と金融政策への影響"
+        "ドル円などの為替レートの推移",
+        "政府・日銀による為替介入や口頭介入の有無",
+        "年末年始の薄商いにおける市場のボラティリティ"
       ],
       "importance": 4,
-      "uncertainty": "具体的な選挙結果や人事の後任候補などは入力情報に含まれていない。",
-      "evidence_limits": "2027年の予定事項の列挙のみであり、詳細な背景や分析は含まれていない。"
+      "uncertainty": "現在の具体的な為替レートの水準や、当局がどの段階で介入に踏み切るかは見出し・概要だけでは確認できない。",
+      "evidence_limits": "具体的な為替数値や当局者の発言内容は入力情報に含まれていない。"
     },
     {
       "id": "4",
-      "title": "FRBの利上げ続いても、2027年米国経済の「景気後退確率は10％」以下とみる理由",
-      "summary": "FRBの利上げ続いても、2027年米国経済の「景気後退確率は10％」以下とみる理由 Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jdE10UmRDS1ZjZkdkRUNuZGJldm5tb3FqSGVWam9naHM0dDhJQmxWaVk1QmM1dEV3b3I3QXBKTlVMcGJVbDFmNzloZThyaEFJSFAzc016N2puWDVnTktxemNSeWdGdVd3YThKdEYtZ3J6UjBoMjJBS2NUZTczRVU?oc=5",
-      "overview": "FRBの利上げが続いても、2027年の米国経済の景気後退確率は10％以下と見られていることが報じられている。",
-      "background": "一般論として金融引き締めは景気後退リスクを高めるとされるが、今回の入力情報からはそう予測する具体的な根拠や経済モデルの詳細は確認できない。",
-      "japan_impact": "見出し・概要だけでは日本経済への具体的な影響は確認できない。",
+      "title": "迎春2027年 年間経済・投資カレンダー｜FOMCの政策決定は年7回に減少、日銀・米雇用統計・CPIの日程一覧 2026年12月30日",
+      "summary": "迎春2027年 年間経済・投資カレンダー｜FOMCの政策決定は年7回に減少、日銀・米雇用統計・CPIの日程一覧 2026年12月30日 外為どっとコム",
+      "source": "外為どっとコム",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1peFJKZEJOcWpIaE8zd2NQSG5hbFFrWTY4WG1BUjVLQUtMSkRXa1pIbUJ0bWxOcXA5cndUakV5dTJudjZ1X2xvbU4ySC1KUkEwbzh2Q1JVR3VfRFg1UW92V1pOUQ?oc=5",
+      "overview": "2027年の年間経済・投資カレンダーが発表され、FOMCの政策決定会合が年7回に減少することや、日銀・米雇用統計・CPIの日程が示されている。",
+      "background": "金融市場では主要国の経済指標発表や中央銀行の会合日程が投資戦略や相場変動の重要なスケジュールとなる。",
+      "japan_impact": "日銀の政策決定会合や米国の経済指標発表日程が、日本国内の投資家や為替・株式市場の動向予測に利用される。",
       "scenarios": {
-        "optimistic": "米国経済が景気後退を回避し、堅調な成長を維持する",
-        "base": "FRBの利上げ継続下でも景気後退確率が低く抑えられ、緩やかな成長が続く",
-        "pessimistic": "想定外の要因により景気後退確率が急上昇し、米国経済が失速する"
+        "optimistic": "スケジュールに沿った市場の織り込みが順調に進み、突発的な混乱が回避される。",
+        "base": "各経済指標の結果や中銀の決定に応じて、スケジュール通りに相場が上下動する。",
+        "pessimistic": "発表される経済指標が市場予想から大きく乖離し、年間を通じて大きな相場変動を引き起こす。"
       },
       "watch_points": [
-        "FRBの利上げ政策の継続性と金利動向",
-        "米国経済の主要指標（GDPや雇用など）の推移",
-        "景気後退確率に関する予測の修正有無"
+        "FOMCの開催スケジュールと政策決定の内容",
+        "日銀の政策決定会合の日程と動向",
+        "米雇用統計やCPIなど主要経済指標の発表スケジュール"
       ],
-      "importance": 3,
-      "uncertainty": "「景気後退確率が10％以下とみる理由」の具体的な論拠や統計データは入力情報にない。",
-      "evidence_limits": "見出しと概要のみであり、予測の背景にあるデータは検証できない。"
+      "importance": 2,
+      "uncertainty": "カレンダーの具体的な日付一覧やFOMCが年7回となる詳細な背景は入力情報に含まれていない。",
+      "evidence_limits": "日程の詳細リストそのものは入力情報に記載されていない。"
     },
     {
       "id": "5",
-      "title": "「縮小均衡」から「人に報いる経済」へ――財政・金融政策と企業の自己変革",
-      "summary": "「縮小均衡」から「人に報いる経済」へ――財政・金融政策と企業の自己変革 PwC",
-      "source": "PwC",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ0xRLWhNRXpHX3NSMGM1UmR5V2Z6YnNqN2NaS080WnFWXzQ5dWlTaGZIZU9QY3JMME5Lb1lZcDJld2RZV2wtY1lVN2pydGVaa1RFSkZIT2hVT2l3emw5Qy1xQjliMnJwNGM3aXpLLTZYYS1UbkViak1RQ0xpRFN2RUFhWnhSUzlN?oc=5",
-      "overview": "「縮小均衡」から「人に報いる経済」への転換に向けた、財政・金融政策と企業の自己変革についての情報がPwCから提供されている。",
-      "background": "経済構造の転換や持続的な成長に向けて、財政・金融政策のあり方や企業の変革が議論されることは一般的に行われている。",
-      "japan_impact": "「人に報いる経済」や企業の自己変革、財政・金融政策に関する議論が日本国内の政策や企業経営の方向性に影響を与える可能性があるが、詳細は見出し・概要だけでは確認できない。",
+      "title": "【AI相場の失速か、インフレ再燃か】米国経済、FRBの「0.50％利上げ」に耐えられるか？ 1月に利上げ一巡となるシナリオと160円台ドル円の行方（THE GOLD ONLINE（ゴールドオンライン））",
+      "summary": "【AI相場の失速か、インフレ再燃か】米国経済、FRBの「0.50％利上げ」に耐えられるか？ 1月に利上げ一巡となるシナリオと160円台ドル円の行方（THE GOLD ONLINE（ゴールドオンライン）） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wQUJzS1RMbmFsUHAwbzF0WHE1eWY1RjY3MVgyN28ybFBpMDFBbjBDNmUwd3U1Sy1VNlRZTmlJR3JFZ3FnWVNTczFMMVZqc2pxVjJhNHRzblA0OFpseWE0RzZOQThDX0c1MHZ5YXVKSTA1anUtYWJCeVVEZW5LbVE?oc=5",
+      "overview": "AI相場の失速やインフレ再燃への懸念がある中、米国経済やFRBの利上げ（「0.50％利上げ」の可能性や利上げ一巡シナリオ）、160円台のドル円の行方が議論されている。",
+      "background": "一般論として、米国のインフレ動向とFRBの金融政策は世界の株式市場や為替市場に強い影響を与える。",
+      "japan_impact": "米国の金利や利上げ観測、ドル円相場（160円台の行方）を通じて日本の輸入物価や金融市場、日本株に直接的な波及効果がある。",
       "scenarios": {
-        "optimistic": "財政・金融政策と企業の自己変革がかみ合い、経済の好循環が実現する",
-        "base": "縮小均衡からの脱却を目指し、各主体で政策や変革の検討・実行が模索される",
-        "pessimistic": "構造改革が進まず、「縮小均衡」からの脱却が困難となる"
+        "optimistic": "インフレが落ち着き、利上げが一巡することでAI相場が再燃し、米経済がソフトランディングに向かう。",
+        "base": "インフレ再燃リスクと利上げ継続を巡り、市場で強弱の意見が対立しながら神経質な展開が続く。",
+        "pessimistic": "FRBの大幅利上げやAI相場の失速により米国経済が大きな打撃を受け、ドル円やグローバル市場に激しい変動が生じる。"
       },
       "watch_points": [
-        "財政・金融政策の具体的な方針転換",
-        "企業の自己変革に向けた具体的な取り組み",
-        "「人に報いる経済」に関する議論の進展"
+        "FRBの利上げ方針と金融政策の行方",
+        "米国のインフレ指標およびAI関連相場の動向",
+        "ドル円相場の160円台をめぐる値動き"
       ],
-      "importance": 3,
-      "uncertainty": "PwCのレポートの具体的な内容や提言の詳細は入力情報に含まれていない。",
-      "evidence_limits": "見出しと概要のフレーズのみであり、具体的な政策や企業行動の事例はない。"
+      "importance": 4,
+      "uncertainty": "FRBが実際に0.50%の利上げを行うのか、利上げが一巡するシナリオの確度は見出し・概要だけでは確認できない。",
+      "evidence_limits": "記事の執筆時期が2026年12月9日であり、その後の進展や具体的な論拠の詳細は入力情報からは限定的である。"
     }
   ]
 }
